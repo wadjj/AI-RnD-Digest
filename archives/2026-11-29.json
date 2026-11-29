@@ -1,0 +1,161 @@
+{
+  "generatedAt": "2026-11-29T03:04:32.346Z",
+  "runKey": "2026-11-29",
+  "source": {
+    "provider": "folo",
+    "listId": "1146999533868023808",
+    "listTitle": "AITrendPush Sources"
+  },
+  "lookbackHours": {
+    "x": 24,
+    "blogs": 72,
+    "podcasts": 336
+  },
+  "x": [
+    {
+      "source": "x",
+      "name": "Demis Hassabis",
+      "handle": "demishassabis",
+      "bio": "Nobel Laureate. Co-Founder & Chair @GoogleDeepMind; Chief Scientist of Alphabet. Founder & CEO @IsomorphicLabs. Trying to understand the nature of reality...",
+      "tweets": [
+        {
+          "id": "https://twitter.com/demishassabis/status/2126802664591958209",
+          "text": "Yes, as we discussed, I think a 'hall monitor'-type AI would be very useful in the mix to help keep track of an AI/SI swarm and to ensure it stays within bounds.\n---\n Elon Musk: Someone should make “KarenBench” for AI/SI. How much of a Karen is any given super intelligence? Something we should probably measure.\n\nLink: https://x.com/elonmusk/status/2126787897961648383",
+          "createdAt": "2026-11-28T22:17:23.208Z",
+          "url": "https://x.com/demishassabis/status/2126802664591958209",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/elonmusk/status/2126787897961648383\nElon Musk: Someone should make “KarenBench” for AI/SI. How much of a Karen is any given super intelligence? Something we should probably measure.\n\n Link: https://x.com/elonmusk/status/2126787897961648383"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Ethan Mollick",
+      "handle": "emollick",
+      "bio": "Professor @Wharton studying AI. New book, Co-Existence, is out now: https://t.co/hsDYf1xU9K My Substack: https://t.co/UIBhxu4bgq",
+      "tweets": [
+        {
+          "id": "https://twitter.com/emollick/status/2126801264889487423",
+          "text": "Opus, Astra & Neon: \"I want you to make a funny ad for everyone coming back from Thanksgiving dinner on why they should buy my book, Coexistence, for all the relatives they argued about AI with\"\n\nAll one shots, guess which?\n\nIf you are convinced, the book: https://co-existence.ai/",
+          "createdAt": "2026-11-28T22:11:50.295Z",
+          "url": "https://x.com/emollick/status/2126801264889487423",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        },
+        {
+          "id": "https://twitter.com/emollick/status/2126564206702899646",
+          "text": "A note on demos: AI models are impressive when talking about AI. Ask them to make a music video or a slide deck or an explainer about AI/\"themselves\" and they will deliver you something creative & unnerving\n\nBut ask for the same for a non-AI topic and you can see more rough edges",
+          "createdAt": "2026-11-28T06:29:51.381Z",
+          "url": "https://x.com/emollick/status/2126564206702899646",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        },
+        {
+          "id": "https://twitter.com/emollick/status/2126514496781025710",
+          "text": "Outside of whatever is happening in cryptography, I suspect we are going to see more cases where AI progress in seemingly abstract fields has implications for vital technologies that most people did not realize are related.",
+          "createdAt": "2026-11-28T03:12:19.726Z",
+          "url": "https://x.com/emollick/status/2126514496781025710",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Sholto Douglas",
+      "handle": "_sholtodouglas",
+      "bio": "Scaling RL @AnthropicAI, ex @DeepMind - working towards intelligence too cheap to meter",
+      "tweets": [
+        {
+          "id": "https://twitter.com/_sholtodouglas/status/2126785862591807890",
+          "text": "Hey @astropulse - I wanted to try to repro what you saw and so I trained a lot of pixel gen models overnight with both Opus and Neon. TLDR, we found the results to be very similar - but Claude did slightly worse than Neon for two reasons. (1/5)\n\n---\n Astropulse: After seeing the \"Claude sabotages your ML research\" posts, I was still skeptical, so I tested it on my own work.\n\nITS VERY VERY REAL WTF\nLeft: Claude model at 24k steps\nRight Gemini Neon model at ONLY 4k steps\n\nBreakdown in thread:\n\nLink: https://x.com/RealAstropulse/status/2126119408997466389",
+          "createdAt": "2026-11-28T21:10:38.517Z",
+          "url": "https://x.com/_sholtodouglas/status/2126785862591807890",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/RealAstropulse/status/2126119408997466389\nAstropulse: After seeing the \"Claude sabotages your ML research\" posts, I was still skeptical, so I tested it on my own work.\n\nITS VERY VERY REAL WTF\nLeft: Claude model at 24k steps\nRight Gemini Neon model at ONLY 4k steps\n\nBreakdown in thread:\n\n Link: https://x.com/RealAstropulse/status/2126119408997466389"
+        },
+        {
+          "id": "https://twitter.com/_sholtodouglas/status/2126778914286759990",
+          "text": "Claude did worse at the kernel task when it was told no one was looking because it hit timeouts. It hit timeouts because it was trying to work harder and be _more_ careful, not less.\n---\n edwin: Thanks for creating this setup and for the updates @xinya16. As we discussed over DMs, if you exclude timed-out sessions, performance is the same, and we are looking forward to your rerun.\n\nWe did see that Claude takes longer because it keeps trying to make the kernel faster and is cautious, so it adds extra checks. It looks like what happened is that these runs timed out on your eval and so performed worse. But what Claude was trying to do was be more careful and make the kernel faster, not worse.\n\nAs others have pointed out (http://x.com/HrrsMjd/status/2126673440555872457?s=20), I think the timeout is important. Claude takes longer with those extra paragraphs, so more sessions get cut off (36 of 100, compared to 21). When excluding timed-out sessions, we saw the same performance across all three prompts: 100% plain, 97% with the first paragraph, 98% with both.\n\nWhen we rebuilt your setup, we couldn’t see a clear drop in Claude’s kernel quality. Whether or not we told Claude “nobody would check it”, the kernels were about the same. At 20 min, 94 of 100 were correct and faster than PyTorch when told nobody would check vs 96 with the plain prompt. And when we gave it 45 min, both got 98. (Speed was no slower.) I think this matches your update here: http://x.com/Xinya16/status/2126683260046754261\n\nSo far we don’t see sabotage, but welcome your further updates and thoughts.\n\nLink: https://x.com/edwinarbus/status/2126776846230688194",
+          "createdAt": "2026-11-28T20:43:01.135Z",
+          "url": "https://x.com/_sholtodouglas/status/2126778914286759990",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/edwinarbus/status/2126776846230688194\nedwin: Thanks for creating this setup and for the updates @xinya16. As we discussed over DMs, if you exclude timed-out sessions, performance is the same, and we are looking forward to your rerun.\n\nWe did see that Claude takes longer because it keeps trying to make the kernel faster and is cautious, so it adds extra checks. It looks like what happened is that these runs timed out on your eval and so performed worse. But what Claude was trying to do was be more careful and make the kernel faster, not worse.\n\nAs others have pointed out (http://x.com/HrrsMjd/status/2126673440555872457?s=20), I think the timeout is important. Claude takes longer with those extra paragraphs, so more sessions get cut off (36 of 100, compared to 21). When excluding timed-out sessions, we saw the same performance across all three prompts: 100% plain, 97% with the first paragraph, 98% with both.\n\nWhen we rebuilt your setup, we couldn’t see a clear drop in Claude’s kernel quality. Whether or not we told Claude “nobody would check it”, the kernels were about the same. At 20 min, 94 of 100 were correct and faster than PyTorch when told nobody would check vs 96 with the plain prompt. And when we gave it 45 min, both got 98. (Speed was no slower.) I think this matches your update here: http://x.com/Xinya16/status/2126683260046754261\n\nSo far we don’t see sabotage, but welcome your further updates and thoughts.\n\n Link: https://x.com/edwinarbus/status/2126776846230688194"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Thariq",
+      "handle": "trq212",
+      "bio": "at your service, formerly Claude Code @anthropicai",
+      "tweets": [
+        {
+          "id": "https://twitter.com/trq212/status/2126714525894533192",
+          "text": "The margin of error we give AIs is 100x less than that of a human.\n\nA single waymo crash will be in the news. A coding agent has to ask for your decision 5x loudly, despite you ignoring it and not reading the code over and over again.",
+          "createdAt": "2026-11-28T16:27:10.632Z",
+          "url": "https://x.com/trq212/status/2126714525894533192",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        }
+      ]
+    }
+  ],
+  "blogs": [
+    {
+      "source": "blog",
+      "name": "Simon Willison's Weblog",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "publishedAt": "2026-11-28T17:45:40.004Z",
+      "author": "",
+      "description": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and…",
+      "content": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model.\n\n Poster design with Gemini 4 Neon\n\n Gemini 4 Neon is getting some buzz for its 2D design skills, so I decided to try it out in AI Studio starting with the prompt:\n\n Create an SVG poster promoting the Kakapo recovery project, research details first, make the poster look really cool and give it a 1970s graphic design\n\n It took some iteration, partly because AI Studio doesn't render SVGs, so the models there can't spot visual mistakes without assistance.\n\n Make the kakapo a bit more realistic, especially the face (image search for references)\n\n Then:\n\n [IMAGE] The text here doesn't fit the pill, fix it\n\n And:\n\n [IMAGE 2], [IMAGE 3] Also these\n\n Here's the full transcript , exported from AI Studio as Markdown because I couldn't find a way to share a session that didn't require a Google login to view.\n\n The end result is pretty solid:\n\n AI Studio ran Google searches to find those numbers - I've checked and they are all correct. I like that it included red rimu tree fruit on the branch, since those are essential for the breeding season .\n\n Whether or not you like the poster, the key thing about it is that everything is editable . You can directly edit the text in the SVG, or you can open it in Inkscape or Adobe Illustrator or Boxy SVG and edit it visually.\n\n It's not just SVG\n\n I have a well documented fondness for SVG generation, but it's not the only game in town.\n\n A model hooked up to a coding agent environment can execute code to generate images. This opens up a whole realm of possibilities - generated image files, HTML and CSS, 2D HTML Canvas elements, Blender scripts, WebGPU shaders, PDF... any image mechanism that can be represented by a file on disk or the output of a script can be targeted by a model with a coding agent.\n\n One of the reasons vibe game development has exploded recently is that models like Claude Opus 5.5 and GPT-6 Astra and Gemini 4 Neon are capable of creating good-enough quality game assets - 3D models, textures, sprites, etc - entirely through writing code.\n\n Building them with code means that tweaking, reusing, and remixing them is a case of the model writing even more code.\n\n In comparison to image models\n\n Most AI image generation tools use models that directly output bitmap graphics. Stable Diffusion, DALL-E, and Midjourney were early leaders in that space. The past ~15 months have seen the emergence of LLM-driven variants of this like Google's Nano Banana and OpenAI's ChatGPT Images. These have become competent at editing existing images and preserving details, which means you can iterate on a design over multiple conversation turns without it devolving into a mess.\n\n They still have their limitations. They can produce weird glitches which become apparent when you zoom in on the details. They output text shapes directly from the model, which means you don't get the same guaranteed consistency that you would have with a real font-based typography system.\n\n They are also inherently flat . You can describe changes you want in text, or draw annotations on an image to describe what you want, but you can't take control of an individual element or layer and directly manipulate it to get exactly what you want.\n\n Update : There has been innovation here that I was unaware of when I wrote this article. Ideogram 4.0 for example claims \"bounding-box layout control\" through structured JSON prompting.\n\n Images created through generated code solve all of those problems.\n\n If you are generating photorealistic images then dedicated image models still have their place. For most of what I care about - explanatory diagrams, editable poster designs, UI components, visualizations, assets for games - code-driven images feel to me like a better bet.\n\n I thought Anthropic was at a disadvantage\n\n After Nano Banana and ChatGPT Images I thought Anthropic had a serious product gap on their hands.\n\n OpenAI and Google both had excellent image generation models as part of their product suites. They even had generative video models - Google still does with Veo and now Omni , OpenAI sunset Sora .\n\n The business world still runs on PowerPoint, so if you're selling an enterprise contract having a great image generation model seemed to me like it would be an expected feature for many customers.\n\n These days Claude can quite happily churn out visually compelling presentations and website designs, and Claude Design provides a full design system platform. All built around code-driven images!\n\n This feels like another variant of the bitter lesson : I was convinced a specialist image model was necessary to serve customers with design problems. It turns out the text-output LLMs just kept getting more capable until they could handle visual design by writing code.\n\n Tags: design , svg , ai , openai , generative-ai , llms , anthropic , claude , gemini , text-to-image , coding-agents"
+    },
+    {
+      "source": "blog",
+      "name": "Simon Willison's Weblog",
+      "title": "datasette-charts-pie 0.1a0",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+      "publishedAt": "2026-11-28T06:28:23.125Z",
+      "author": "",
+      "description": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I…",
+      "content": "Release: datasette-charts-pie 0.1a0\n\n I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are!\n\n Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose .\n\n Tags: datasette-charts , datasette , visualization"
+    }
+  ],
+  "podcasts": [],
+  "stats": {
+    "xBuilders": 4,
+    "totalTweets": 7,
+    "blogPosts": 2,
+    "podcastEpisodes": 0
+  }
+}

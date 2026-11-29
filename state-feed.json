@@ -1,11 +1,5 @@
 {
   "seenTweets": {
-    "https://twitter.com/emollick/status/2121751565845360769": 1794707876301,
-    "https://twitter.com/emollick/status/2121715002105360772": 1794707876301,
-    "https://twitter.com/emollick/status/2121685924824461739": 1794707876301,
-    "https://twitter.com/_sholtodouglas/status/2121719522554265662": 1794707876301,
-    "https://twitter.com/YiTayML/status/2121450992210505766": 1794707876301,
-    "https://twitter.com/markchen90/status/2121466924429377599": 1794707876301,
     "https://twitter.com/_sholtodouglas/status/2122124693281067119": 1794795146300,
     "https://twitter.com/emollick/status/2122092065890635873": 1794795146300,
     "https://twitter.com/emollick/status/2122036763468214711": 1794795146300,
@@ -128,14 +122,18 @@
     "https://twitter.com/emollick/status/2126465135434748034": 1795838256634,
     "https://twitter.com/emollick/status/2126345004746707119": 1795838256635,
     "https://twitter.com/trq212/status/2126386932989210714": 1795838256635,
-    "https://twitter.com/trq212/status/2126210197647753273": 1795838256635
+    "https://twitter.com/trq212/status/2126210197647753273": 1795838256635,
+    "https://twitter.com/demishassabis/status/2126802664591958209": 1795921472347,
+    "https://twitter.com/emollick/status/2126801264889487423": 1795921472347,
+    "https://twitter.com/emollick/status/2126564206702899646": 1795921472347,
+    "https://twitter.com/emollick/status/2126514496781025710": 1795921472347,
+    "https://twitter.com/_sholtodouglas/status/2126785862591807890": 1795921472348,
+    "https://twitter.com/_sholtodouglas/status/2126778914286759990": 1795921472348,
+    "https://twitter.com/trq212/status/2126714525894533192": 1795921472348
   },
   "seenVideos": {},
   "seenArticles": {
-    "https://stratechery.com/2026/an-interview-with-roblox-ceo-david-baszucki-about-aggregating-play": 1794707873748,
     "https://stratechery.com/2026/sharp-tech-on-video-nvidia-after-jensen-huang-ominous-news-for-american-ai-d-c-gets-its-revenge": 1794795142525,
-    "https://simonwillison.net/2026/Nov/14/datasette-llm": 1794707876301,
-    "https://simonwillison.net/2026/Nov/14/datasette-vega": 1794707876301,
     "https://simonwillison.net/2026/Nov/15/datasette-maplibre": 1794795146300,
     "https://simonwillison.net/2026/Nov/15/datasette": 1794795146300,
     "https://simonwillison.net/2026/Nov/15/datasette-2": 1794795146301,
@@ -205,8 +203,10 @@
     "https://simonwillison.net/2026/Nov/27/datasette-mcp": 1795838256635,
     "https://simonwillison.net/2026/Nov/25/datasette-charts": 1795838256635,
     "https://www.dbreunig.com/2026/11/27/proactivity-can-read-as-sabotage.html": 1795838256635,
-    "https://therundownai.beehiiv.com/p/ai-takes-a-swing-at-physics-biggest-puzzle": 1795838256636
+    "https://therundownai.beehiiv.com/p/ai-takes-a-swing-at-physics-biggest-puzzle": 1795838256636,
+    "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations": 1795921472348,
+    "https://simonwillison.net/2026/Nov/28/datasette-charts-pie": 1795921472348
   },
-  "lastRunKey": "2026-11-28",
-  "lastRunAt": "2026-11-28T03:57:36.642Z"
+  "lastRunKey": "2026-11-29",
+  "lastRunAt": "2026-11-29T03:04:32.354Z"
 }
