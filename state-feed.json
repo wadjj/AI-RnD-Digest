@@ -1,15 +1,5 @@
 {
   "seenTweets": {
-    "https://twitter.com/emollick/status/2122519737318150181": 1794890003716,
-    "https://twitter.com/emollick/status/2122494694953492810": 1794890003716,
-    "https://twitter.com/emollick/status/2122405206184829341": 1794890003716,
-    "https://twitter.com/_sholtodouglas/status/2122464178879496447": 1794890003716,
-    "https://twitter.com/_sholtodouglas/status/2122426251445235943": 1794890003716,
-    "https://twitter.com/trq212/status/2122438326431154210": 1794890003716,
-    "https://twitter.com/gdb/status/2122381437198586144": 1794890003716,
-    "https://twitter.com/gdb/status/2122371202169905639": 1794890003716,
-    "https://twitter.com/demishassabis/status/2122289306656035036": 1794890003717,
-    "https://twitter.com/thsottiaux/status/2122206990101536852": 1794890003717,
     "https://twitter.com/_sholtodouglas/status/2122884673051439418": 1794973417556,
     "https://twitter.com/emollick/status/2122883198367502818": 1794973417557,
     "https://twitter.com/emollick/status/2122870629317681439": 1794973417557,
@@ -127,17 +117,22 @@
     "https://twitter.com/emollick/status/2127205101341442452": 1796009340079,
     "https://twitter.com/emollick/status/2127160325669621890": 1796009340079,
     "https://twitter.com/emollick/status/2127156067075608708": 1796009340080,
-    "https://twitter.com/trq212/status/2127117052590891357": 1796009340080
+    "https://twitter.com/trq212/status/2127117052590891357": 1796009340080,
+    "https://twitter.com/thsottiaux/status/2127647342405054646": 1796122637131,
+    "https://twitter.com/thsottiaux/status/2127632122823549130": 1796122637131,
+    "https://twitter.com/thsottiaux/status/2127630384460668973": 1796122637131,
+    "https://twitter.com/emollick/status/2127639667273244939": 1796122637131,
+    "https://twitter.com/emollick/status/2127604739336462664": 1796122637131,
+    "https://twitter.com/emollick/status/2127573781384163487": 1796122637131,
+    "https://twitter.com/trq212/status/2127528537854988298": 1796122637131,
+    "https://twitter.com/demishassabis/status/2127511081652568507": 1796122637131,
+    "https://twitter.com/gdb/status/2127498902857236819": 1796122637131,
+    "https://twitter.com/gdb/status/2127478499531477005": 1796122637131,
+    "https://twitter.com/gdb/status/2127474022829216009": 1796122637131
   },
   "seenVideos": {},
   "seenArticles": {
     "https://stratechery.com/2026/obituaries": 1795059372317,
-    "https://simonwillison.net/2026/Nov/16/llm": 1794890003717,
-    "https://simonwillison.net/2026/Nov/15/datasette-apps": 1794890003717,
-    "https://simonwillison.net/2026/Nov/15/datasette-agent": 1794890003717,
-    "https://jack-clark.net/2026/11/16/import-ai-481-ai-sub-contractors-a-wet-lab-for-ai-and-subterfuge-during-development": 1794890003717,
-    "https://therundownai.beehiiv.com/p/jensen-huang-weighs-a-comeback-at-nvidia": 1794890003718,
-    "https://tomtunguz.com/two-pricing-strategies-in-enterprise-ai": 1794890003718,
     "https://stratechery.com/2026/apple-permissions-update-the-new-app-paradigm-my-iphone-duo-review": 1795145150543,
     "https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents": 1794973417557,
     "https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol": 1794973417557,
@@ -200,8 +195,14 @@
     "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations": 1795921472348,
     "https://simonwillison.net/2026/Nov/28/datasette-charts-pie": 1795921472348,
     "https://simonwillison.net/2026/Nov/29/sqlite-utils": 1796009340080,
-    "https://simonwillison.net/2026/Nov/28/datasette-charts": 1796009340080
+    "https://simonwillison.net/2026/Nov/28/datasette-charts": 1796009340080,
+    "https://stratechery.com/": 1796122633315,
+    "https://simonwillison.net/2026/Nov/30/week-progress": 1796122637131,
+    "https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method": 1796122637131,
+    "https://therundownai.beehiiv.com/p/encryption-may-be-ai-next-math-target": 1796122637132,
+    "https://stratechery.com/2026/agentic-commerce-and-cart-construction": 1796122637132,
+    "https://tomtunguz.com/scoring-2026-predictions": 1796122637132
   },
-  "lastRunKey": "2026-11-30",
-  "lastRunAt": "2026-11-30T03:29:00.087Z"
+  "lastRunKey": "2026-12-01",
+  "lastRunAt": "2026-12-01T10:57:17.138Z"
 }
