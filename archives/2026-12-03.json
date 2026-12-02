@@ -1,0 +1,293 @@
+{
+  "generatedAt": "2026-12-02T17:30:18.087Z",
+  "runKey": "2026-12-03",
+  "source": {
+    "provider": "folo",
+    "listId": "1146999533868023808",
+    "listTitle": "AITrendPush Sources"
+  },
+  "lookbackHours": {
+    "x": 24,
+    "blogs": 72,
+    "podcasts": 336
+  },
+  "x": [
+    {
+      "source": "x",
+      "name": "Jeff Dean",
+      "handle": "JeffDean",
+      "bio": "Co-founder & CEO of Discovery Loop. Former Chief Scientist, Google. Helped build many Google products, TPUs, Gemini, TensorFlow, MapReduce, Bigtable, ...",
+      "tweets": [
+        {
+          "id": "https://twitter.com/JeffDean/status/2128148742809497633",
+          "text": "I'm delighted to announce that @DiscoLoopAI has raised our seed round of $1.2B to help us towards our mission of accelerating science and engineering. The round was led by @radicalvcfund and @khoslaventures, and joined by @lightspeedvp, @kleinerperkins, Doerr Capital (@johndoerr), and @Google, as well as more 200 individual investors, many of them scientists, researchers and builders we deeply admire, including @geoffreyhinton, @ylecun, John Hennessy, @DoudnaJennifer, @drfeifei, @RaquelUrtasun and Vint Cerf.\n\nWhen @OriolVinyalsML, @quocleix, @Sanjay_Ghemawat and I formed the company in August, it was just the four of us, but we've since hired an amazing team of 39 more people, including many founders of companies or important projects, experienced researchers and rising stars.\n\nWe're making great progress on a number of fronts, and will have more to share down the road.\n\nhttps://www.discoveryloop.com/blog/our-seed-round/",
+          "createdAt": "2026-12-02T15:26:14.060Z",
+          "url": "https://x.com/JeffDean/status/2128148742809497633",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Greg Brockman",
+      "handle": "gdb",
+      "bio": "President & Co-Founder @OpenAI",
+      "tweets": [
+        {
+          "id": "https://twitter.com/gdb/status/2128146567425331643",
+          "text": "dots are a product that combines delight and utility, excited that so many more people can now have a dot helping them\n---\n OpenAI: Dots are now included in Plus, Pro, Business, and Enterprise plans worldwide.\n\nYes, even for the EU, the UK, Iceland, Norway, Switzerland, and Liechtenstein.\n\nRolling out now in ChatGPT.\n\nhttps://openai.com/index/bringing-dots-to-more-people-in-chatgpt/\n\nLink: https://x.com/OpenAI/status/2128136924430991456",
+          "createdAt": "2026-12-02T15:17:35.281Z",
+          "url": "https://x.com/gdb/status/2128146567425331643",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/OpenAI/status/2128136924430991456\nOpenAI: Dots are now included in Plus, Pro, Business, and Enterprise plans worldwide.\n\nYes, even for the EU, the UK, Iceland, Norway, Switzerland, and Liechtenstein.\n\nRolling out now in ChatGPT.\n\nhttps://openai.com/index/bringing-dots-to-more-people-in-chatgpt/\n\n Link: https://x.com/OpenAI/status/2128136924430991456"
+        },
+        {
+          "id": "https://twitter.com/gdb/status/2127922680372633952",
+          "text": "excited to expand our partnership with AWS. in less than 6 months running on Bedrock, OpenAI models have grown faster than any other provider!\n---\n OpenAI: GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient token use.\n\nTo help security teams put those capabilities to work, we're funding up to $25 million in AWS credits for cyber use cases in essential-services sectors, as part of our expanded partnership with @AWSCloud. Our teams will also work directly with customers through a joint forward-deployed engineering offering.\n\nEligible customers will get early access to GPT-6.2 Cyber through the OpenAI API, Codex, and Amazon Bedrock. On Bedrock, that early access builds on what eligible AWS customers can already use today, with GPT-6 Cyber through Daybreak Red and GPT-6 Sol and GPT-6 Luna through Daybreak Blue.\n\nLearn more about our partnership: https://openai.com/index/openai-aws-reinvent-2026/\n\nApply for cyber credits for essential services: https://openai.com/business/partners/aws/#daybreak-credit-interest\n\nLink: https://x.com/OpenAI/status/2127922309256388620",
+          "createdAt": "2026-12-02T00:27:56.421Z",
+          "url": "https://x.com/gdb/status/2127922680372633952",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/OpenAI/status/2127922309256388620\nOpenAI: GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient token use.\n\nTo help security teams put those capabilities to work, we're funding up to $25 million in AWS credits for cyber use cases in essential-services sectors, as part of our expanded partnership with @AWSCloud. Our teams will also work directly with customers through a joint forward-deployed engineering offering.\n\nEligible customers will get early access to GPT-6.2 Cyber through the OpenAI API, Codex, and Amazon Bedrock. On Bedrock, that early access builds on what eligible AWS customers can already use today, with GPT-6 Cyber through Daybreak Red and GPT-6 Sol and GPT-6 Luna through Daybreak Blue.\n\nLearn more about our partnership: https://openai.com/index/openai-aws-reinvent-2026/\n\nApply for cyber credits for essential services: https://openai.com/business/partners/aws/#daybreak-credit-interest\n\n Link: https://x.com/OpenAI/status/2127922309256388620"
+        },
+        {
+          "id": "https://twitter.com/gdb/status/2127818103748968594",
+          "text": "Astra for hard cyber tasks:\n---\n AI Security Institute (AISI): Two models have now solved Zero Energy, AISI's hardest cyber range to date: GPT-6 Astra and GPT-6.2 Astra. 🧵\n\nLink: https://x.com/AISecurityInst/status/2127795033344819297",
+          "createdAt": "2026-12-01T17:32:23.454Z",
+          "url": "https://x.com/gdb/status/2127818103748968594",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/AISecurityInst/status/2127795033344819297\nAI Security Institute (AISI): Two models have now solved Zero Energy, AISI's hardest cyber range to date: GPT-6 Astra and GPT-6.2 Astra. 🧵\n\n Link: https://x.com/AISecurityInst/status/2127795033344819297"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Ethan Mollick",
+      "handle": "emollick",
+      "bio": "Professor @Wharton studying AI. New book, Co-Existence, is out now: https://t.co/hsDYf1xU9K My Substack: https://t.co/UIBhxu4bgq",
+      "tweets": [
+        {
+          "id": "https://twitter.com/emollick/status/2128043088002122089",
+          "text": "Are we doing the latest version of “Anthropic/OpenAI/Google appears slightly behind this week according to vibes on X and so therefore it is doomed” thing again? This cycle has now repeated every couple months for years.",
+          "createdAt": "2026-12-02T08:26:23.888Z",
+          "url": "https://x.com/emollick/status/2128043088002122089",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        },
+        {
+          "id": "https://twitter.com/emollick/status/2127941217732436000",
+          "text": "I suspect a lot of small-time embezzlement and petty financial crimes that would have gone unnoticed or would have not been worth exploring are going to be identified once folks point LLMs at their financial records.",
+          "createdAt": "2026-12-02T01:41:36.245Z",
+          "url": "https://x.com/emollick/status/2127941217732436000",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        },
+        {
+          "id": "https://twitter.com/emollick/status/2127869508924637337",
+          "text": "In a lot of fields, there is a line between research before sophisticated statistical methods (say, pre-1990s) and after. Earlier work is interesting, but you accept flaws - they did the best they could!\n\nI that is how we are soon going to feel about everything pre-2026. Be kind.",
+          "createdAt": "2026-12-01T20:56:39.635Z",
+          "url": "https://x.com/emollick/status/2127869508924637337",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Tibo",
+      "handle": "thsottiaux",
+      "bio": "Codex & ChatGPT @OpenAI",
+      "tweets": [
+        {
+          "id": "https://twitter.com/thsottiaux/status/2127987172976529572",
+          "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.\n---\n Tibo: Global reset tomorrow around 4pm PST. We're so back\n\nLink: https://x.com/thsottiaux/status/2127647342405054646",
+          "createdAt": "2026-12-02T04:44:12.566Z",
+          "url": "https://x.com/thsottiaux/status/2127987172976529572",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/thsottiaux/status/2127647342405054646\nTibo: Global reset tomorrow around 4pm PST. We're so back\n\n Link: https://x.com/thsottiaux/status/2127647342405054646"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Demis Hassabis",
+      "handle": "demishassabis",
+      "bio": "Nobel Laureate. Co-Founder & Chair @GoogleDeepMind; Chief Scientist of Alphabet. Founder & CEO @IsomorphicLabs. Trying to understand the nature of reality...",
+      "tweets": [
+        {
+          "id": "https://twitter.com/demishassabis/status/2127850794989109276",
+          "text": "CellGemma is already accelerating cancer therapy research - identifying drugs that make resistant tumor cells responsive to CAR-T immunotherapy. Today we’re releasing it to the research community under an open Apache license. Excited to see the other breakthroughs it enables!\n---\n Google Gemma: Introducing CellGemma, @GoogleDeepMind’s next-generation open biological foundation model built on Gemma 4. 🧬\n\nDesigned to predict how human cells react to medicine, CellGemma lets researchers run large-scale virtual screens, accelerating the discovery of new cancer therapies before a drug ever enters a physical lab.\n\nAlongside academic partners, we tested CellGemma’s predictions in living cancer cells: identifying candidate drugs to sensitize previously resistant tumor cells to CAR T therapy.\n\nRead the blog: https://blog.google/innovation-and-ai/technology/developers-tools/introducing-cellgemma/\n\nRead the paper: https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf\n\nDownload the open weights on Hugging Face: https://huggingface.co/google/cellgemma-e4b\n\nLink: https://x.com/googlegemma/status/2127811367784915213",
+          "createdAt": "2026-12-01T19:42:17.347Z",
+          "url": "https://x.com/demishassabis/status/2127850794989109276",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/googlegemma/status/2127811367784915213\nGoogle Gemma: Introducing CellGemma, @GoogleDeepMind’s next-generation open biological foundation model built on Gemma 4. 🧬\n\nDesigned to predict how human cells react to medicine, CellGemma lets researchers run large-scale virtual screens, accelerating the discovery of new cancer therapies before a drug ever enters a physical lab.\n\nAlongside academic partners, we tested CellGemma’s predictions in living cancer cells: identifying candidate drugs to sensitize previously resistant tumor cells to CAR T therapy.\n\nRead the blog: https://blog.google/innovation-and-ai/technology/developers-tools/introducing-cellgemma/\n\nRead the paper: https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf\n\nDownload the open weights on Hugging Face: https://huggingface.co/google/cellgemma-e4b\n\n Link: https://x.com/googlegemma/status/2127811367784915213"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Noam Brown",
+      "handle": "polynoamial",
+      "bio": "Researching reasoning @OpenAI | Co-created Libratus/Pluribus superhuman poker AIs, CICERO Diplomacy AI, and OpenAI o-series 🍓 reasoning models",
+      "tweets": [
+        {
+          "id": "https://twitter.com/polynoamial/status/2127818010006290451",
+          "text": "There's a widespread perception that because LLMs are trained on human data, they can only imitate or interpolate human performance. In truth, human performance is not the ceiling, and we're seeing that clearly in math.\n---\n Jared Duker Lichtman: A consensus is emerging that the OpenAI paper on tensors may be the first instance of AI theory-building outside math's \"convex hull.\"\n\nIn 80+ pages it develops a framework how tensors give rise to latent geometric structure.\n\nSubsequent papers then apply the tensor framework for remarkable applications:\ne.g. bounds for matrix multiplication, integer multiplication, finite Fourier transforms, ....\n\nhttps://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf?utm_source=chatgpt.com\n\nLink: https://x.com/jdlichtman/status/2127576567090188736",
+          "createdAt": "2026-12-01T17:32:01.088Z",
+          "url": "https://x.com/polynoamial/status/2127818010006290451",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/jdlichtman/status/2127576567090188736\nJared Duker Lichtman: A consensus is emerging that the OpenAI paper on tensors may be the first instance of AI theory-building outside math's \"convex hull.\"\n\nIn 80+ pages it develops a framework how tensors give rise to latent geometric structure.\n\nSubsequent papers then apply the tensor framework for remarkable applications:\ne.g. bounds for matrix multiplication, integer multiplication, finite Fourier transforms, ....\n\nhttps://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf?utm_source=chatgpt.com\n\n Link: https://x.com/jdlichtman/status/2127576567090188736"
+        }
+      ]
+    }
+  ],
+  "blogs": [
+    {
+      "source": "blog",
+      "name": "Sebastian Raschka, PhD",
+      "title": "Amazon Ergo 1.1T Architecture Notes",
+      "url": "https://sebastianraschka.com/blog/2026/amazon-ergo-1-1t-architecture-notes.html",
+      "publishedAt": "2026-12-02T15:22:00.624Z",
+      "author": "",
+      "description": "Practically out of nowhere, Amazon just shared a 1.1T-parameter open-weight LLM yesterday. Amazon’s founder said, “Fine-tune it, modify it,…",
+      "content": "Practically out of nowhere, Amazon just shared a 1.1T-parameter open-weight LLM yesterday.\n\n Amazon’s founder said, “Fine-tune it, modify it, and build it into your commercial products,” which is a well-timed take after Dario Amodei’s (Anthropic’s) “pacing the frontier” letter earlier this week.\n\n Performance-wise, Amazon Ergo 1.1T also just took the lead in US open-weight models on the Artificial Analysis Intelligence Index (just behind Kimi K3.1 Pro).\n\n Size-wise, it ranks fifth among open-weight models.\n\n Kimi K3 (2.8T total, 104B active)\n\n Kimi K3.1 Pro (2.8T total, 104B active)\n\n DeepSeek V4-Pro (1.6T total, 49B active)\n\n LongCat-2.5 (1.6T total, ~48B active)\n\n Amazon Ergo (1.1T total, 55B active)\n\n Architecturally, Ergo uses the classic sliding-window attention + grouped-query attention approach. Also, it’s another RoPE + NoPE hybrid.\n\n It’s a relatively classic but proven design, and I’d say the good performance speaks for itself.\n\n Maybe one thing that stands out is the squared ReLU instead of the SwiGLU approach in the FFN / MoE experts (e.g., similar to Nemotron 3 Nano and Super 30B-A3B).\n\n Anyway, it’s a pretty nice launch and addition to the open-weight ecosystem!\n\n Amazon Ergo's architecture and its Artificial Analysis Intelligence Index result at launch. Click the figure to view it at full resolution. Amazon Ergo in the LLM Architecture Gallery .\n\n Originally posted on Substack Notes ."
+    },
+    {
+      "source": "blog",
+      "name": "Sebastian Raschka, PhD",
+      "title": "What Counts as an Algorithmic Secret in LLM Research?",
+      "url": "https://sebastianraschka.com/blog/2026/algorithmic-secrets-in-llm-research.html",
+      "publishedAt": "2026-12-01T15:29:17.686Z",
+      "author": "",
+      "description": "Anthropic has benefited enormously from publicly available research, including the Transformer, scaling laws, and many advances in training…",
+      "content": "Anthropic has benefited enormously from publicly available research, including the Transformer, scaling laws, and many advances in training and post-training.\n\n So, I was a bit skeptical when I read Dario Amodei’s call to protect “algorithmic secrets” alongside model weights in We Must Pace the Frontier, Part 2 .\n\n Protect your weights from theft. Of course. When it comes to research methods, though, which ones does he think labs should keep private? “Algorithmic secrets” is broad enough to cover the kinds of research that help other labs and independent researchers keep up, and that made frontier labs like Anthropic possible in the first place.\n\n Anthropic has kept Claude’s weights private. Other US labs have shared weights for some of their models, including Google’s Gemma , OpenAI’s gpt-oss , xAI’s Grok-1 , and Meta’s Muse Spark Open .\n\n Anthropic can choose what it releases. Would it be where it is today if the labs it built on had been as guarded with their research?\n\n Research ideas have flowed from Chinese labs to US labs, too.\n\n Rotary position embeddings (RoPE), now a staple in LLMs, came from Zhuiyi’s RoFormer .\n\n Group Relative Policy Optimization (GRPO) came from DeepSeekMath . DeepSeek later used it to train DeepSeek-R1 .\n\n DeepSeek introduced multi-head latent attention (MLA) in DeepSeek-V2 . AMD later used it in Instella-MoE .\n\nSix examples of Chinese LLM research and its adoption in US models. The adoption column is qualitative. Click the figure to enlarge. For more examples and references, see The US-China Open-Weight Feedback Loop .\n\n If the labs that benefited so much from open research share less of their own work and encourage others to do the same, it looks to me like they’re pulling up the ladder.\n\n I first posted this on LinkedIn ."
+    },
+    {
+      "source": "blog",
+      "name": "Stratechery by Ben Thompson",
+      "title": "AWS re:Invent, Structural Security, Containing Agents",
+      "url": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
+      "publishedAt": "2026-12-02T11:00:00.783Z",
+      "author": "Ben Thompson",
+      "description": "AWS' big annual announcement was strikingly coherent about how to effectively deliver agentic computing; even better, it came with a new…",
+      "content": "AWS' big annual announcement was strikingly coherent about how to effectively deliver agentic computing; even better, it came with a new open weights model."
+    },
+    {
+      "source": "blog",
+      "name": "Stratechery by Ben Thompson",
+      "title": "Eero Enterprise, The AI Software Paradigm, The Middle Way of AI Software Disruption",
+      "url": "https://stratechery.com/2026/eero-enterprise-the-ai-software-paradigm-the-middle-way-of-ai-software-disruption/",
+      "publishedAt": "2026-12-01T11:00:00.143Z",
+      "author": "Ben Thompson",
+      "description": "AI software will be fundamentally different than human-written software; the real market opportunity for the frontier labs is in being the…",
+      "content": "AI software will be fundamentally different than human-written software; the real market opportunity for the frontier labs is in being the first to deliver it."
+    },
+    {
+      "source": "blog",
+      "name": "The Rundown AI",
+      "title": "Amazon, the open-weight AI lab",
+      "url": "https://therundownai.beehiiv.com/p/amazon-the-open-weight-ai-lab",
+      "publishedAt": "2026-12-02T10:00:00.014Z",
+      "author": "Zach Mink",
+      "description": "Read Online | Sign Up | Advertise Good morning, {{ first_name | AI enthusiasts }}, and welcome to our 5,839 new readers. Amazon has the AI…",
+      "content": "Read Online | Sign Up | Advertise\n\n Good morning, {{ first_name | AI enthusiasts }}, and welcome to our 5,839 new readers. Amazon has the AI chips, the cloud, and certainly the customers. What it hasn’t had is its own strong model. After a year of silence and an overhaul of its old Nova line, the tech giant looks ready to change that.\n Its new Ergo model just came out of nowhere to top the U.S. open-weight rankings, with a speed, price, and intelligence combo that plenty of AWS customers running Chinese models will suddenly have their eyes on.\n\n---\n In today’s AI rundown:\n Amazon goes open-weight with fast, cheap Ergo\n\n Meta’s Charm goes on sale through Muse\n\n Get feedback on difficult emails with AI\n\n Google’s CellGemma lands a cancer lead in the lab\n\n LATEST DEVELOPMENTS\n\n AMAZON\n 🛠️ Amazon goes open-weight with fast, cheap Ergo\n Image source: Amazon re:Invent 2026\n\n The Rundown: Amazon just released Ergo, an open-weight AI (free to download and run) that it pitches as faster and cheaper than top frontier models, while scoring above all U.S. open rivals to give companies a homegrown alternative to Chinese open leaders.\n The details:\n Artificial Analysis ranked Ergo the top U.S. open model, tied with GPT-6.1 Terra, though Amazon’s own chart has it trailing China’s Kimi K3.1 Pro on most tests.\n\n On Amazon’s own coding test, CEO Andy Jassy said Ergo finished tasks about 3.5x faster than Anthropic’s Opus 5.5 for around 1/10 of the cost, averaging $1.41.\n\n Ergo generates over 400 tokens per second, and a preview turbo mode on Amazon’s Trainium chips hits 2,200, which an AWS VP called “an insane speed.”\n\n AWS AI chief Peter DeSantis said clients fear losing access to Chinese open models, with the U.S. reportedly weighing licensing or disclosure rules for them.\n\n Amazon is also pushing hard into AI chips via its Trainium line, with sales growing at triple-digit rates and Trainium4 targeting 10x Trainium3’s compute in 2027.\n\n Why it matters: Amazon, the open AI model lab? Ergo is an out-of-nowhere comeback after a quiet year and a string of underperforming Nova models, pairing speed, price, and smarts in a package that’s hard to ignore for companies getting nervous about Chinese models. Amazon now owns the silicon, the cloud, and a strong model of its own.\n\n TOGETHER WITH ORACLE\n 🧠  Build a second brain every AI can use\n\n The Rundown: You spend 10 minutes catching Claude up on your project. Then you open ChatGPT and do it all again because your AI tools do not share memory. A second brain keeps your notes and docs in one place, and any AI tool you use can pull from it.\n In this blog, you’ll find:\n A self-improving knowledge wiki that grows on its own\n\n A way to use it from anywhere with MCP, including Claude and ChatGPT\n\n The companion notebook and code to build your own\n\n Build your second brain .\n\n META\n 🛍️ Meta’s Charm goes on sale through Muse\n Image source: Meta\n\n The Rundown: Meta just opened orders for its $299 Muse Charm, a palm-sized gadget that runs the company’s Muse agent without a phone, with Muse itself acting as the only checkout until the device reaches Meta stores Thursday.\n The details:\n The Charm is a dedicated home for Muse, the September-launched agent that Meta said in October had passed 10M users, with about a quarter using it daily.\n\n Its Tamagotchi-inspired design features a 2-inch touchscreen, front and back cameras, a fingerprint button, and a battery that lasts up to 24 hours.\n\n Bloomberg’s Mark Gurman tested Charm to order food, book a haircut, and shop, but said weak Wi-Fi or cell signals meant slower replies and missed commands.\n\n Charm comes with a free year of Verizon 5G, so the device stays online on its own, though Gurman said heavy use can eat into a free weekly AI allowance.\n\n Why it matters: OpenAI’s Jony Ive-designed device isn’t due until 2027, and Apple is still betting on the iPhone, so Meta gets a clear run at the holidays. The Charm has a cuteness rivals haven’t matched, and Muse has the users — but $299 is a big ask for a new kind of device built for tasks that are still easier on a phone or laptop.\n\n AI TRAINING\n 🧐   Get feedback on difficult emails with AI\n\n The Rundown: In this guide, you’ll have AI read a difficult email as the person getting it before you send it. You paste your draft, ask how the reader will feel and what they’ll still want to know, answer those questions, and get a rewrite in your own voice.\n Step-by-step:\n Start a new chat, paste your draft, and above it say who’s reading: their role, what they’ve planned around this, what they don’t know yet, and who they answer to\n\n Ask how they’ll feel after the first two lines, the three questions they’ll still have, and the sentence most likely to annoy them. Add: “don’t rewrite it yet”\n\n Answer each question in one line, then ask for a rewrite with the news in the first line, one clear question at the end, your voice, and under 120 words\n\n Check that the news is up top, the reason is in one sentence, every fact is accurate, and it asks for one thing. Change any word that isn’t yours and send it\n\n Pro tip: Ask how the reader will react before you ask for a rewrite. A rewrite first gives you a smoother version of the same email, with the news still buried.\n\n PRESENTED BY STACKADAPT\n 🚀  Advertising for a new era\n\n The Rundown: AI is changing the rules of marketing, but disconnected tools and fragmented workflows are still slowing teams down. StackAdapt’s Innovation Forum uncovers how marketers are putting AI to work to break down silos and spend less time on repetitive tasks and more time driving strategy and results.\n What’s on the virtual event’s agenda:\n How AI is changing the way campaigns are planned, launched, and optimized\n\n How marketing teams are turning AI experimentation into measurable business impact\n\n How StackAdapt is building AI solutions to tackle everyday marketing challenges\n\n Watch now .\n\n AI RESEARCH\n 🧬  Google’s CellGemma lands a cancer lead in the lab\n Image source: Google\n\n The Rundown: Google DeepMind released CellGemma, a free AI model that forecasts what a drug will do to a human cell before anyone runs an experiment, with lab tests showing its picks helped an immune therapy kill cancer cells that had resisted it.\n The details:\n CellGemma works like a simulator, where scientists can describe a cell and a drug or gene change, and the model predicts which genes become more or less active.\n\n Google used it to find drugs that helped CAR T, a cancer therapy made from engineered immune cells, kill thyroid tumor cells it couldn’t clear alone.\n\n To find the drugs, CellGemma ran over a million simulations covering 15,000 drugs and close to 20,000 genes before any actually went to the lab.\n\n The model is a fraction of the size of Google’s version from last year and runs on just one workstation, with Google making it free to download on Hugging Face.\n\n Why it matters: Google CEO Sundar Pichai called it an “exciting milestone for AI in biology.” CellGemma follows the simulation playbook of AlphaFold and AlphaGenome — run tons of experiments on a computer first, then save the expensive, time-consuming lab work for the best options to accelerate the entire research process.\n\n QUICK HITS\n\n COMMUNITY AI WORKFLOW OF THE DAY\n ▸ Robert built the system that runs a Tai Chi academy\n Today’s workflow comes from reader Robert Agar-Hutton :\n “I run a one-man Tai Chi Academy with my wife, and I have used Claude to build the management system behind it. It handles the website, bookings, email, and instructor training, so the academy runs on tools built around how we work.\n Claude creates and maintains the academy website. Bookings and payments are linked to a third-party payments processor. Email and the monthly newsletter are designed and sent through a system linked to an email delivery platform. The instructor training system includes pages where trainees can view videos of their training sessions.\n The main advantage is the speed of response AI gives me when I find an operational or technical bug, or when I want to add a new feature.”\n See the workflow on our Community Workflow Hub →\n\n---\n How do you use AI? Tell us for a chance to be featured in the newsletter.\n\n 🛠️ Trending AI Tools\n 🚀  Ivy Studio™ - AI-first advertising hub for marketers to plan, forecast, analyze, and optimize in one connected place*\n\n ⚙️ Amazon Ergo - Fast, cheap open-weight model for coding and AI agents\n\n 🍄  Truffle¹ - Always-on home AI computer that retrains nightly on your data\n\n 🔐  Bel-0 - Belfort’s AI preview that answers prompts without ever decrypting them\n\n *Sponsored Listing\n\n 📰  Everything else in AI today\n Switch AI launched Switch Buddy, an open-source assistant letting developers set up AI agents, connect tools, and bring teams and agents together in shared rooms. Get started .*\n Nvidia   unveiled Kyber Galaxy, a space-ready version of its Vera Rubin AI servers for data centers in orbit, co-designed with SpaceX for its solar-powered satellites.\n AI startup Tacit   introduced $499 headphones that convert silently mouthed words into typed text or AI prompts, with the first pairs set to ship to U.S. buyers in fall 2027.\n Nvidia CEO Jensen Huang   told leaders of two House committees, “I do not believe that I ever provided sensitive or confidential information” to suspected Chinese spy Alice Huang, in a closed-door interview on Tuesday.\n OpenAI’s Mark Chen reportedly informed staff not to use company AI on math that could crack encryption, writing that such a breakthrough could “melt the internet.”\n *Sponsored Listing\n\n 🎓 Highlights: News, Guides & Events\n Read our last AI newsletter: The AI slowdown, round 2\n\n Read our last Tech newsletter: SpaceX, Tesla near $4T merger\n\n Read our last Robotics newsletter: This robot is wired to living brain cells\n\n Today’s AI tool guide: Get feedback on difficult emails with AI\n\n RSVP to our next workshop on Dec. 9: Build a second brain with Claude\n\n See you soon,\n Rowan, Zach, Shubham, Jennifer, and Nate — the humans behind The Rundown"
+    },
+    {
+      "source": "blog",
+      "name": "The Rundown AI",
+      "title": "The AI slowdown, round 2 ",
+      "url": "https://therundownai.beehiiv.com/p/the-ai-slowdown-round-2",
+      "publishedAt": "2026-12-01T11:00:00.193Z",
+      "author": "Zach Mink",
+      "description": "Read Online | Sign Up | Advertise Good morning, {{ first_name | AI enthusiasts }}, and welcome to our 4,778 new readers. In September, the…",
+      "content": "Read Online | Sign Up | Advertise\n\n Good morning, {{ first_name | AI enthusiasts }}, and welcome to our 4,778 new readers. In September, the talk around AI from top labs was all about ‘pacing.’ After a brief break in the rhetoric, both Anthropic and OpenAI picked the frontier slowdown talk back up on the same day.\n With Anthropic’s Dario Amodei pushing for concrete laws that would let regulators stop training runs, and OpenAI’s Sam Altman and Greg Brockman pitching caps on how smart AI can get, the brake lights are flashing again — but getting the rest of the industry on board is still the missing piece.\n\n---\n In today’s AI rundown:\n Altman and Brockman propose capping AI’s IQ\n\n Anthropic delays its next model, asks for AI laws\n\n Talk to your AI with ChatGPT’s updated voices\n\n The AI encryption ‘bombshell’ lands as theory (for now)\n\n LATEST DEVELOPMENTS\n\n OPENAI\n 📶  Altman and Brockman propose capping AI’s IQ\n Image source: OpenAI / Sam Altman / Greg Brockman\n\n The Rundown: OpenAI just published an essay from Sam Altman and Greg Brockman calling for industry-wide caps on how far superintelligence can surpass humans, adding that it would skip building superintelligence before giving up humanity’s grip on its future.\n The details:\n The plan pairs a ceiling on AI’s intelligence relative to humans, rising as trust in safety methods grows, with proof of safeguards required before each new level.\n\n OpenAI proposed using perplexity alongside other evaluations to measure AI capabilities, calling it “our closest approximation of model IQ.”\n\n The essay asks every top lab to make the same “rather never build” pledge, and says how far AI should surpass human intelligence is for society to decide.\n\n OpenAI also said it can’t tell if rivals follow similar safety rules, citing its own September pause on training top models that came “at a real competitive cost.”\n\n Why it matters: ChatGPT was released four years ago to the day of this essay, and it’s safe to say a lot has changed — in ways that now have both OpenAI and Anthropic pushing (once again) to slow or cap the tech. But the biggest hurdle remains, since no one has a real plan to bring the rest of the industry (China included) on board.\n\n TOGETHER WITH DATADOG\n 📈  From AI pilots to proven results in 90 days\n\n The Rundown: Gartner projects that over 40% of agentic AI projects will be canceled by the end of 2027, driven by rising costs and unclear business value. Datadog’s free AI Playbook for Engineering Leaders gives you a practical framework for tying every AI initiative to an outcome you can measure.\n You’ll get:\n Four priority plays that connect AI investment to revenue, delivery speed, and customer experience\n\n Three enabling capabilities that make AI wins repeatable across teams\n\n A 90-day action checklist to move from ad-hoc AI bets to evidence-driven systems\n\n Download the free eBook .\n\n ANTHROPIC\n 🐢  Anthropic delays its next model, asks for AI laws\n Image source: Dario Amodei\n\n The Rundown: Anthropic CEO Dario Amodei published part two of his “We Must Pace the Frontier” essay, laying out five new rules he wants in a frontier AI law while also revealing that Anthropic has delayed pretraining of its next model until at least January.\n The details:\n Amodei said no specific incident caused the delay, which is meant to harden security and alignment, and will run longer if progress falls short.\n\n The company is also shifting 100+ more of its staff off capability work and onto safety and security, including several of its top leads.\n\n His proposed law would make new models wait 60 to 90 days at first before helping improve the next, with Anthropic trialing a 14-day delay to begin with.\n\n He also said voluntary pledges from labs can’t be the whole answer, warning that “all it takes is the defection of one company to put the public at risk.”\n\n Why it matters: It’s apparently pacing essay day, and Dario went further than his rival by laying out the actual law he wants. But not everyone’s buying it: former U.S. AI czar David Sacks said Anthropic’s draft is written so broadly it would also hit small startups. That’s the hard part with these essays — separating the safety case from the lobbying.\n\n AI TRAINING\n 🎙️  Talk to your AI with ChatGPT’s updated voices\n\n The Rundown: In this guide, you’ll try ChatGPT’s new voices, hear two voices read the same short passage, and check whether a spoken correction reaches the final answer.\n Step-by-step:\n Open ChatGPT’s Voice settings and choose Live where available. Pick a voice and start a new chat with the guide’s fictional workshop notice\n\n Ask it to read the notice, then try the same words with another voice. Keep the language and instructions fixed so the comparison stays useful\n\n Try a regional voice in a language you know well. Listen for clear names, dates, and numbers, and ask for a slower repeat when needed\n\n Interrupt the notice with a new date and headcount. Check that those details change while the time and budget stay fixed\n\n Ask Voice to search OpenAI’s release notes. Open its source link and check the answer rather than trusting the spoken search cue alone\n\n Pro tip: A new voice and a new model are different changes. Comparing the new Bubbie voice with your usual one does not prove a gain over GPT-Live-1.\n\n PRESENTED BY AIRIA\n 💵  Your AI bill shouldn’t be a surprise\n\n The Rundown: AI spend now comes from coding agents, copilots, and model APIs. The invoice lands weeks after the money’s gone. Airia’s free guide shows how to stop overspend before the request runs.\n This guide includes:\n The 8 places where AI spend escapes\n\n How to set per-user, team, and agent budgets\n\n A four-week rollout enforcement plan and checklist\n\n Download the guide .\n\n AI & SECURITY\n 🔒 The AI encryption ‘bombshell’ lands as theory (for now)\n Image source: CIRG / GitHub\n\n The Rundown: Anthropic published four papers on findings from an internal Claude model, including a weak spot in the new encryption built to survive future quantum computers, though the company says it poses no threat to anything in use today.\n The details:\n Many orgs are moving to “post-quantum” encryption, new standards from the U.S. NIST, since a strong enough quantum computer could break today’s codes.\n\n Claude’s method for attacking that encryption only pays off on versions far bigger than anything in use, where it would, in theory, beat the best existing attacks.\n\n Running it would also take a large quantum computer, and a panel of outside cryptographers who reviewed the work called the power needed “galactic.”\n\n The panel also expects the attack to be “improved in the near future,” and urged companies to build in backups so they can swap encryption methods quickly.\n\n Anthropic’s other papers were good news, backing a slower, possibly harder-to-attack cousin of this encryption that some other security systems already use.\n\n Why it matters: If you’re not brushed up on ( checks notes) “galactic quasi-polynomial quantum algorithms,” don’t worry — neither are we. But the rumored bombshell looks theoretical, for now. Nothing practical is at risk, though AI just found a weak spot in the encryption built to outlast quantum computers… and the tech is only getting better.\n\n QUICK HITS\n\n COMMUNITY AI WORKFLOW OF THE DAY\n ▸ Gary built a ChatGPT meal planner for life on the road\n Today’s workflow comes from reader Gary Dearing :\n “I drive a UPS sleeper team truck, so my weight-loss plan had to work on weeks when I might eat breakfast in a parked tractor and spend most of my waking hours behind the wheel. I used ChatGPT to build meals I could make at home, portion ahead, and pack for the road. I wanted food I’d look forward to eating, because the easiest food on the road is usually whatever’s for sale where I parked.\n I tell ChatGPT what I like, what I have on hand, and what I can realistically prep for a run. It proposes a bowl with ingredients, portions, and estimated nutrition, and we revise it together. I kept sodium low and made sure portions fit my calorie goals.\n I weigh every ingredient on a kitchen scale. My favorite is a fruit bowl with Greek yogurt, blueberries, strawberries, an apple, nuts, and chia seeds. I’m down to 188 pounds from 215 in July, and I’m aiming for 180 by Christmas.”\n See the workflow on our Community Workflow Hub →\n\n---\n How do you use AI? Tell us for a chance to be featured in the newsletter.\n\n 🛠️ Trending AI Tools\n 🎙️ Qwen-Audio-3.1-Live - Alibaba’s new live voice AI that handles interruptions\n\n 🧊  Hy3D 3.6 - Tencent’s new model for high-detail 3D characters and props\n\n 🏭 AWS Quick - Amazon’s AI workspace with ready-made agents\n\n 🔊  Seed Audio 1.5 - ByteDance’s AI that generates sound to match video footage\n\n 📰  Everything else in AI today\n Parallel is web search built for AI scale, giving your agent the freshest, most accurate results in as little as 200 ms. Sign up and get up to $80 in credits .*\n Nvidia is considering “expanding or replacing” members of its board in the wake of the Jensen Huang situation, according to Semafor, with action expected ahead of the CEO’s testimony in Washington this week.\n SpaceXSI   retired the Cursor name, relaunching the coding app as Grok Build with a rebuilt Agents window it says is “3x more responsive” alongside other improvements.\n AI model provider OpenRouter posted new usage data showing users spent more on Google’s models than Anthropic’s over the weekend for the first time in 2026.\n Apple   signed commercial deals with 20+ news outlets, including AP, CNN, and The Washington Post, to feed their reporting into Siri AI answers with links back to each story.\n *Sponsored Listing\n\n 🎓 Highlights: News, Guides & Events\n Read our last AI newsletter: Encryption may be AI’s next math target\n\n Read our last Tech newsletter: Neuralink’s brain chip enters the big leagues\n\n Read our last Robotics newsletter: A robot wired to living human brain cells\n\n Today’s AI tool guide: Talk to your AI with ChatGPT’s updated voices\n\n RSVP to our next workshop on Dec. 9: Build a second brain with Claude\n\n See you soon,\n Rowan, Zach, Shubham, Jennifer, and Nate — the humans behind The Rundown"
+    },
+    {
+      "source": "blog",
+      "name": "Simon Willison's Weblog",
+      "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+      "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+      "publishedAt": "2026-12-01T23:59:01.445Z",
+      "author": "",
+      "description": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year…",
+      "content": "Large CSV imports in Datasette (Datasette Advent Day 1)\n\nMy open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem.\n\n Today's covers a feature that I just landed in Datasette 1.0a46 a few hours ago: large CSV imports. You can now import CSV or TSV files of any size into a Datasette table using the browser upload tool - the files are streamed and parsed in your browser and sent to the Datasette insert API in batches.\n\n In the video I import 26,000 rows of iNaturalist observation data in just a few seconds. I then go on to show faceting to analyze data, plus a new UI for selecting and reordering the columns in a table.\n\n Tags: csv , youtube , datasette , inaturalist"
+    },
+    {
+      "source": "blog",
+      "name": "Simon Willison's Weblog",
+      "title": "datasette 1.0a46",
+      "url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+      "publishedAt": "2026-12-01T23:08:10.208Z",
+      "author": "",
+      "description": "Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new…",
+      "content": "Release: datasette 1.0a46\n\n The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas.\n\n Also in this release: row pages now list incoming many-to-one foreign key rows, in a similar format to the new many-to-many feature , e.g. at the bottom of this legislators database page for Alexandria Ocasio-Cortez :\n\n Tags: datasette"
+    },
+    {
+      "source": "blog",
+      "name": "Simon Willison's Weblog",
+      "title": "ty 1.0",
+      "url": "https://simonwillison.net/2026/Dec/1/ty/",
+      "publishedAt": "2026-12-01T21:53:09.487Z",
+      "author": "",
+      "description": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\".\n\nty is now the default and most…",
+      "content": "ty 1.0\n\nAstral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\".\n\n ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x speedup and 73% reduction in peak memory usage .\n\n It has built-in support for Django provided the django-types package is also installed.\n\n Via Hacker News\n\n Tags: django , python , openai , astral , ty"
+    },
+    {
+      "source": "blog",
+      "name": "Tomasz Tunguz",
+      "title": "2027 Predictions",
+      "url": "https://tomtunguz.com/2027-predictions/",
+      "publishedAt": "2026-12-01T00:00:00.656Z",
+      "author": "",
+      "description": "Read on tomtunguz.com → Yesterday I published my scoring of last year’s 12 predictions, 9.3 out of 12.1 Today, my 12 predictions for 2027 :\n\n1…",
+      "content": "Read on tomtunguz.com →\n Yesterday I published my scoring of last year’s 12 predictions, 9.3 out of 12. 1 Today, my 12 predictions for 2027 :\n\n 1. Enterprise spending on security tokens overtakes coding-agent tokens by Q4.\n\n Security becomes the largest line item in the AI budget, as every major company is hacked. 2\n\n 2. Corporate AI sovereignty becomes the hottest enterprise trend of 2027.\n\n Broad, realized fears of IP leakage push enterprises to own their weights, prompts, & context inside their own perimeter. The distrust now extends to zero-data-retention promises from closed-model vendors, so local & encrypted inference become the default for the most sensitive work.\n\n 3. AI advertising captures 10% of search ad revenue.\n\n Alphabet’s search business runs at a $253b annual rate, so 10% is $25b by Q4 as Google & the other labs crack monetization for answer engines. 3\n\n 4. Nvidia’s share of new AI GPU revenue falls to 50%.\n\n Nvidia’s data center revenue ran $107.6b in the quarter ended October, up 110% & its fastest product ramp ever, & analyst estimates put its share of AI accelerator revenue near 70% today. 4 Custom silicon from Google, Amazon, Meta, Microsoft, Broadcom, & OpenAI starts to take meaningful share, even as the market continues to explode.\n\n 5. US open-source models begin to exceed Chinese open-source models.\n\n Chinese labs lead the open-weight field on the Artificial Analysis Intelligence Index today. US releases close that gap by summer & pass them by December. 5\n\n 6. GPU prices double from their 2026 average.\n\n Rents for a B200 class GPU ran from $4.40 an hour in September 2025 to $8.08 in September 2026, & demand for frontier training & continuous inference keeps lifting the clearing price. Average hourly rents double again in 2027. 6\n\n 7. Phones run a Claude Fable 5.2 class model locally by December.\n\n Local accuracy per watt rose 2.3x a year to 5.3x by 2025, & the extrapolation runs 2.6x a year to 37x by 2027. 7\n\n 8. Venture-backed tech M&A finishes 2027 above $400b.\n\n PitchBook counted $465.3b of US venture-backed acquisitions in the first three quarters of 2026, a decade high & more than triple the $140.7b of all 2025. The bid for AI teams does not stop when the calendar turns, so 2027 finishes within about 15% of 2026 even as valuations cool. Venture-backed acquisitions only, IPOs excluded from the count. 8\n\n 9. New US data-center permits fall to zero in 2027.\n\n Voters rejected 40 of 41 local data-center ballot measures in November 2026, & Texas’s incoming governor pledged a statewide moratorium. Local moratoriums & threatened tariffs squeeze AI labs to find the right places to build new data centers.\n\n 10. Google ends 2027 as the leading AI lab.\n\n Each Google model sits on the Pareto frontier of capability against price. Google TPUs proved the most efficient accelerators on a cost per token basis. Google pushes further into open-source tuning, & open token routers show Google models carrying the largest share of tokens by December. 9\n\n 11. Agentic commerce reaches 30% of ecommerce volume by value.\n\n Agentic orders reached 1.3% of Black Friday 2026 orders, with agentic baskets at $230 against $104. Software agents become the default shopping channel, so value share runs ahead of order share. 10\n\n 12. American sentiment toward AI turns as the first breakout AI consumer applications succeed.\n\n Gallup found 39% of Americans saying AI does more harm than good in May 2026, up from 31% the year before, against 9% saying it does more good. 11 The first breakout AI consumer apps deliver everyday utility that skepticism cannot survive.\n\n What are your predictions for 2027?\n\n---\n\n Scoring 2026’s Predictions , published November 30, 2026, scoring 2026 Predictions at 9.3 out of 12.  ↩︎\n\n “Nobody’s Ready” : AI-Found Bugs Spark Corporate Security Spending Spree , The Information, 2026 : Goldman Sachs spends as much on AI for security as on AI for coding.  ↩︎\n\n Alphabet Q3 2026 earnings release & conference call, October 28, 2026 : Search & other advertising grew 12% to $63.35b, a $253b annual run rate, & AI Mode queries monetize below classic search. See Crossing the Trillion Dollar Chasm .  ↩︎\n\n NVIDIA, Third Quarter Fiscal 2027 results, November 17, 2026 : revenue of $115.8b & data center revenue of $107.6b, up 110% from a year earlier. Share estimates for 2026 range from 70% to 75% of AI accelerator revenue, down from a 2024 peak near 87%, per Precedence Research & Silicon Analysts; no audited share table exists, & the range reflects genuine disagreement over whether internal hyperscaler silicon is counted.  ↩︎\n\n Artificial Analysis Intelligence Index , a rolling composite of open & closed model capability, November 2026 : Chinese labs hold 8 of the 10 highest open-weight scores.  ↩︎\n\n Silicon Data GPU rental index, September 2026 : B200 class hourly rents rose from $4.40 to $8.08 in twelve months, & CoreWeave repriced 30% to 50% at lease renewal.  ↩︎\n\n Jon Saad-Falcon, Avanika Narayan, et al., “Intelligence per Watt: Measuring Intelligence Efficiency of Local AI,” Stanford University & Together AI, November 2025. arXiv:2511.07885 & the Stanford Hazy Research overview .  ↩︎\n\n PitchBook-NVCA Venture Monitor, Q3 2026 & Q4 2025 : $465.3b of US venture-backed acquisitions through Q3 2026, a decade high, against $140.7b across 1,029 acquisitions in 2025. IPOs & secondaries excluded from the acquisition figure.  ↩︎\n\n Scoring benchmark : OpenRouter rankings for routed token share, & Artificial Analysis as of November 2026 for the models sitting on the intelligence-against-price Pareto frontier.  ↩︎\n\n Forter, Black Friday 2026 commerce data, November 2026 : the average order placed by an agent reached $230 against $104 for an order placed without one, which is how value share runs ahead of order share.  ↩︎\n\n Bentley-Gallup Business in Society Survey, 2026 report : 3,270 US adults surveyed May 4 to 11, 2026, with a margin of error of plus or minus 2.4 points. 39% say AI does more harm than good, up from 31% in 2025, 9% say more good than harm, 52% say equal amounts, & 79% expect AI to reduce the number of US jobs over the next decade.  ↩︎"
+    }
+  ],
+  "podcasts": [],
+  "stats": {
+    "xBuilders": 6,
+    "totalTweets": 10,
+    "blogPosts": 10,
+    "podcastEpisodes": 0
+  }
+}
