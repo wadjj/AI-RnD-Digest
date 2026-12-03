@@ -1,14 +1,5 @@
 {
   "seenTweets": {
-    "https://twitter.com/thsottiaux/status/2123175166519992652": 1795059376586,
-    "https://twitter.com/thsottiaux/status/2123113107048501273": 1795059376586,
-    "https://twitter.com/thsottiaux/status/2122929634916679820": 1795059376586,
-    "https://twitter.com/trq212/status/2123106368492298653": 1795059376586,
-    "https://twitter.com/emollick/status/2123100302278791310": 1795059376586,
-    "https://twitter.com/emollick/status/2123097628506485174": 1795059376586,
-    "https://twitter.com/emollick/status/2123092922312925530": 1795059376586,
-    "https://twitter.com/demishassabis/status/2123116271294439748": 1795059376586,
-    "https://twitter.com/JeffDean/status/2122905202760249514": 1795059376586,
     "https://twitter.com/thsottiaux/status/2123557171321561133": 1795145155358,
     "https://twitter.com/thsottiaux/status/2123556256392847657": 1795145155358,
     "https://twitter.com/gdb/status/2123420851777220790": 1795145155358,
@@ -122,19 +113,22 @@
     "https://twitter.com/emollick/status/2127869508924637337": 1796232618088,
     "https://twitter.com/thsottiaux/status/2127987172976529572": 1796232618088,
     "https://twitter.com/demishassabis/status/2127850794989109276": 1796232618088,
-    "https://twitter.com/polynoamial/status/2127818010006290451": 1796232618088
+    "https://twitter.com/polynoamial/status/2127818010006290451": 1796232618088,
+    "https://twitter.com/emollick/status/2128566267380736350": 1796333678946,
+    "https://twitter.com/emollick/status/2128529616847667682": 1796333678946,
+    "https://twitter.com/emollick/status/2128372737324249281": 1796333678947,
+    "https://twitter.com/gdb/status/2128421415821173115": 1796333678947,
+    "https://twitter.com/gdb/status/2128346455891222668": 1796333678947,
+    "https://twitter.com/gdb/status/2128346246264082813": 1796333678947,
+    "https://twitter.com/thsottiaux/status/2128395632465576043": 1796333678947,
+    "https://twitter.com/JeffDean/status/2128388655459004626": 1796333678947,
+    "https://twitter.com/JeffDean/status/2128384715107537258": 1796333678947,
+    "https://twitter.com/_sholtodouglas/status/2128310812976816608": 1796333678947,
+    "https://twitter.com/trq212/status/2128294166715380114": 1796333678947
   },
   "seenVideos": {},
   "seenArticles": {
-    "https://stratechery.com/2026/obituaries": 1795059372317,
     "https://stratechery.com/2026/apple-permissions-update-the-new-app-paradigm-my-iphone-duo-review": 1795145150543,
-    "https://simonwillison.net/2026/Nov/18/daniel-stenberg": 1795059376586,
-    "https://simonwillison.net/2026/Nov/18/psf-end-of-year-fundraiser": 1795059376586,
-    "https://simonwillison.net/2026/Nov/17/go-proverbs": 1795059376586,
-    "https://stratechery.com/2026/nvidia-earnings-office-convergence-os-wars-ai-edition": 1795059376586,
-    "https://therundownai.beehiiv.com/p/openai-newest-release-lands-to-rough-reviews": 1795059376587,
-    "https://openai.com/index/inside-the-codex-sandbox": 1795059376588,
-    "https://tomtunguz.com/the-non-hyperscaler-half-of-nvidia": 1795059376588,
     "https://stratechery.com/2026/an-interview-with-eric-seufert-about-agentic-commerce": 1795313848241,
     "https://simonwillison.net/2026/Nov/19/postgresql-19": 1795145155359,
     "https://simonwillison.net/2026/Nov/18/llm-gemini": 1795145155359,
@@ -199,8 +193,16 @@
     "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1": 1796232618089,
     "https://simonwillison.net/2026/Dec/1/datasette-2": 1796232618089,
     "https://simonwillison.net/2026/Dec/1/ty": 1796232618089,
-    "https://tomtunguz.com/2027-predictions": 1796232618090
+    "https://tomtunguz.com/2027-predictions": 1796232618090,
+    "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html": 1796333678947,
+    "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future": 1796333678948,
+    "https://therundownai.beehiiv.com/p/bernie-sanders-declares-ai-a-national-emergency": 1796333678948,
+    "https://simonwillison.net/2026/Dec/3/matthew-prince": 1796333678948,
+    "https://simonwillison.net/2026/Dec/2/datasette-charts": 1796333678948,
+    "https://simonwillison.net/2026/Dec/2/datasette": 1796333678949,
+    "https://tomtunguz.com/dan-shiebler-office-hours-debrief": 1796333678949,
+    "https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html": 1796333678949
   },
-  "lastRunKey": "2026-12-03",
-  "lastRunAt": "2026-12-02T17:30:18.097Z"
+  "lastRunKey": "2026-12-04",
+  "lastRunAt": "2026-12-03T21:34:38.956Z"
 }

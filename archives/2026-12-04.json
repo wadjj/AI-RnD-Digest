@@ -1,0 +1,285 @@
+{
+  "generatedAt": "2026-12-03T21:34:38.945Z",
+  "runKey": "2026-12-04",
+  "source": {
+    "provider": "folo",
+    "listId": "1146999533868023808",
+    "listTitle": "AITrendPush Sources"
+  },
+  "lookbackHours": {
+    "x": 24,
+    "blogs": 72,
+    "podcasts": 336
+  },
+  "x": [
+    {
+      "source": "x",
+      "name": "Ethan Mollick",
+      "handle": "emollick",
+      "bio": "Professor @Wharton studying AI. New book, Co-Existence, is out now: https://t.co/hsDYf1xU9K My Substack: https://t.co/UIBhxu4bgq",
+      "tweets": [
+        {
+          "id": "https://twitter.com/emollick/status/2128566267380736350",
+          "text": "SETEC ASTRONOMY\n\n(No, I don't have any private cryptography knowledge I am alluding to, and this is mostly a joke. Mostly)",
+          "createdAt": "2026-12-03T19:05:19.142Z",
+          "url": "https://x.com/emollick/status/2128566267380736350",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        },
+        {
+          "id": "https://twitter.com/emollick/status/2128529616847667682",
+          "text": "We have only had real AI agents for a year or so.\n\nMoltbook and Gas Town both happened in 2026.\n---\n 🎭: Want to feel old? Gas Town came out this year\n\nLink: https://x.com/deepfates/status/2128315650204676493",
+          "createdAt": "2026-12-03T16:39:41.801Z",
+          "url": "https://x.com/emollick/status/2128529616847667682",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/deepfates/status/2128315650204676493\n🎭: Want to feel old? Gas Town came out this year\n\n Link: https://x.com/deepfates/status/2128315650204676493"
+        },
+        {
+          "id": "https://twitter.com/emollick/status/2128372737324249281",
+          "text": "The AI cyber situation has been more orderly than the nightmare scenarios. Anthropic making a big deal of Mythos galvanized government action. Cyber work with closed models seems to have mitigated risk. Now the crypto announcement before any harm done.\n\nMuddling through, for now.",
+          "createdAt": "2026-12-03T06:16:18.166Z",
+          "url": "https://x.com/emollick/status/2128372737324249281",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Greg Brockman",
+      "handle": "gdb",
+      "bio": "President & Co-Founder @OpenAI",
+      "tweets": [
+        {
+          "id": "https://twitter.com/gdb/status/2128421415821173115",
+          "text": "so many subagents on my laptop, such limited ram",
+          "createdAt": "2026-12-03T09:29:44.516Z",
+          "url": "https://x.com/gdb/status/2128421415821173115",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        },
+        {
+          "id": "https://twitter.com/gdb/status/2128346455891222668",
+          "text": "Introducing ChatGPTforce — expanding our partnership with @salesforce\n---\n Marc Benioff: Welcome ChatGPTforce! 🚀\nToday we’re expanding our partnership with @OpenAI.\nThe #1 AI CRM + ChatGPT — used by 1.2 billion people every week.\nAsk ChatGPTforce for an update on a deal. Delegate a follow-up.\nIt runs on Salesforce and Slack’s trusted agent infrastructure — using your business context and following your rules and permissions. Get more from the Salesforce investments you’ve already made and build deeper customer relationships.\n@sama @OpenAI ❤️\n\nLink: https://x.com/Benioff/status/2128244657721331746",
+          "createdAt": "2026-12-03T04:31:52.890Z",
+          "url": "https://x.com/gdb/status/2128346455891222668",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/Benioff/status/2128244657721331746\nMarc Benioff: Welcome ChatGPTforce! 🚀\nToday we’re expanding our partnership with @OpenAI.\nThe #1 AI CRM + ChatGPT — used by 1.2 billion people every week.\nAsk ChatGPTforce for an update on a deal. Delegate a follow-up.\nIt runs on Salesforce and Slack’s trusted agent infrastructure — using your business context and following your rules and permissions. Get more from the Salesforce investments you’ve already made and build deeper customer relationships.\n@sama @OpenAI ❤️\n\n Link: https://x.com/Benioff/status/2128244657721331746"
+        },
+        {
+          "id": "https://twitter.com/gdb/status/2128346246264082813",
+          "text": "Astra for unlocking artistic creativity:\n---\n Loktar 🇺🇸: A handful of Astra 6.2 scenes I've done in the last 48 hours or so.\n\n@OpenAIDevs made in my opinion one of the most artistic models out currently. It's prompt adherence is just magical.\n\nLink: https://x.com/loktar00/status/2128232990970921363",
+          "createdAt": "2026-12-03T04:31:02.381Z",
+          "url": "https://x.com/gdb/status/2128346246264082813",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/loktar00/status/2128232990970921363\nLoktar 🇺🇸: A handful of Astra 6.2 scenes I've done in the last 48 hours or so.\n\n@OpenAIDevs made in my opinion one of the most artistic models out currently. It's prompt adherence is just magical.\n\n Link: https://x.com/loktar00/status/2128232990970921363"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Tibo",
+      "handle": "thsottiaux",
+      "bio": "Codex & ChatGPT @OpenAI",
+      "tweets": [
+        {
+          "id": "https://twitter.com/thsottiaux/status/2128395632465576043",
+          "text": "My dot just confirmed that the reset is done",
+          "createdAt": "2026-12-03T07:47:17.796Z",
+          "url": "https://x.com/thsottiaux/status/2128395632465576043",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Jeff Dean",
+      "handle": "JeffDean",
+      "bio": "Co-founder & CEO of Discovery Loop. Former Chief Scientist, Google. Helped build many Google products, TPUs, Gemini, TensorFlow, MapReduce, Bigtable, ...",
+      "tweets": [
+        {
+          "id": "https://twitter.com/JeffDean/status/2128388655459004626",
+          "text": "Now that you mention it, the four of us plus my high school friend Jonathan visited Google a couple of weeks ago for the first time since we formed @DiscoLoopAI. I got my first Google visitor badge!\n\n---\n Dmitry Lyalin: @JeffDean @DiscoLoopAI @radicalvcfund @khoslaventures @lightspeedvp @kleinerperkins Wow Jeff this is amazing, rooting for you folks. Please don't be strangers.\n\nLink: https://x.com/LyalinDotCom/status/2128183313265197538",
+          "createdAt": "2026-12-03T07:19:33.018Z",
+          "url": "https://x.com/JeffDean/status/2128388655459004626",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/LyalinDotCom/status/2128183313265197538\nDmitry Lyalin: @JeffDean @DiscoLoopAI @radicalvcfund @khoslaventures @lightspeedvp @kleinerperkins Wow Jeff this is amazing, rooting for you folks. Please don't be strangers.\n\n Link: https://x.com/LyalinDotCom/status/2128183313265197538"
+        },
+        {
+          "id": "https://twitter.com/JeffDean/status/2128384715107537258",
+          "text": "AT&T was supposed to install fiber. Came to our new office location, realized they needed to drill through some concrete for the install and couldn't do it right away (nor for a couple of weeks, as it needed some sort of permits). Left us with an AT&T wireless modem for the whole company (which to be fair was better than nothing, but the bit rate was not amazing).\n\nLuckily, @OriolVinyalsML found out you can @Doordash a @Starlink at 10 AM and have it installed by 11 AM. Just don't trip on the ethernet cable that runs from the roof through the window to our networking closet.\n---\n Oriol Vinyals: Not in the founder job description:\n\n@DoorDash a @Starlink and climbing on the roof of our new Palo Alto office to get everyone online in under an hour.\n\nGrateful to build @DiscoLoopAI with my cofounders @JeffDean, @quocleix and @Sanjay_Ghemawat, our amazing founding team, and our investors.\n\nWe're accelerating science and engineering. Come join us!\n\nhttps://www.discoveryloop.com/blog/our-seed-round/\n\nLink: https://x.com/OriolVinyalsML/status/2128168225401978903",
+          "createdAt": "2026-12-03T07:03:54.667Z",
+          "url": "https://x.com/JeffDean/status/2128384715107537258",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/OriolVinyalsML/status/2128168225401978903\nOriol Vinyals: Not in the founder job description:\n\n@DoorDash a @Starlink and climbing on the roof of our new Palo Alto office to get everyone online in under an hour.\n\nGrateful to build @DiscoLoopAI with my cofounders @JeffDean, @quocleix and @Sanjay_Ghemawat, our amazing founding team, and our investors.\n\nWe're accelerating science and engineering. Come join us!\n\nhttps://www.discoveryloop.com/blog/our-seed-round/\n\n Link: https://x.com/OriolVinyalsML/status/2128168225401978903"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Sholto Douglas",
+      "handle": "_sholtodouglas",
+      "bio": "Scaling RL @AnthropicAI, ex @DeepMind - working towards intelligence too cheap to meter",
+      "tweets": [
+        {
+          "id": "https://twitter.com/_sholtodouglas/status/2128310812976816608",
+          "text": "I like this idea - I disagree with some of the details (e.g. 90 days is too long, you should start at two weeks and use that lag as a dynamic control rod the gov can adjust), and think that tight ML R&D blocks would be important - but overall agree with the sentiment. There are a bunch of mundane details you need to work out - you’d need to let people do minor updates to models because there is a huge amount of iteration that goes on in finalising a model for release\n\nThe labs shouldn’t become singletons that absorb the entire economy! That is bad for everyone.\n---\n Dwarkesh Patel: Anthropic and OpenAI should commit to publicly deploy any new model before using it for RSI.\n\nThis is the single most valuable thing they could do to help us have a sane public conversation, iterate on alignment, prevent some crazy concentration of power, and dismantle the Faustian race dynamic that comes from the belief that if you come in second, you’re locked out of superintelligence for good.\n\nhttp://dwarkesh.com/no-internal-external-gap\n\nLink: https://x.com/dwarkesh_sp/status/2128219050711134683",
+          "createdAt": "2026-12-03T02:10:14.623Z",
+          "url": "https://x.com/_sholtodouglas/status/2128310812976816608",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/dwarkesh_sp/status/2128219050711134683\nDwarkesh Patel: Anthropic and OpenAI should commit to publicly deploy any new model before using it for RSI.\n\nThis is the single most valuable thing they could do to help us have a sane public conversation, iterate on alignment, prevent some crazy concentration of power, and dismantle the Faustian race dynamic that comes from the belief that if you come in second, you’re locked out of superintelligence for good.\n\nhttp://dwarkesh.com/no-internal-external-gap\n\n Link: https://x.com/dwarkesh_sp/status/2128219050711134683"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Thariq",
+      "handle": "trq212",
+      "bio": "at your service, formerly Claude Code @anthropicai",
+      "tweets": [
+        {
+          "id": "https://twitter.com/trq212/status/2128294166715380114",
+          "text": "this seems like a good idea. beyond the RSI pacing benefits, having internal models that are more powerful than public ones has always felt against the spirit of fairness and abundance\n\nthough there are still tricky questions to work out with pricing and classifiers\n---\n Dwarkesh Patel: Anthropic and OpenAI should commit to publicly deploy any new model before using it for RSI.\n\nThis is the single most valuable thing they could do to help us have a sane public conversation, iterate on alignment, prevent some crazy concentration of power, and dismantle the Faustian race dynamic that comes from the belief that if you come in second, you’re locked out of superintelligence for good.\n\nhttp://dwarkesh.com/no-internal-external-gap\n\nLink: https://x.com/dwarkesh_sp/status/2128219050711134683",
+          "createdAt": "2026-12-03T01:04:05.328Z",
+          "url": "https://x.com/trq212/status/2128294166715380114",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/dwarkesh_sp/status/2128219050711134683\nDwarkesh Patel: Anthropic and OpenAI should commit to publicly deploy any new model before using it for RSI.\n\nThis is the single most valuable thing they could do to help us have a sane public conversation, iterate on alignment, prevent some crazy concentration of power, and dismantle the Faustian race dynamic that comes from the belief that if you come in second, you’re locked out of superintelligence for good.\n\nhttp://dwarkesh.com/no-internal-external-gap\n\n Link: https://x.com/dwarkesh_sp/status/2128219050711134683"
+        }
+      ]
+    }
+  ],
+  "blogs": [
+    {
+      "source": "blog",
+      "name": "Sebastian Raschka, PhD",
+      "title": "How Far Behind Are Open-Weight Models?",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "publishedAt": "2026-12-03T15:23:02.064Z",
+      "author": "",
+      "description": "With today’s cryptography announcements, I got curious about how far open-weight models are behind the proprietary frontier and wanted to…",
+      "content": "With today’s cryptography announcements, I got curious about how far open-weight models are behind the proprietary frontier and wanted to back this up with some numbers.\n\n So I plotted the open-weight lag from May 2024 to December 2026. The Artificial Analysis Intelligence Index is useful for comparing new releases, and the evaluations it uses change between versions. To compare models over time on a common scale, I used the Artificial Analysis Progress Index v1 .\n\n How to read this chart below? For each major pen-weight model release listed there, it takes the day its weights became public and then looked back to the first day a (publicly available) proprietary model matched or exceeded its score. The difference between those dates is the lag at release. To give a concrete example using Kimi K3.1 Pro , the day it was released it was on par with Claude Fable 5.1, which was released 64 days ago.\n\n Several flagship open-weight releases were roughly 2 to 6 months behind at launch. Llama 3.1 405B was 71 days behind, DeepSeek-R1 was 130 days behind, Kimi K3 was 95 days behind, and Amazon Ergo was 175 days behind.\n\n The stepped line tracks the best publicly available proprietary score. Each dot marks the day an open-weight model's weights became public. Its horizontal line goes back to the first proprietary model to reach that score. Click the figure to enlarge it.\n\n 64 days in the plot is the lag when Kimi’s weights became public on November 4.\n\n 93 days in the table is the lag as of December 3, 29 days after the weights release.\n\n On December 3, 2026, Claude Fable 5.2 led the proprietary frontier with a score of 368. How far back do we have to go to find the scores of the open-weight leaders?\n\n Kimi K3.1 Pro led open-weight models overall with a score of 337, a level Claude Fable 5.1 had reached 93 days earlier (about 3 months). The gap was 64 days when Kimi’s weights came out on November 4.\n\n Amazon Ergo led US open-weight models with a score of 323, a level Claude Fable 5 had reached 177 days earlier (about 6 months). The gap was 175 days when Ergo’s weights came out on December 1.\n\n That puts the Chinese and US open-weight leaders about 3 months apart by this measure. Labs may have reached these scores earlier with private models.\n\n (Source: I originally posted this on  LinkedIn .)"
+    },
+    {
+      "source": "blog",
+      "name": "Stratechery by Ben Thompson",
+      "title": "An Interview With AWS CEO Matt Garman About AWS’s Past and Future",
+      "url": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/",
+      "publishedAt": "2026-12-03T11:00:00.511Z",
+      "author": "Ben Thompson",
+      "description": "Good morning, This week’s Stratechery Interview is with AWS CEO Matt Garman. On Tuesday, Garman gave the keynote at AWS re:Invent 2026, A…",
+      "content": "Good morning,\n\n This week’s Stratechery Interview is with AWS CEO Matt Garman . On Tuesday, Garman gave the keynote at AWS re:Invent 2026 , AWS’s annual conference in Las Vegas; I wrote about Garman’s keynote yesterday . However, last week, before Thanksgiving, I both had a briefing about most of AWS’s major announcements and recorded this interview. The one thing I did not know about was the unexpected announcement of Ergo, AWS’s new open weights model, so the only relevant questions were immediately out of date.\n\n I did interview Garman previously, in April of this year , alongside OpenAI CEO Sam Altman on the occasion of OpenAI launching on AWS; that, however, meant that I didn’t have the opportunity to talk to Garman about his background and broader AWS topics beyond AI. That’s exactly what I was excited to get into in this interview.\n\n To that end, we talk about Garman’s background, including being the first product manager for AWS, how AWS has grown beyond anything he imagines, and how the service has built trust with its customers. We talk about Nitro and AWS’s chip program, including Graviton and Trainium, and why Garman is confident about AWS’s position in the supply chain and external customers. Then, we talk about two big re:Invent announcements, including DuckDB and Project Greenlight, and why Garman actually thinks they finally have a compelling productivity offering, thanks to AI.\n\n As a reminder, all Stratechery content, including interviews, is available as a podcast; click the link at the top of this email to add Stratechery to your podcast player.\n\n On to the Interview:\n\n An Interview With AWS CEO Matt Garman About AWS’s Past and Future\n\n This interview is lightly edited for clarity.\n\n Topics:\n\n The Genesis of AWS | AWS and the Long Term | Nitro and Annapurna Labs | Trainium | re:Invent 2026 | DuckDB | AWS Greenlight | Models and Office Apps\n\n The Genesis of AWS\n\n Matt Garman, welcome back to Stratechery.\n\n MG: Thank you. Appreciate you having me here.\n\n So we first talked last spring , in a joint interview with Sam Altman about Bedrock Managed Agents , and OpenAI being available on Bedrock for the first time. Given it was a joint interview, I had to skip my favorite part of these interviews, which is background. So now I get my chance, we have some shared background — we actually met in person at the Kellogg reunion this year.\n\n MG: Yeah, it was great meeting you.\n\n It was! Where did you grow up, and how did you get into the tech industry?\n\n MG: Grew up in Scottsdale, Arizona, lived there until I went to college. I went to college at Stanford and studied engineering there.\n\n It was industrial engineering, right?\n\n MG: It was. It was, as my friends like to call it “imaginary engineering”, so it wasn’t real engineering.\n\n Well, but it’s quite relevant to the stuff you’re dealing with now, isn’t it?\n\n MG: It is, but they still like to give me a hard time about it. My wife is an electrical engineer, so for her that’s engineering.\n\n (laughing) Oh got it, there you go.\n\n MG: I went to Stanford, started engineering there, and then from there — this was kind of right when the Internet boom was happening — went to work for a couple of various Internet companies. They didn’t do all that well—\n\n Most didn’t.\n\n MG: Learned a lot, yeah, it was super interesting. I learned a lot about products, learned a lot about how you think about building technology for customers. Went to Kellogg, as you mentioned, for business school and coming out of Kellogg, I’d only worked for startups, and for my internship I was interested in how a larger company built new businesses inside of an existing company and so I looked at a bunch of different companies for my internship and got a job with Amazon. In particular, Amazon was building this new business inside of the company.\n\n Right. So, just for context, this is 2005 , and this new business was going to launch the next year and change the world.\n\n MG: That’s right. And so I worked as the intern product manager for AWS, and it was still an internal project for Andy Jassy , and came back full-time as effectively the first product manager for AWS in 2006 when we launched it and now I’m 20 years in working on AWS.\n\n How many interns were working on AWS in 2005?\n\n MG: Just me, just one. I was the first product manager, it was a very small team, it was a handful of people, it was a much smaller effort then.\n\n What has surprised you, if you look back 20 years, about the development of AWS? When you go back to those initial meetings in 2005, you’re hearing about this hare-brained idea. Take me back to then, what was the thesis then? There are all these myths about it like, “We have excess capacity”, which never made any sense because you need the excess capacity. Go back to the initial foundation of AWS .\n\n MG: The actual story there was, it was a very interesting insight, it actually started with an effort to expose some of the retail data that we had to customers who were building websites, and third parties that were making — they’d make a website about interesting things about Seattle, and then it would have links to books you could buy on Amazon about Seattle, just as an example. And so we saw that and we started exposing more data to them — our images, the reviews, things like that.\n\n Oh, that’s interesting. I didn’t know this angle, actually.\n\n MG: We found people doing all sorts of interesting things and we said, “What if somebody could make all of Amazon? What would they need?”, and they would need this data, of course, but then the team sat back and said, “Well, they’d need compute, they’d need storage, they’d need a database, etc., etc.”, and so they said, “Well, what if we made those available for these companies who could make Amazon available?”.\n\n It was kind of when everybody was making everything into services, and we had this idea — I wasn’t there yet at the time — that what if you could make infrastructure into services? And so that was the thesis of the idea, and that was it. The very first services they launched were EC2 and S3 and SQS and SimpleDB and a bunch of these really building-block services. We always thought these would be very, very useful for startups and small businesses and others that were going to build things.\n\n You asked what was surprising — I didn’t think governments were going to build on that.\n\n You didn’t expect entities that big.\n\n MG: I didn’t think that it would be the U.S. government, I didn’t think that it would be Goldman Sachs, I didn’t think that it would be JPMorgan Chase, I didn’t think that it would be NATO, I didn’t think that it would be the biggest organizations in the world building on top of this. But it turns out when you build an interesting product that makes it easy to go build things, everybody wants to use it.\n\n AWS and the Long Term\n\n Was there a shift? You mentioned a bunch of the initial services, but you think about S3 and EC2 as being the original ones, and this is still a core building block, you’re paying for it as a service, but instead of buying a processor you’re buying processing time, but you still have to build the whole thing. But then on top of that you have these managed services, you mentioned the very simple databases before, but you get into much more complex ones later. Was that just a natural progression, or was there a real shift from actually not just the rudiments or the primitives of computing but actually we can go at a higher level of abstraction?\n\n MG: I think there’s the first set that were pretty natural, I’d take something like RDS , which is our managed database service, or ELB, which is kind of a managed load balancer, those were key ones where we saw people really struggling, where they needed a load balancer.\n\n They’re hard to build!\n\n MG: And it’s hard to build a load balancer, as it turned out. And you couldn’t just go buy something from Cisco or buy something off the shelf, because you’re in the cloud — they didn’t exist, so we had to build some of those things. Same for database, people were like, “I don’t want to use Oracle”, a lot of people were just running MySQL back in the day, self-hosting it, but we found out there’s a lot of struggle there.\n\n I would say probably RDS was our first kind of up-the-stack a little bit, where it was really this managed database service and that success opened us up to a whole bunch of other things, where we realized we could deliver a huge amount of value for customers by managing some of the services that they used. We quickly expanded out over time to include things like search clusters, monitoring, and a bunch of other pieces that people use and today it’s now into call centers and even into higher-level applications, of course.\n\n I think for a long time, especially at the beginning of the cloud, there was a lot of talk about how the best way to sell to enterprise is to say, “Avoid lock-in, come with us and you can take it wherever you want”, and so then people were like, “Okay, I’m only going to use compute, I’m only going to use storage, I’m only going to use a basic database” — is that gone now? Has everyone accepted that, actually, life is just so much easier if I don’t manage this complexity that doesn’t differentiate my business at all, and I’m just going to commit to Amazon and embrace all the new features?\n\n MG: I think it’s mostly that. And part of that, I think, is actually because over the last 20 years we’ve really earned the trust of customers that we’re not going to behave like the old-school folks that are going to come and sue you over your licensing rules, or hold you over the coals and raise rates when we think you can’t move.\n\n Is this because you’re a usage model? This is just the beauty of a usage model — it’s just naturally aligned with the customers.\n\n MG: I think it’s actually some of that and it’s actually like our cores — we came from retail roots, where if Amazon gets you upset, you go buy stuff somewhere else, that’s really easy to switch. We came with this mentality that you have to win the business every day and with AWS, it’s a little harder than retail but it’s not that hard at the end of the day, and with AI, it’s even easier.\n\n And so we still have this mentality that we have to win your business every single day. We try really, really hard — even with all of the prices and commodity prices that are going through the roof today — we try really hard not to raise prices for customers, we try really hard that if a customer ever tells us they want to leave AWS, we actually make it easy for them — sometimes we’ll even help them do it.\n\n Well, there’s a lot of complaints about your egress fees and stuff like that, although I think those have come down a lot.\n\n MG: Egress fees — there are bandwidth fees if you’re running inside of the cloud — but if you actually decide to migrate off, it’s completely covered and free of charge , there is no fee if you actually want to migrate off. If you want to use our networking and CDN and things, there are, of course charges for that, but it’s a service we provide. So people oftentimes conflate those things, but they’re not. If you want to migrate off, you can completely do that free of charge.\n\n It turns out most people don’t want to, though, because the service we provide is actually pretty good, and it’s actually harder to do yourself, and we actually provide great service and great security so it’s pretty rare that anyone actually ever wants to do that.\n\n Was revealing AWS’s financials the worst thing that ever happened to you? I called it the AWS IPO . Everyone’s like, “We thought you were operating like a 3% margin business” — turns out that wasn’t the case.\n\n MG: (laughing) Kind of, but not really. I will say, it’s nice not to have to have a bunch of scrutiny and things like that, but the flip side — actually, I will definitively say it was not the worst day, because it turns out that when you’re a big company or an enterprise..."
+    },
+    {
+      "source": "blog",
+      "name": "The Rundown AI",
+      "title": "Bernie Sanders declares AI a 'national emergency'",
+      "url": "https://therundownai.beehiiv.com/p/bernie-sanders-declares-ai-a-national-emergency",
+      "publishedAt": "2026-12-03T10:00:00.332Z",
+      "author": "Zach Mink",
+      "description": "Read Online | Sign Up | Advertise Good morning, {{ first_name | AI enthusiasts }}, and welcome to our 4,440 new readers. Four in five…",
+      "content": "Read Online | Sign Up | Advertise\n\n Good morning, {{ first_name | AI enthusiasts }}, and welcome to our 4,440 new readers. Four in five Americans say AI needs more regulation, and voters just spent the midterms pushing back hard on data centers. One of the most outspoken U.S. senators thinks Washington is now out of excuses.\n Bernie Sanders used a Senate floor speech to call AI a “national emergency,” warning of dangers to jobs, democracy, and human survival. That message isn’t new for him. What is changing is who has the power to act on it, with Democrats taking control of Congress once the calendar flips.\n P.S. — Marketers, you’re doing some of the most creative work with AI right now, and we want to learn from you! Show us how you’re using it in your work, and yours could be the next workflow we feature in the newsletter.\n\n---\n In today’s AI rundown:\n Bernie Sanders declares an AI emergency\n\n Nate’s Notebook: Smaller jobs = better AI\n\n How to build a hiring kit with AI\n\n Google speeds up voice with Gemini 4 Live, Translate\n\n LATEST DEVELOPMENTS\n\n BERNIE SANDERS, AI SAFETY, & REGULATION\n 🚨  Bernie Sanders declares an AI emergency\n Image source: Bernie Sanders (@SenSanders on X)\n\n The Rundown: U.S. senator Bernie Sanders declared AI a “national emergency” in a speech on the Senate floor, reading warnings from over a dozen AI lab leaders and researchers as his case for pausing advanced AI and banning superintelligence.\n The details:\n Sanders spoke of threats to the economy, jobs, privacy, and democracy itself, but said the “future existence of the human race” is his greatest concern.\n\n He said midterm voters in 46 of 47 communities backed halting or limiting data centers, and cited polling that 81% of Americans want more AI regulation.\n\n The senator said he is “not a Luddite” and that AI with oversight could aid health care, but called it “insane” to build tech many experts say can’t be controlled.\n\n Sanders intends to bring back his superintelligence ban and advanced AI pause next year, when Democrats will hold both the House and Senate.\n\n Why it matters: Only the president can declare a “national emergency,” so Sanders’ call is symbolic. A pause isn’t a new stance for him. What changes in 2027 is Democrats’ ability to pressure Trump with control of Congress. Progressives are pushing the agenda, and the midterms suggest voters may be receptive to reining in AI.\n\n TOGETHER WITH OPTIMIZELY\n 💻 AI for everyone is actually AI for... well, no one\n\n The Rundown: General-purpose AI wasn’t trained on your brand, processes, past experiments, or campaign performance. So your team makes up the difference in input, edits, and sign-offs — and that time adds up fast. Optimizely’s free virtual event, Agents in Action, is for marketing and digital teams who want AI that understands the work they’re doing.\n Inside, you’ll:\n Watch agents do real marketing, personalization, and experimentation work\n\n See what’s possible when AI works with your brand, data, and tools\n\n Leave with practical steps you can use the very next day\n\n Register for free .\n\n NATE’S NOTEBOOK\n 🧩  Nate’s Notebook: Smaller jobs = better AI\n\n The Rundown:   Each week, Rundown AI educator Nate Grahek breaks down what he’s seeing while teaching real teams to use AI.\n Nate: At Monday’s workshop , I showed a morning brief I’m building for a friend who’s an executive coach. It’s one page he can open at 7:00 and come back to before every meeting.\n I never asked Claude for “an automated morning brief.” Ask for that, and AI guesses the design, the data, and the schedule all at once. Twenty minutes later, you’re looking at a mess you don’t even want to give feedback on.\n So I chunked it. The first chat was design only: 3 versions side by side, filled with fake data. Next, fill the one I liked for a single real meeting, once. Then the rules for a sales call versus a client session. Scheduling goes last.\n That’s also my answer to the question you sent me most: should I switch to a different AI?\n Stick with the one you have. They’re all good, and when AI won’t listen, I assume the job I gave it was too big. Keep chunking, on the most expensive model you can get, until one small piece works. I call that a smoke test.\n Ironically, the time to try other models is after that. Now you have an example of the piece done right, simple enough that another person (or another model) can look at it and say yes or no. You can hand the same piece to several cheaper models at once with something like OpenRouter, and pick whichever wins on what matters for that job: cost, speed, or accuracy.\n Try it this week. Dictate this: “This is the bigger picture I’m working on. What’s the smallest piece you can handle consistently, predictably, and reliably?”\n Get that one piece working. Next week, I’ll show you how to test it properly. It’s called an eval.\n\n AI TRAINING\n 🤝  How to build a hiring kit with AI\n\n The Rundown: In this guide, you’ll build a hiring kit. You will start with what the new hire has to do, turn that into a scorecard, and build the job post and the interview questions from it. After each interview, the AI checks your notes against the scorecard.\n Step-by-step:\n Write what the person must get done in their first 90 days and first year, with numbers, and ask for a scorecard: a mission, outcomes with how you’ll know each is done, and skills\n\n Ask for a job post written from the scorecard. Have it start with the first 90 days, ask only for the outcomes needed, and include the pay\n\n Ask for one interview question per outcome, about what the candidate has actually done, with what a strong and a weak answer sound like\n\n After each interview, paste your notes with the name left out. Ask for quotes that show each outcome, what shouldn’t count, and two follow-up questions\n\n Pro tip: Save the scorecard and the four messages in a doc. For your next hire, change the outcomes and run them again.\n\n PRESENTED BY TELEPORT\n 👷  Put AI agents to work in production\n\n The Rundown: Teleport Beams is a trusted runtime for AI agents in production infrastructure. It gives teams control over agent access and visibility into their actions, without putting secrets in the agent’s environment.\n With Beams, teams can:\n Approve execution plans before agents act\n\n Resume or fork agent work from checkpoints\n\n Flag behavior that drifts from the agent’s objective\n\n Stop agents and their connections with a kill switch\n\n Explore Beams .\n\n GOOGLE\n 🗣️ Google speeds up voice with Gemini 4 Live, Translate\n Image source: Google\n\n The Rundown: Google released Gemini 4 Live and Gemini 4 Live Translate, new real-time voice models that answer and translate speech far faster than their predecessors, with both rolling out across Google’s apps and coming to its smart glasses on Dec. 10.\n The details:\n The new Live model starts talking in 0.39 seconds, down from over a second, and developers can have it watch a camera or screen and speak up unprompted.\n\n Live Translate now starts translating in 1.83 seconds, down from 3.2, and works across 70+ languages in the Google Translate app through any headphones.\n\n Gemini 4 Live ranks fourth at 79.6% on a test of AI agents handling customer service tasks, behind OpenAI’s GPT-Live-1 and voice startup Phonic’s 87.1%.\n\n Google’s Antigravity coding app also gets a voice mode, where developers can talk to their AI agents mid-task and sign off on routine steps without typing.\n\n Why it matters: Google’s voice agents don’t win every benchmark, but they do win on speed and undercut most rivals on price. Few other companies can drop a model like that into apps people already use every day, like Search, Translate, Meet, a coding tool, and smart glasses. In voice, distribution is worth more than a few leaderboard points.\n\n QUICK HITS\n\n COMMUNITY AI WORKFLOW OF THE DAY\n ▸ A reader had AI wait on hold to win nearly $3,000 in IRS relief\n Today’s workflow comes from reader J. Scott :\n “I received an IRS notice for over $5,300 in penalties and interest tied to my 2018 return. I requested penalty relief eight months earlier and never heard back. With a full workday ahead, spending hours on hold wasn’t practical, so I split the job between two tools.\n I used ChatGPT to analyze my tax documents and research the relevant IRS policies. I worked with ChatGPT to build a two-page conversation guide with specific questions and notes on what to listen for in the representative’s responses. I told Flow, an iOS AI assistant, to call the IRS, wait on hold, retry every 30 minutes if disconnected, and alert me when a human representative became available.\n From 9 AM until shortly after 4 PM, Flow handled repeated calls, disconnections, an unsuccessful two-hour hold, and eventually an IRS callback while I kept working. I personally led a 12-minute conversation using the ChatGPT guide. The result was nearly $3,000 in penalty and interest relief.”\n See the workflow on our Community Workflow Hub →\n\n---\n How do you use AI? Tell us for a chance to be featured in the newsletter.\n\n 🛠️ Trending AI Tools\n 👟  Runpod - Rent from limited Nvidia B300 supply on Secure Cloud, with 288 GB HBM3e for $10.49/hr, and deploy while capacity lasts*\n\n 🔴  Dots - OpenAI’s always-on agent, now on Plus plans worldwide\n\n ⌚ Claude for Apple Watch - Talk to Claude from your wrist, free on every plan\n\n 🗣️ Seed TTS 3.0 - ByteDance’s AI voice model you can direct line by line\n\n *Sponsored Listing\n\n 📰  Everything else in AI today\n The U.S. National Security Agency   urged operators of national security systems to speed up their switch to quantum-proof encryption, citing code-breaking findings that “Frontier SI companies” recently shared with the government.\n Jensen Huang   admitted to House lawmakers that Nvidia’s AI chips have been smuggled into China, a year and a half after insisting he’d seen “no evidence” of it.\n Jeff Dean’s Discovery Loop   raised $1.2B in seed funding three months after launch, with Geoffrey Hinton, Yann LeCun, and Fei-Fei Li among its 200+ individual backers.\n The OpenAI Foundation now ranks as the biggest U.S. charity by assets, with a tax filing putting its assets at about $167B, more than the Gates Foundation or Harvard.\n Congress   passed a new bill that clears the way for faster U.S. data center and power plant construction, also requiring the facilities to foot the bill for their own grid upgrades.\n Anthropic   said an internal Claude research model produced a counterexample to the decades-old invariant subspace problem on Hilbert spaces, and formalized the proof.\n\n 🎓 Highlights: News, Guides & Events\n Read our last AI newsletter: Amazon, the open-weight AI lab\n\n Read our last Tech newsletter: SpaceX, Tesla near $4T merger\n\n Read our last Robotics newsletter: Robot wired to brain cells\n\n Today’s AI tool guide: Build a hiring kit with AI\n\n RSVP to our Dec. 9 workshop: Build a second brain with Claude\n\n See you soon,\n Rowan, Zach, Shubham, Jennifer, and Nate — the humans behind The Rundown"
+    },
+    {
+      "source": "blog",
+      "name": "Simon Willison's Weblog",
+      "title": "Quoting Matthew Prince",
+      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+      "publishedAt": "2026-12-03T05:06:41.671Z",
+      "author": "",
+      "description": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details…",
+      "content": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards.\n\n — Matthew Prince , Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography\n\n Tags: apple , anthropic , encryption , openai , oracle , microsoft , security , google , ai-security-research , amazon , cloudflare"
+    },
+    {
+      "source": "blog",
+      "name": "Simon Willison's Weblog",
+      "title": "Datasette Charts: Datasette Advent Day 2",
+      "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+      "publishedAt": "2026-12-02T23:59:03.876Z",
+      "author": "",
+      "description": "Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on…",
+      "content": "Datasette Charts: Datasette Advent Day 2\n\n Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data.\n\n I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, calendar heatmaps and box charts.\n\n Tags: visualization , youtube , datasette , datasette-charts"
+    },
+    {
+      "source": "blog",
+      "name": "Simon Willison's Weblog",
+      "title": "datasette 1.0a47",
+      "url": "https://simonwillison.net/2026/Dec/2/datasette/",
+      "publishedAt": "2026-12-02T20:09:05.434Z",
+      "author": "",
+      "description": "Release: datasette 1.0a47 Several neat new features in today's Datasette alpha:\n\nIncoming many-to-one rows are now represented on…",
+      "content": "Release: datasette 1.0a47\n\n Several neat new features in today's Datasette alpha:\n\n Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046 .\n\n You can now re-arrange the order in which columns are shown on the table in a way that mixes the relationship columns with the regular table content. Previously the relationships always came at the end.\n\n On desktop, table columns can be dragged relative to each other, rather than having to use a separate ordering modal.\n\n This new column ordering is reflected in the URL, but is also be saved to localStorage so that when you return to a table it remembers your preferences.\n\n Related rows are displayed using a label. Datasette defaults to using a name or column table, but this release introduces the ability to configure a template like {first_name} {last_name} which brings in label data from more than one column.\n\n The label template can also now be set through the UI, allowing Datasette users to customize how different tables are presented as related rows.\n\n Here's a short video showing how the new column sorting interface works:\n\n Tags: datasette"
+    },
+    {
+      "source": "blog",
+      "name": "Tomasz Tunguz",
+      "title": "How to Build a Software Factory",
+      "url": "https://tomtunguz.com/dan-shiebler-office-hours-debrief/",
+      "publishedAt": "2026-12-03T00:00:00.013Z",
+      "author": "",
+      "description": "Read on tomtunguz.com → Artemis merged 72,000 pull requests in thirteen weeks with fewer than 25 engineers. That is more than 220 per…",
+      "content": "Read on tomtunguz.com →\n Artemis merged 72,000 pull requests in thirteen weeks with fewer than 25 engineers. That is more than 220 per engineer per week, & the most productive of them run at 250 to 300. 1 A customer request arrives through a chat box inside the product & often ships to every customer the next day.\n\n Dan Shiebler, Co-Founder & CTO at Artemis Security, joined Office Hours to explain how his team builds software at machine speed. 2 Here’s how he does it.\n\n When building costs next to nothing, the scarce act is deciding what not to build.\n\n “A lot of the problems that we face are not engineering throughput problems, but product specification and product precision problems.”\n\n The factory has three parts:\n\n Test environments that mimic production.\n\n Telemetry that catches what the tests miss.\n\n A single monorepo with one pipeline at about six deploys a day.\n\n A 500 error can trigger an agent to root cause it, write the patch, test it, & deploy it before a person reads the log. The bill arrives at the pipeline. The Artemis team bundles pull requests by test type to hold down CI costs, which is the sort of problem a team shipping tens of thousands of pull requests a month has to solve.\n\n Then the job changes. Dan ran the architect role at Abnormal Security, & he thinks everyone now holds it.\n\n “All engineers are going to become architects.”\n\n Architecture is a judgment job, & judgment is what is left when typing is free. The engineer’s edge over the agent is context & the habit of questioning a dependency the agent introduced without asking.\n\n The PRD is the instrument of refusal.\n\n “In many ways, I would say it’s the most important document, because you can build anything, and the PRD will say, We’re not going to build this, we are going to build this.”\n\n A customer asks for a big red button on the home screen. What does a PRD do when an agent can build it by lunch? It says no. Artemis fields 10 to 25 such requests a day & evaluates each with five agents across different model providers before a product manager sees it.\n\n The technical design document, the TDD, coordinated teams so they would not duplicate work.\n\n “Build something three times, as opposed to trying to really, really think hard and make sure you build it right the first time.”\n\n Dan calls the reason hidden information. You learn what you did not know by mapping it or by building it, & building is now the faster route. You still have to understand what comes back. The teams that win the next two years will spend their scarce hours on specification & verification.\n\n I’m grateful to Dan for sharing his insights at Office Hours!\n\n---\n\n Office Hours with Dan Shiebler, December 1, 2026, 24:58. The 72,000 figure, the fewer than 25 engineers, the 250 to 300 per week for the most productive engineers, the six deploys a day, & the 10 to 25 daily requests are Dan’s numbers from the recording.  ↩︎\n\n Dan Shiebler , Co-Founder & CTO, Artemis Security.  ↩︎"
+    },
+    {
+      "source": "blog",
+      "name": "Drew Breunig",
+      "title": "Silicon Valley Embraces the Franchise Player",
+      "url": "https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html",
+      "publishedAt": "2026-12-02T17:53:00.136Z",
+      "author": "Drew Breunig",
+      "description": "Builders are becoming the face of technology companies Anthropic has Boris Cherny, OpenAI has Tibo Sottiaux. Google has Varun Mohan. Grok…",
+      "content": "Builders are becoming the face of technology companies\n\n Anthropic has Boris Cherny , OpenAI has Tibo Sottiaux . Google has Varun Mohan . Grok has Lauren Tan . They’re non-marketing employees who act as a brand, support channel, and media property of the company and a product.\n\n Yesterday, I wondered aloud if we need a name for this role . One is tempted to call them corporate influencers, but they’re not quite that. They’re not primarily marketing employees; their status as product managers or engineers is an essential element of their function.\n\n You could also see them as a subgenre of Lulu Cheng Meservey’s “ Go Direct ” principle, which argues that founders need to communicate directly with their customers and audience using social media. But these people aren’t founders, and that too is essential to the role they play.\n\n Not being the CEO and/or founder gives them a few special abilities. Specifically, they can share their opinions, which are ostensibly not those of the company. They can float trial balloons, personally apologize, tease competitors, and relate to users. They’re entertaining, sincere, honest, and authentic . They’re also reachable; their DMs are open and you can see them publicly answering user questions. They’re perceived as controlling the product, both fixing things that go wrong and handing out promotions or usage resets (seemingly) at will.\n\n To achieve all this they must fit the following criteria:\n\n They’re actually building the product. They have deep knowledge of how the products work and what’s coming next. They are a critical driver, leading change.\n\n They’re not a marketing employee. The corollary to the above is that they are not marketers that are briefed by the people building the goods. (There are exceptions 1 , though.)\n\n They speak for themselves. People value them because they share their opinions in a way companies and PR releases can’t.\n\n They’re accessible. You might not get a response, but you can respond to them and their DMs are certainly open. Even if you aren’t getting a response, you can see them responding actively to other people, who are like you.\n\n They’re closer to a peer. They are users of their own product (just like you!) and down to earth in a way CEOs and founders cannot be (though you likely look up to them).\n\n They have authority. They’re not only building the product, but can shape its direction and fix things. Which is why they’re worth sending feedback to.\n\n They do not formally represent the company. This is the biggest nuance, but absolutely critical: they are not ultimately in charge.\n\n The best framework and name for these people is a borrowed term from the world of sports: franchise player . They’re not only incredible talents, putting in the work people are paying for, but also the face that a brand and organization can be grown around. What LeBron was to the Cavaliers, Jordan to the Bulls, Brady to the Patriots, Williams to the Red Sox, and Ruth to the Yankees. LeBron wasn’t just a generational player you could build a team around. He was also a great story: the kid from Akron who made good.\n\n But like LeBron, Silicon Valley’s franchise players can take their talents elsewhere. Logan Kilpatrick left OpenAI to go to Google. Boris joined Cursor for two weeks before returning to Anthropic (one can only imagine the counteroffer he received). Nikita Bier simply left X. Companies that invest in franchise players risk hard transitions, where they not only lose a talent but also a face.\n\n Still, franchise players are likely worth the premium. They’re a marketing channel native to our media environment that provides companies with another persona in their stable, along with their founder and/or CEO. We can imagine many more archetypes companies could maintain: the founder, the franchise player, the evangelist, the fixer, the mascot, the oracle…\n\n In the grand scheme of things, brands are a fairly recent innovation. When you knew your local shoemaker, because they were a local craftsperson, they didn’t need a brand. You knew them, and that helped build the trust necessary for exchange. As industrial innovations and economies of scale allowed companies to produce goods and services for an audience larger than they could feasibly create relationships with, we had to create brands. Brands, in a nutshell, are proxies for human connection. But with social media (and now AI…), it’s now feasible to return to an older model (or at least a hybrid of one) and build relationships between customers and craftspeople.\n\n---\n\n Enter your email to receive the occasional update.\n\n Logan Kilpatrick broke this rule at OpenAI, but today at Google he’s a Member of Technical Staff.  ↩"
+    }
+  ],
+  "podcasts": [],
+  "stats": {
+    "xBuilders": 6,
+    "totalTweets": 11,
+    "blogPosts": 8,
+    "podcastEpisodes": 0
+  }
+}
