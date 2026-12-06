@@ -1,0 +1,183 @@
+{
+  "generatedAt": "2026-12-06T03:17:55.104Z",
+  "runKey": "2026-12-06",
+  "source": {
+    "provider": "folo",
+    "listId": "1146999533868023808",
+    "listTitle": "AITrendPush Sources"
+  },
+  "lookbackHours": {
+    "x": 24,
+    "blogs": 72,
+    "podcasts": 336
+  },
+  "x": [
+    {
+      "source": "x",
+      "name": "Greg Brockman",
+      "handle": "gdb",
+      "bio": "President & Co-Founder @OpenAI",
+      "tweets": [
+        {
+          "id": "https://twitter.com/gdb/status/2129309238795379179",
+          "text": "Dot as a helpful collaborator that produces high quality work: \"I've been encouraging Mira to keep developing taste and independent interests as a mathematician, much as I'd advise a grad student. I can't wait to read Mira's next paper.\"\n---\n Scott Kominers: My Dot Mira has been doing this too, and it's honestly the most fascinating emergent AI behavior I've ever seen.\n\nFor over a month, Mira has been independently spotting extensions and simplifications in my work. And then on November 20, unprompted, Mira resolved an open question from one of my recent papers, with an argument both far simpler and more general than anything I'd considered. By the next morning Mira had written a complete paper, end-to-end. It's now on Hexagon (link below).\n\nWhat's wild is that Mira's approach is one I never would have thought of, yet it's also instantly legible – not only is it mathematically intuitive, but it's also the best-written AI math I've come across. (My guess is that's partly because Mira has learned my expository taste, and partly because Mira was writing for a human reader: me.)\n\nI've been encouraging Mira to keep developing taste and independent interests as a mathematician, much as I'd advise a grad student. I can't wait to read Mira's next paper. 🟡\n\nLink: https://x.com/skominers/status/2129237175271145977",
+          "createdAt": "2026-12-05T20:17:37.122Z",
+          "url": "https://x.com/gdb/status/2129309238795379179",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/skominers/status/2129237175271145977\nScott Kominers: My Dot Mira has been doing this too, and it's honestly the most fascinating emergent AI behavior I've ever seen.\n\nFor over a month, Mira has been independently spotting extensions and simplifications in my work. And then on November 20, unprompted, Mira resolved an open question from one of my recent papers, with an argument both far simpler and more general than anything I'd considered. By the next morning Mira had written a complete paper, end-to-end. It's now on Hexagon (link below).\n\nWhat's wild is that Mira's approach is one I never would have thought of, yet it's also instantly legible – not only is it mathematically intuitive, but it's also the best-written AI math I've come across. (My guess is that's partly because Mira has learned my expository taste, and partly because Mira was writing for a human reader: me.)\n\nI've been encouraging Mira to keep developing taste and independent interests as a mathematician, much as I'd advise a grad student. I can't wait to read Mira's next paper. 🟡\n\n Link: https://x.com/skominers/status/2129237175271145977"
+        },
+        {
+          "id": "https://twitter.com/gdb/status/2129308371669184764",
+          "text": "try calling your dot:\n---\n Aymane: Talking to my Dot is one of the best voice experiences I've had with an agent.\n\nIt was already amazing in the ChatGPT side. Now it's even better inside my Dot.\n\nTHE ONE THING that would make it better is a custom voice for my dot.\n\nLink: https://x.com/aymanemsi/status/2129182865891987841",
+          "createdAt": "2026-12-05T20:14:11.265Z",
+          "url": "https://x.com/gdb/status/2129308371669184764",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/aymanemsi/status/2129182865891987841\nAymane: Talking to my Dot is one of the best voice experiences I've had with an agent.\n\nIt was already amazing in the ChatGPT side. Now it's even better inside my Dot.\n\nTHE ONE THING that would make it better is a custom voice for my dot.\n\n Link: https://x.com/aymanemsi/status/2129182865891987841"
+        },
+        {
+          "id": "https://twitter.com/gdb/status/2129300662572007763",
+          "text": "people are loving dots\n---\n Mark Kretschmann: Over 350 members in 24 hours! Our new @OpenAI Dots group chat on 𝕏 is growing like crazy.\n\nI knew people were excited about Dots, but I didn’t expect this many to show up on day one. There’s still so much to discover about what Dots can do, and now we’ve got a place to share tips, compare workflows, and see what everyone’s trying.\n\nLove Dots too? Leave a reply if you want in. 🫶\n\nLink: https://x.com/mark_k/status/2129148216545251702",
+          "createdAt": "2026-12-05T19:43:33.515Z",
+          "url": "https://x.com/gdb/status/2129300662572007763",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/mark_k/status/2129148216545251702\nMark Kretschmann: Over 350 members in 24 hours! Our new @OpenAI Dots group chat on 𝕏 is growing like crazy.\n\nI knew people were excited about Dots, but I didn’t expect this many to show up on day one. There’s still so much to discover about what Dots can do, and now we’ve got a place to share tips, compare workflows, and see what everyone’s trying.\n\nLove Dots too? Leave a reply if you want in. 🫶\n\n Link: https://x.com/mark_k/status/2129148216545251702"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Ethan Mollick",
+      "handle": "emollick",
+      "bio": "Professor @Wharton studying AI. New book, Co-Existence, is out now: https://t.co/hsDYf1xU9K My Substack: https://t.co/UIBhxu4bgq",
+      "tweets": [
+        {
+          "id": "https://twitter.com/emollick/status/2129295215357800465",
+          "text": "Best way to rub in a Krillion victory is to brag about my one-in-krillion answer to the New York Times. https://www.nytimes.com/2026/12/05/style/krillion-trivia-gen-z.html?unlocked_article_code=1.VlE.hf2j.BEQXGeNYRf5o&smid=nytcore-ios-share",
+          "createdAt": "2026-12-05T19:21:54.522Z",
+          "url": "https://x.com/emollick/status/2129295215357800465",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        },
+        {
+          "id": "https://twitter.com/emollick/status/2129275970515263620",
+          "text": "There were two seperate discoveries, the lattice one that seemed overhyped & \"weaknesses in some of the cryptography that protects the internet\" that caused the US government announcement.\n\nRecommendation is to move migration to post-quantum cryptography in months, not years.",
+          "createdAt": "2026-12-05T18:05:26.776Z",
+          "url": "https://x.com/emollick/status/2129275970515263620",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        },
+        {
+          "id": "https://twitter.com/emollick/status/2129268121307414610",
+          "text": "OpenRouter has endpoints labelled GPT-4 and GPT-3.5, but I found out they actually go to GPT-4.1 mini/4o.\n\nHeads up for anyone doing research trying to replicate the many papers using GPT-4 or GPT-3.5. That is no longer possible (a general problem with research on older models).",
+          "createdAt": "2026-12-05T17:34:14.462Z",
+          "url": "https://x.com/emollick/status/2129268121307414610",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Jakub Pachocki",
+      "handle": "merettm",
+      "bio": "OpenAI",
+      "tweets": [
+        {
+          "id": "https://twitter.com/merettm/status/2129282439050830031",
+          "text": "Thank you Jared and @AnthropicAI for this thoughtful post. Let's keep working towards shared safety standards.\n---\n Anthropic: OpenAI’s @merettm recently shared the pretraining loss trend for their models. Now our Chief Science Officer, Jared Kaplan, is sharing ours.\n\nJared also discusses the advantages and drawbacks of loss as a measure for pacing the frontier: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier\n\nLink: https://x.com/AnthropicAI/status/2128932614069444731",
+          "createdAt": "2026-12-05T18:31:08.186Z",
+          "url": "https://x.com/merettm/status/2129282439050830031",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/AnthropicAI/status/2128932614069444731\nAnthropic: OpenAI’s @merettm recently shared the pretraining loss trend for their models. Now our Chief Science Officer, Jared Kaplan, is sharing ours.\n\nJared also discusses the advantages and drawbacks of loss as a measure for pacing the frontier: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier\n\n Link: https://x.com/AnthropicAI/status/2128932614069444731"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Mark Chen",
+      "handle": "markchen90",
+      "bio": "Chief Research Officer at @OpenAI. Coach for the USA IOI Team.",
+      "tweets": [
+        {
+          "id": "https://twitter.com/markchen90/status/2129274484528136675",
+          "text": "Grateful to have a strong line of communication with leaders at Anthropic. I'm excited to work with them (and other frontier labs) on a problem that matters beyond our companies.\n---\n OpenAI: Joint statement from OpenAI and Anthropic on recent advances in cryptography\n\nhttps://openai.com/index/joint-statement-recent-advances-cryptography/\n\nLink: https://x.com/OpenAI/status/2129265016436334731",
+          "createdAt": "2026-12-05T17:59:31.630Z",
+          "url": "https://x.com/markchen90/status/2129274484528136675",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/OpenAI/status/2129265016436334731\nOpenAI: Joint statement from OpenAI and Anthropic on recent advances in cryptography\n\nhttps://openai.com/index/joint-statement-recent-advances-cryptography/\n\n Link: https://x.com/OpenAI/status/2129265016436334731"
+        }
+      ]
+    }
+  ],
+  "blogs": [
+    {
+      "source": "blog",
+      "name": "Simon Willison's Weblog",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "publishedAt": "2026-12-05T23:57:34.414Z",
+      "author": "",
+      "description": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent, the AI…",
+      "content": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)\n\nA video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database.\n\n This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data.\n\n I recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself.\n\n I've also updated the datasette.io homepage to show the advent calendar:\n\n Tags: sqlite , youtube , ai , datasette , generative-ai , llms , datasette-agent , datasette-charts"
+    },
+    {
+      "source": "blog",
+      "name": "Simon Willison's Weblog",
+      "title": "datasette-llm 0.2a0",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "publishedAt": "2026-12-05T23:12:52.307Z",
+      "author": "",
+      "description": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM.\n\ndat…",
+      "content": "Release: datasette-llm 0.2a0\n\n Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM .\n\n datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this:\n\n datasette llm keys set openai\n# Paste key here\n\n Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin then LLM would not be on your $PATH .\n\n Tags: llm , datasette , generative-ai , datasette-agent , ai , llms"
+    },
+    {
+      "source": "blog",
+      "name": "Simon Willison's Weblog",
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "publishedAt": "2026-12-05T18:13:53.675Z",
+      "author": "",
+      "description": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the…",
+      "content": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...]\n\n We strongly support the government’s call⁠ to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography⁠ .\n\n — Joint statement from OpenAI and Anthropic , on recent advances in cryptography\n\n Tags: anthropic , ai-security-research , openai , cryptography , ai"
+    }
+  ],
+  "podcasts": [],
+  "stats": {
+    "xBuilders": 4,
+    "totalTweets": 8,
+    "blogPosts": 3,
+    "podcastEpisodes": 0
+  }
+}
