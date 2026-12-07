@@ -1,16 +1,5 @@
 {
   "seenTweets": {
-    "https://twitter.com/thsottiaux/status/2124614364535922870": 1795402336289,
-    "https://twitter.com/markchen90/status/2124592748099665943": 1795402336289,
-    "https://twitter.com/gdb/status/2124582684840399311": 1795402336290,
-    "https://twitter.com/polynoamial/status/2124555186043818245": 1795402336290,
-    "https://twitter.com/merettm/status/2124549218995949967": 1795402336290,
-    "https://twitter.com/demishassabis/status/2124587827027378345": 1795402336290,
-    "https://twitter.com/demishassabis/status/2124529285449011341": 1795402336290,
-    "https://twitter.com/demishassabis/status/2124584231921983959": 1795402336290,
-    "https://twitter.com/emollick/status/2124348445649768955": 1795402336290,
-    "https://twitter.com/emollick/status/2124342498625740988": 1795402336290,
-    "https://twitter.com/emollick/status/2124335219499012430": 1795402336290,
     "https://twitter.com/thsottiaux/status/2125027477877887231": 1795500426249,
     "https://twitter.com/thsottiaux/status/2124998553856844186": 1795500426249,
     "https://twitter.com/thsottiaux/status/2124923055072043052": 1795500426249,
@@ -112,14 +101,16 @@
     "https://twitter.com/emollick/status/2129275970515263620": 1796527075105,
     "https://twitter.com/emollick/status/2129268121307414610": 1796527075105,
     "https://twitter.com/merettm/status/2129282439050830031": 1796527075105,
-    "https://twitter.com/markchen90/status/2129274484528136675": 1796527075105
+    "https://twitter.com/markchen90/status/2129274484528136675": 1796527075105,
+    "https://twitter.com/gdb/status/2129711927203098814": 1796614416635,
+    "https://twitter.com/gdb/status/2129655829179904381": 1796614416635,
+    "https://twitter.com/gdb/status/2129457635930124301": 1796614416635,
+    "https://twitter.com/emollick/status/2129688734102913200": 1796614416636,
+    "https://twitter.com/emollick/status/2129636554201022496": 1796614416636,
+    "https://twitter.com/emollick/status/2129448409635406039": 1796614416636
   },
   "seenVideos": {},
   "seenArticles": {
-    "https://stratechery.com/2026/down-in-dc": 1795402333009,
-    "https://stratechery.com/2026/sharp-tech-on-video-jensens-not-coming-back-ai-shopping-the-iphone-duo": 1795402333009,
-    "https://sebastianraschka.com/blog/2026/pretraining-is-still-not-plateauing.html": 1795402336290,
-    "https://simonwillison.net/2026/Nov/22/select-styling": 1795402336290,
     "https://stratechery.com/2026/amazon-earnings-the-chip-question-about-agents": 1795666280289,
     "https://simonwillison.net/2026/Nov/24/datasette-charts": 1795500426250,
     "https://simonwillison.net/2026/Nov/24/datasette-agent": 1795500426250,
@@ -186,8 +177,10 @@
     "https://www.letta.com/blog/is-search-all-you-need": 1796442018845,
     "https://simonwillison.net/2026/Dec/5/datasette-agent": 1796527075105,
     "https://simonwillison.net/2026/Dec/5/datasette-llm": 1796527075105,
-    "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic": 1796527075105
+    "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic": 1796527075105,
+    "https://simonwillison.net/2026/Dec/6/datasette-apps": 1796614416636,
+    "https://simonwillison.net/2026/Dec/5/lawrence-lessig": 1796614416636
   },
-  "lastRunKey": "2026-12-06",
-  "lastRunAt": "2026-12-06T03:17:55.109Z"
+  "lastRunKey": "2026-12-07",
+  "lastRunAt": "2026-12-07T03:33:36.642Z"
 }
