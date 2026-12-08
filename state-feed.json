@@ -1,16 +1,5 @@
 {
   "seenTweets": {
-    "https://twitter.com/thsottiaux/status/2125027477877887231": 1795500426249,
-    "https://twitter.com/thsottiaux/status/2124998553856844186": 1795500426249,
-    "https://twitter.com/thsottiaux/status/2124923055072043052": 1795500426249,
-    "https://twitter.com/trq212/status/2124987187406275037": 1795500426249,
-    "https://twitter.com/trq212/status/2124767804247379968": 1795500426249,
-    "https://twitter.com/bcherny/status/2124961485801836573": 1795500426249,
-    "https://twitter.com/demishassabis/status/2124986746379382915": 1795500426249,
-    "https://twitter.com/demishassabis/status/2124967764532097071": 1795500426249,
-    "https://twitter.com/demishassabis/status/2124927284356542918": 1795500426249,
-    "https://twitter.com/gdb/status/2124940416072200521": 1795500426250,
-    "https://twitter.com/emollick/status/2124895744775667767": 1795500426250,
     "https://twitter.com/gdb/status/2125418102049628201": 1795582526568,
     "https://twitter.com/gdb/status/2125391380038230058": 1795582526568,
     "https://twitter.com/gdb/status/2125386640923521141": 1795582526568,
@@ -107,17 +96,15 @@
     "https://twitter.com/gdb/status/2129457635930124301": 1796614416635,
     "https://twitter.com/emollick/status/2129688734102913200": 1796614416636,
     "https://twitter.com/emollick/status/2129636554201022496": 1796614416636,
-    "https://twitter.com/emollick/status/2129448409635406039": 1796614416636
+    "https://twitter.com/emollick/status/2129448409635406039": 1796614416636,
+    "https://twitter.com/emollick/status/2130200891039064354": 1796715881101,
+    "https://twitter.com/emollick/status/2130195896524836962": 1796715881101,
+    "https://twitter.com/emollick/status/2130136492358201712": 1796715881101,
+    "https://twitter.com/_sholtodouglas/status/2130163039051960428": 1796715881101
   },
   "seenVideos": {},
   "seenArticles": {
     "https://stratechery.com/2026/amazon-earnings-the-chip-question-about-agents": 1795666280289,
-    "https://simonwillison.net/2026/Nov/24/datasette-charts": 1795500426250,
-    "https://simonwillison.net/2026/Nov/24/datasette-agent": 1795500426250,
-    "https://simonwillison.net/2026/Nov/23/glm-54": 1795500426250,
-    "https://jack-clark.net/2026/11/23/import-ai-482-huawei-kernel-benchmarks-airborne-drone-detection-and-a-national-labs-ai-science-benchmark": 1795500426250,
-    "https://therundownai.beehiiv.com/p/claude-helps-solve-math-s-biggest-open-problem": 1795500426250,
-    "https://tomtunguz.com/what-kind-of-factory-will-you-build": 1795500426250,
     "https://stratechery.com/2026/the-individual-exception": 1795753044917,
     "https://simonwillison.net/2026/Nov/24/llm-inflection-points": 1795582526569,
     "https://simonwillison.net/2026/Nov/23/ladybird": 1795582526569,
@@ -179,8 +166,15 @@
     "https://simonwillison.net/2026/Dec/5/datasette-llm": 1796527075105,
     "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic": 1796527075105,
     "https://simonwillison.net/2026/Dec/6/datasette-apps": 1796614416636,
-    "https://simonwillison.net/2026/Dec/5/lawrence-lessig": 1796614416636
+    "https://simonwillison.net/2026/Dec/5/lawrence-lessig": 1796614416636,
+    "https://simonwillison.net/2026/Dec/7/llm": 1796715881102,
+    "https://simonwillison.net/2026/Dec/7/transcribe-2": 1796715881102,
+    "https://simonwillison.net/2026/Dec/7/datasette-llm-2": 1796715881102,
+    "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai": 1796715881102,
+    "https://therundownai.beehiiv.com/p/the-nsa-quiet-brake-on-frontier-ai": 1796715881102,
+    "https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization": 1796715881102,
+    "https://tomtunguz.com/how-prices-change-with-user-sophistication-in-ai": 1796715881102
   },
-  "lastRunKey": "2026-12-07",
-  "lastRunAt": "2026-12-07T03:33:36.642Z"
+  "lastRunKey": "2026-12-08",
+  "lastRunAt": "2026-12-08T07:44:41.108Z"
 }
