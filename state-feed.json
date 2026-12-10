@@ -1,12 +1,5 @@
 {
   "seenTweets": {
-    "https://twitter.com/demishassabis/status/2125787894522544318": 1795666284216,
-    "https://twitter.com/demishassabis/status/2125663033993437651": 1795666284216,
-    "https://twitter.com/trq212/status/2125750153609163075": 1795666284216,
-    "https://twitter.com/trq212/status/2125675533761671405": 1795666284216,
-    "https://twitter.com/emollick/status/2125620479461573034": 1795666284216,
-    "https://twitter.com/gdb/status/2125525157464973661": 1795666284216,
-    "https://twitter.com/gdb/status/2125488568101736872": 1795666284216,
     "https://twitter.com/gdb/status/2126017271114195036": 1795753048065,
     "https://twitter.com/gdb/status/2125831567981297892": 1795753048065,
     "https://twitter.com/gdb/status/2125824585027272727": 1795753048065,
@@ -95,16 +88,18 @@
     "https://twitter.com/emollick/status/2130337565706420430": 1796798867348,
     "https://twitter.com/demishassabis/status/2130371548532167164": 1796798867348,
     "https://twitter.com/demishassabis/status/2130305683853906053": 1796798867348,
-    "https://twitter.com/thsottiaux/status/2130209164953841732": 1796798867348
+    "https://twitter.com/thsottiaux/status/2130209164953841732": 1796798867348,
+    "https://twitter.com/gdb/status/2130834282784636951": 1796898510495,
+    "https://twitter.com/gdb/status/2130718761158357054": 1796898510495,
+    "https://twitter.com/bcherny/status/2130776914809979363": 1796898510495,
+    "https://twitter.com/emollick/status/2130775776727335120": 1796898510495,
+    "https://twitter.com/emollick/status/2130764603239870561": 1796898510496,
+    "https://twitter.com/emollick/status/2130732477883056439": 1796898510496,
+    "https://twitter.com/janleike/status/2130744961117421727": 1796898510496
   },
   "seenVideos": {},
   "seenArticles": {
-    "https://stratechery.com/2026/amazon-earnings-the-chip-question-about-agents": 1795666280289,
     "https://stratechery.com/2026/the-individual-exception": 1795753044917,
-    "https://simonwillison.net/2026/Nov/25/scott-aaronson": 1795666284216,
-    "https://therundownai.beehiiv.com/p/three-xai-founders-want-ai-to-predict-the-future": 1795666284217,
-    "https://www.anthropic.com/research/migrating-api-to-rust": 1795666284217,
-    "https://tomtunguz.com/jevons-works-on-tokens-not-on-dollars": 1795666284217,
     "https://simonwillison.net/2026/Nov/26/jack-despain-zhou": 1795753048065,
     "https://simonwillison.net/2026/Nov/26/sqlite3-rsync": 1795753048065,
     "https://simonwillison.net/2026/Nov/26/hn-50651685": 1795753048066,
@@ -169,8 +164,16 @@
     "https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd": 1796798867348,
     "https://therundownai.beehiiv.com/p/real-time-ai-avatar-has-a-shaq-sized-moment": 1796798867348,
     "https://lovable.dev/blog/why-businesses-should-hire-a-lovable-partner": 1796798867349,
-    "https://tomtunguz.com/the-three-models-every-ai-harness-needs": 1796798867349
+    "https://tomtunguz.com/the-three-models-every-ai-harness-needs": 1796798867349,
+    "https://simonwillison.net/2026/Dec/10/claude-model-4": 1796898510496,
+    "https://simonwillison.net/2026/Dec/10/donate": 1796898510496,
+    "https://simonwillison.net/2026/Dec/9/running-local-llms": 1796898510496,
+    "https://sebastianraschka.com/blog/2026/learning-to-code-with-agents.html": 1796898510496,
+    "https://sebastianraschka.com/blog/2026/openai-pretraining-loss-vs-benchmark-scores.html": 1796898510496,
+    "https://therundownai.beehiiv.com/p/google-new-banana-brings-editing-to-the-forefront": 1796898510496,
+    "https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction": 1796898510496,
+    "https://www.letta.com/blog/december-2026-security-incident": 1796898510496
   },
-  "lastRunKey": "2026-12-09",
-  "lastRunAt": "2026-12-09T06:47:47.353Z"
+  "lastRunKey": "2026-12-10",
+  "lastRunAt": "2026-12-10T10:28:30.500Z"
 }
