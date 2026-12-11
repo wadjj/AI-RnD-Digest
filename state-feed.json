@@ -1,12 +1,5 @@
 {
   "seenTweets": {
-    "https://twitter.com/gdb/status/2126017271114195036": 1795753048065,
-    "https://twitter.com/gdb/status/2125831567981297892": 1795753048065,
-    "https://twitter.com/gdb/status/2125824585027272727": 1795753048065,
-    "https://twitter.com/thsottiaux/status/2125853628250599730": 1795753048065,
-    "https://twitter.com/emollick/status/2125831416491692310": 1795753048065,
-    "https://twitter.com/emollick/status/2125812805534183923": 1795753048065,
-    "https://twitter.com/YiTayML/status/2125814365412786299": 1795753048065,
     "https://twitter.com/emollick/status/2126481900277755941": 1795838256634,
     "https://twitter.com/emollick/status/2126465135434748034": 1795838256634,
     "https://twitter.com/emollick/status/2126345004746707119": 1795838256635,
@@ -95,15 +88,21 @@
     "https://twitter.com/emollick/status/2130775776727335120": 1796898510495,
     "https://twitter.com/emollick/status/2130764603239870561": 1796898510496,
     "https://twitter.com/emollick/status/2130732477883056439": 1796898510496,
-    "https://twitter.com/janleike/status/2130744961117421727": 1796898510496
+    "https://twitter.com/janleike/status/2130744961117421727": 1796898510496,
+    "https://twitter.com/thsottiaux/status/2131157105940038072": 1796988934911,
+    "https://twitter.com/thsottiaux/status/2131156698006159392": 1796988934911,
+    "https://twitter.com/demishassabis/status/2131152413277266196": 1796988934911,
+    "https://twitter.com/demishassabis/status/2131145670371270857": 1796988934911,
+    "https://twitter.com/demishassabis/status/2131052223035810213": 1796988934911,
+    "https://twitter.com/emollick/status/2131131371724959961": 1796988934912,
+    "https://twitter.com/emollick/status/2131128927016133094": 1796988934912,
+    "https://twitter.com/emollick/status/2131116446688153966": 1796988934912,
+    "https://twitter.com/gdb/status/2131110500176113741": 1796988934912,
+    "https://twitter.com/gdb/status/2131098252389085307": 1796988934912,
+    "https://twitter.com/bcherny/status/2131105499487887415": 1796988934912
   },
   "seenVideos": {},
   "seenArticles": {
-    "https://stratechery.com/2026/the-individual-exception": 1795753044917,
-    "https://simonwillison.net/2026/Nov/26/jack-despain-zhou": 1795753048065,
-    "https://simonwillison.net/2026/Nov/26/sqlite3-rsync": 1795753048065,
-    "https://simonwillison.net/2026/Nov/26/hn-50651685": 1795753048066,
-    "https://therundownai.beehiiv.com/p/your-ai-cheat-sheet-for-thanksgiving-dinner": 1795753048066,
     "https://simonwillison.net/2026/Nov/27/datasette-charts": 1795838256635,
     "https://simonwillison.net/2026/Nov/27/datasette-mcp": 1795838256635,
     "https://simonwillison.net/2026/Nov/25/datasette-charts": 1795838256635,
@@ -172,8 +171,16 @@
     "https://sebastianraschka.com/blog/2026/openai-pretraining-loss-vs-benchmark-scores.html": 1796898510496,
     "https://therundownai.beehiiv.com/p/google-new-banana-brings-editing-to-the-forefront": 1796898510496,
     "https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction": 1796898510496,
-    "https://www.letta.com/blog/december-2026-security-incident": 1796898510496
+    "https://www.letta.com/blog/december-2026-security-incident": 1796898510496,
+    "https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns": 1796988934912,
+    "https://stratechery.com/2026/an-interview-with-mark-gurman-about-covering-apples-past-and-future": 1796988934912,
+    "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson": 1796988934912,
+    "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations": 1796988934912,
+    "https://simonwillison.net/2026/Dec/10/sqlite-utils": 1796988934912,
+    "https://www.dbreunig.com/2026/12/10/the-revenge-of-the-slow-pace-layers-ai-progress.html": 1796988934913,
+    "https://therundownai.beehiiv.com/p/openai-tries-to-settle-the-ai-water-debate": 1796988934913,
+    "https://tomtunguz.com/seeing-the-world-through-ai": 1796988934913
   },
-  "lastRunKey": "2026-12-10",
-  "lastRunAt": "2026-12-10T10:28:30.500Z"
+  "lastRunKey": "2026-12-11",
+  "lastRunAt": "2026-12-11T11:35:34.919Z"
 }

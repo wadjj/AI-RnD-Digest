@@ -1,0 +1,277 @@
+{
+  "generatedAt": "2026-12-11T11:35:34.909Z",
+  "runKey": "2026-12-11",
+  "source": {
+    "provider": "folo",
+    "listId": "1146999533868023808",
+    "listTitle": "AITrendPush Sources"
+  },
+  "lookbackHours": {
+    "x": 24,
+    "blogs": 72,
+    "podcasts": 336
+  },
+  "x": [
+    {
+      "source": "x",
+      "name": "Tibo",
+      "handle": "thsottiaux",
+      "bio": "Codex & ChatGPT @OpenAI",
+      "tweets": [
+        {
+          "id": "https://twitter.com/thsottiaux/status/2131157105940038072",
+          "text": "What else should we improvel?\n---\n Ed Bayes: 🧼 lots of simplifications in today's release across chatgpt/codex web and desktop including:\n- simplified visual design and IA\n- recents now includes artifacts like pages and slides\n- fully customizable left sidebar\n- lots of convo cleanup - should feel snappier and smoother\n- more memory and perf improvements\n\nlet us know if you have any feedback!\n\nLink: https://x.com/edbayes/status/2131080065643667891",
+          "createdAt": "2026-12-10T22:40:23.703Z",
+          "url": "https://x.com/thsottiaux/status/2131157105940038072",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/edbayes/status/2131080065643667891\nEd Bayes: 🧼 lots of simplifications in today's release across chatgpt/codex web and desktop including:\n- simplified visual design and IA\n- recents now includes artifacts like pages and slides\n- fully customizable left sidebar\n- lots of convo cleanup - should feel snappier and smoother\n- more memory and perf improvements\n\nlet us know if you have any feedback!\n\n Link: https://x.com/edbayes/status/2131080065643667891"
+        },
+        {
+          "id": "https://twitter.com/thsottiaux/status/2131156698006159392",
+          "text": "Entering an era of leaps and breakthroughs\n---\n OpenAI: GPT-6.2 Astra wrote its own software to analyze raw cryo-electron microscopy images into a 3D map of a protein in hours—an analysis that usually takes weeks.\n\nIts maps capture fine molecular details that can help scientists understand how drugs bind to proteins and guide the design of more potent compounds. Accelerating this process could help bring new medicines to patients faster.\n\nWe built CryoAnalysisBench with @ligobiosciences to measure how well AI can help scientists turn microscope data into detailed molecular structures. It covers 100 tasks, from reconstructing 3D maps to building models that show where individual atoms sit.\n\nOver time, faster molecular structure reconstruction could give researchers insights into these dynamic interactions and help our understanding of cellular biological processes to deliver promising drug candidates.\n\nhttps://openai.com/index/reconstructing-molecular-structures-with-ai/\n\nLink: https://x.com/OpenAI/status/2131129311134650805",
+          "createdAt": "2026-12-10T22:38:46.386Z",
+          "url": "https://x.com/thsottiaux/status/2131156698006159392",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/OpenAI/status/2131129311134650805\nOpenAI: GPT-6.2 Astra wrote its own software to analyze raw cryo-electron microscopy images into a 3D map of a protein in hours—an analysis that usually takes weeks.\n\nIts maps capture fine molecular details that can help scientists understand how drugs bind to proteins and guide the design of more potent compounds. Accelerating this process could help bring new medicines to patients faster.\n\nWe built CryoAnalysisBench with @ligobiosciences to measure how well AI can help scientists turn microscope data into detailed molecular structures. It covers 100 tasks, from reconstructing 3D maps to building models that show where individual atoms sit.\n\nOver time, faster molecular structure reconstruction could give researchers insights into these dynamic interactions and help our understanding of cellular biological processes to deliver promising drug candidates.\n\nhttps://openai.com/index/reconstructing-molecular-structures-with-ai/\n\n Link: https://x.com/OpenAI/status/2131129311134650805"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Demis Hassabis",
+      "handle": "demishassabis",
+      "bio": "Nobel Laureate. Co-Founder & Chair @GoogleDeepMind; Chief Scientist of Alphabet. Founder & CEO @IsomorphicLabs. Trying to understand the nature of reality...",
+      "tweets": [
+        {
+          "id": "https://twitter.com/demishassabis/status/2131152413277266196",
+          "text": "Huge congratulations to @GMJSindarov on becoming the new World Chess Champion! Commiserations to @DGukesh too. It was a fantastic and exciting match, full of high quality fighting chess from two incredible players!!\n---\n International Chess Federation: 🇺🇿 Javokhir Sindarov becomes the 19th World Champion! 👑\n\nJavokhir wins the Salesforce FIDE World Championship 2026!\n\n#GukeshSindarov\n\nLink: https://x.com/FIDE_chess/status/2131107564267979108",
+          "createdAt": "2026-12-10T22:21:44.158Z",
+          "url": "https://x.com/demishassabis/status/2131152413277266196",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/FIDE_chess/status/2131107564267979108\nInternational Chess Federation: 🇺🇿 Javokhir Sindarov becomes the 19th World Champion! 👑\n\nJavokhir wins the Salesforce FIDE World Championship 2026!\n\n#GukeshSindarov\n\n Link: https://x.com/FIDE_chess/status/2131107564267979108"
+        },
+        {
+          "id": "https://twitter.com/demishassabis/status/2131145670371270857",
+          "text": "This is amazing! So cool...\n---\n fofr: Nano Banana 3 is really good at hiding text in a scene\n\n> make a photo with a hidden word embedded into it, make the word hard to see until you spot it, then you can't unsee it. use the word \"nano banana\", use [font], set it in [architecture style]\n\nLink: https://x.com/fofrAI/status/2131027783585239199",
+          "createdAt": "2026-12-10T21:54:57.427Z",
+          "url": "https://x.com/demishassabis/status/2131145670371270857",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/fofrAI/status/2131027783585239199\nfofr: Nano Banana 3 is really good at hiding text in a scene\n\n> make a photo with a hidden word embedded into it, make the word hard to see until you spot it, then you can't unsee it. use the word \"nano banana\", use [font], set it in [architecture style]\n\n Link: https://x.com/fofrAI/status/2131027783585239199"
+        },
+        {
+          "id": "https://twitter.com/demishassabis/status/2131052223035810213",
+          "text": "Proud to share AlphaFold Kinome! It builds on AlphaFold 3 to further accelerate disease understanding and brings us closer to the longstanding dream of creating a Virtual Cell. We’ve made all 150M+ predictions freely available - excited to see the breakthroughs it enables!\n---\n Google DeepMind: AlphaFold mapped the 3D shapes of 200M+ proteins. Now we're decoding how they communicate with each other.\n\nMeet AlphaFold Kinome: an AI model that predicts how cells process signals - bringing us one step closer to creating a virtual cell. 🧵\n\nLink: https://x.com/GoogleDeepMind/status/2131026645905551768",
+          "createdAt": "2026-12-10T15:43:37.264Z",
+          "url": "https://x.com/demishassabis/status/2131052223035810213",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/GoogleDeepMind/status/2131026645905551768\nGoogle DeepMind: AlphaFold mapped the 3D shapes of 200M+ proteins. Now we're decoding how they communicate with each other.\n\nMeet AlphaFold Kinome: an AI model that predicts how cells process signals - bringing us one step closer to creating a virtual cell. 🧵\n\n Link: https://x.com/GoogleDeepMind/status/2131026645905551768"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Ethan Mollick",
+      "handle": "emollick",
+      "bio": "Professor @Wharton studying AI. New book, Co-Existence, is out now: https://t.co/hsDYf1xU9K My Substack: https://t.co/UIBhxu4bgq",
+      "tweets": [
+        {
+          "id": "https://twitter.com/emollick/status/2131131371724959961",
+          "text": "Yowza. Nano banana 3 in a single shot: \"a stunning poster for hamlet, made completely out of the text in act 3 scene 1\" at 4000x6000 resolution.\n\nIts all there there, from opening stage directions to the conclusion of the scene, with the famous monologue in the forehead.",
+          "createdAt": "2026-12-10T20:58:08.235Z",
+          "url": "https://x.com/emollick/status/2131131371724959961",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        },
+        {
+          "id": "https://twitter.com/emollick/status/2131128927016133094",
+          "text": "The chain-of-though for the Gemini 3 models was always kind of grim, but the Gemini 4 models just seem to be so happy when things are going well.\n\nIs this a purposeful aspect of training, an artifact of CoT summarization, an emergent issue of model personality, or something else?",
+          "createdAt": "2026-12-10T20:48:25.879Z",
+          "url": "https://x.com/emollick/status/2131128927016133094",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        },
+        {
+          "id": "https://twitter.com/emollick/status/2131116446688153966",
+          "text": "The personal agents like Dot and Duet are a sign of what is coming to organizations\n\nThe pieces are the same: smart model + context + computer use = AIs that spontaneously engage in actions on your behalf\n\nAs models get better, they will work with more complex contexts & actions",
+          "createdAt": "2026-12-10T19:58:49.725Z",
+          "url": "https://x.com/emollick/status/2131116446688153966",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Greg Brockman",
+      "handle": "gdb",
+      "bio": "President & Co-Founder @OpenAI",
+      "tweets": [
+        {
+          "id": "https://twitter.com/gdb/status/2131110500176113741",
+          "text": "set up your dot!\n---\n OpenAI: Meet your dot in ChatGPT— it can help you with just about anything.\n\nLink: https://x.com/OpenAI/status/2131102053875544569",
+          "createdAt": "2026-12-10T19:35:12.384Z",
+          "url": "https://x.com/gdb/status/2131110500176113741",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/OpenAI/status/2131102053875544569\nOpenAI: Meet your dot in ChatGPT— it can help you with just about anything.\n\n Link: https://x.com/OpenAI/status/2131102053875544569"
+        },
+        {
+          "id": "https://twitter.com/gdb/status/2131098252389085307",
+          "text": "expanding our partnership with Lockheed Martin\n---\n Lockheed Martin: .@LockheedMartin 🤝 @OpenAI\n\nWe’re expanding access to ChatGPT Desktop across our enterprise and paving the way for future collaborations with OpenAI in cybersecurity, advanced technology and innovation. Read more:\n\nLink: https://x.com/LockheedMartin/status/2131031281769291973",
+          "createdAt": "2026-12-10T18:46:31.176Z",
+          "url": "https://x.com/gdb/status/2131098252389085307",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/LockheedMartin/status/2131031281769291973\nLockheed Martin: .@LockheedMartin 🤝 @OpenAI\n\nWe’re expanding access to ChatGPT Desktop across our enterprise and paving the way for future collaborations with OpenAI in cybersecurity, advanced technology and innovation. Read more:\n\n Link: https://x.com/LockheedMartin/status/2131031281769291973"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Boris Cherny",
+      "handle": "bcherny",
+      "bio": "Claude @anthropicai",
+      "tweets": [
+        {
+          "id": "https://twitter.com/bcherny/status/2131105499487887415",
+          "text": "I talk through my to-do list with Duet on walks, and by the time I’m back Claude either has a working PR or the code is already landed and ready for me to use. From the same thread, I can start a Project or a Claude Code session, or check on one that’s running on my computer.\n\nReally excited that it’s out of research preview and in many more places today. No waitlist on Pro, Max, Ultra and Team plans where it’s available. Try it and tell me what you’d change.\n---\n Claude: Claude Duet is out of research preview.\n\nIt's a proactive agent for work that checks connected tools like your email and calendar and picks up tasks without waiting to be asked.\n\nAvailable in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist.\n\nLink: https://x.com/claudeai/status/2131090969177334183",
+          "createdAt": "2026-12-10T19:15:19.254Z",
+          "url": "https://x.com/bcherny/status/2131105499487887415",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/claudeai/status/2131090969177334183\nClaude: Claude Duet is out of research preview.\n\nIt's a proactive agent for work that checks connected tools like your email and calendar and picks up tasks without waiting to be asked.\n\nAvailable in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist.\n\n Link: https://x.com/claudeai/status/2131090969177334183"
+        }
+      ]
+    }
+  ],
+  "blogs": [
+    {
+      "source": "blog",
+      "name": "Stratechery by Ben Thompson",
+      "title": "Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns",
+      "url": "https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/",
+      "publishedAt": "2026-12-11T11:00:00.095Z",
+      "author": "Ben Thompson",
+      "description": "Sharp Tech is, for the first time, available on video. You have two ways you can watch it: on YouTube or Spotify. YouTube\nSpotif…",
+      "content": "Sharp Tech is, for the first time, available on video. You have two ways you can watch it: on YouTube or Spotify.\n\n YouTube\n\n Spotify\n\n---\n\n In addition, on Sunday there will be a subscriber-only episode on the subscriber-only feed; this week’s topics include bots blocking agents, tech skepticism, The New York Times, internal models, and holiday gifts.\n\n If you haven’t yet added your subscriber feed to your podcast player, you can do so at sharptech.fm .\n\n---\n\n We are going to send out these emails about new videos every week; if you don’t want to receive them, you can update your email preferences on Passport :\n\n Have a great weekend!"
+    },
+    {
+      "source": "blog",
+      "name": "Stratechery by Ben Thompson",
+      "title": "An Interview With Mark Gurman About Covering Apple’s Past and Future",
+      "url": "https://stratechery.com/2026/an-interview-with-mark-gurman-about-covering-apples-past-and-future/",
+      "publishedAt": "2026-12-10T11:00:00.547Z",
+      "author": "Ben Thompson",
+      "description": "An interview with Mark Gurman about covering Apple, the company's risk aversion, and why its focus on apps may make it miss the agentic…",
+      "content": "An interview with Mark Gurman about covering Apple, the company's risk aversion, and why its focus on apps may make it miss the agentic future. Plus, why John Ternus has such a big job in front of him."
+    },
+    {
+      "source": "blog",
+      "name": "Simon Willison's Weblog",
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+      "publishedAt": "2026-12-11T08:30:19.282Z",
+      "author": "",
+      "description": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and…",
+      "content": "Unpatched critical vulnerabilities in orjson\n\nTrail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version.\n\n If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Removing it entirely or switching to the new meteorjson fork are two good options.\n\n You should also check that none of the software or libraries you use depend on orjson . According to gitranks it's the 155th most popular package on PyPI, with 227 million monthly downloads. Dependents include vLLM, AutoGPT, Streamlit, DSPy and many more.\n\n Tags: json , python , security"
+    },
+    {
+      "source": "blog",
+      "name": "Simon Willison's Weblog",
+      "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+      "publishedAt": "2026-12-10T23:29:13.215Z",
+      "author": "",
+      "description": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite…",
+      "content": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)\n\nI added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3 . Today's video shows how you can use the CLI tool to create and modify tables, recording those changes in a migrations.py file that can then be applied to other copies of the same database. Here's the relevant documentation .\n\n Tags: schema-migrations , sqlite , sqlite-utils"
+    },
+    {
+      "source": "blog",
+      "name": "Simon Willison's Weblog",
+      "title": "sqlite-utils 4.3",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+      "publishedAt": "2026-12-10T23:17:18.975Z",
+      "author": "",
+      "description": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite…",
+      "content": "Release: sqlite-utils 4.3\n\n As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI . Here's an example:\n\n sqlite-utils create-table creatures.db \\\n creatures id integer name text --pk id -R\nsqlite-utils add-column creatures.db \\\n creatures weight float --record\n\n -R is short for --record - in both cases it means that instead of applying the specified change to the database that change should instead be written to a migrations.py file.\n\n Having constructed that file, you can apply those migrations to a database like this:\n\n sqlite-utils migrate creatures.db\n\n Tags: sqlite-utils , schema-migrations , sqlite"
+    },
+    {
+      "source": "blog",
+      "name": "Drew Breunig",
+      "title": "The Revenge of the Slow: Pace Layers & AI Progress",
+      "url": "https://www.dbreunig.com/2026/12/10/the-revenge-of-the-slow-pace-layers-ai-progress.html",
+      "publishedAt": "2026-12-10T22:55:00.152Z",
+      "author": "Drew Breunig",
+      "description": "We Can’t Speed Things Up Without Creating Friction This week, I gave a talk at a small event titled, “Pace Layers of the AI Stack.” In it…",
+      "content": "We Can’t Speed Things Up Without Creating Friction\n\n This week, I gave a talk at a small event titled, “Pace Layers of the AI Stack.” In it, I try to apply Stewart Brand’s Pace Layer framing for the AI ecosystem to recent events. We can use money to speed up things that are normally slow (like infrastructure build out or company investments), but eventually the layers that can’t be sped up with money will slow things down (culture, sentiment, and design).\n\n Below are the slides and notes. As always, shoot me a note with any feedback, thoughts, or questions .\n\n---\n\n Back in June, I wrote about using Pace Layers as an organizing structure for the AI ecosystem . It’s proven to be a resilient model. Let’s talk about Pace Layers, how people are spending money to speed up slower layers, and why speeding things up creates friction .\n\n---\n\n Stewart Brand is a very interesting person. He’s an incredible thinker who’s been present at some of the most important moments in computing. In 1968, he ran the camera for The Mother of All Demos , when Douglas Engelbart demoed one of the first GUIs, the mouse, hypertext, and more. He created one of the first virtual communities in 1985.\n\n In 1999, he wrote a book called The Clock of the Long Now , where he introduced the idea of pace layers . I love this as a framework for making sense of, really, anything.\n\n The idea is that there are different layers, each operating at its own speed, and they feed back into each other.\n\n Some layers move really fast. They have crazy, weird ideas. They try them, throw them away, pick up new ones. That’s the fashion layer: music, design. You can come up with crazy things, it’s really cheap, but you’re not sure if they’re going to catch on.\n\n If they do catch on, maybe they get adopted by businesses, which move slower. They get turned into products. They move down to the commerce layer and start to become mass market.\n\n If that catches on, we have to realign our infrastructure around it. Infrastructure takes longer to realign, so it sits lower. Below that is governance, which makes up the regulation around that infrastructure. Then the culture of the people around it.\n\n---\n\n Brand uses this framework to talk about architecture, and how ideas move down the stack.\n\n “Fast learns, slow remembers. Fast proposes, slow disposes. Fast is discontinuous, slow is continuous. Fast gets all our attention, slow has all the power.”\n\n But he also tosses out another interesting idea: if you force a layer to move faster than its natural speed, it creates friction.\n\n Healthy ecosystems move in order. Nothing is moving too much faster than the layer below it. The friction is at a healthy rate. You want some slippage between the layers, to inform them, to give them a site for negotiation. But not too much.\n\n---\n\n Pace Layers are the best way I’ve found to conceptualize the AI ecosystem, because AI is reformatting and reconfiguring everything we’re doing. It’s so broad, working across a wide range of layers.\n\n At the top, people are coming up with new prompts to put into their models. They come up with these every day. It’s very cheap. The good ones become skills and tools, which are slightly more formalized. Those inform the agent harnesses and sometimes the models themselves.\n\n Here’s an example: In the first year after ChatGPT came out, before models were reasoning, someone stumbled across a prompting strategy. They realized the model would give a better answer if, at the end of the question, they added a few words: “think step by step.”\n\n That was it. It was the simplest hack.\n\n But suddenly you realize: oh, these models reason by generating tokens , which allow them to search, backtrack, and enrich the context. Thinking step-by-step greatly improved what models can do.\n\n This simple prompt led to the creation of new types of synthetic data, expert created data, and (eventually) reasoning models. Without reasoning models we wouldn’t have agents. And it all started with a sentence in a prompt. It flowed down the stack.\n\n But it took time. Prompting is fast, model training is slow.\n\n---\n\n Today I want to make the following case:\n\n You can move some layers faster with money.\n\n But this creates friction with the layers you can’t move faster with money.\n\n And the slowest layer you depend on sets your ultimate pace.\n\n You will think you’re moving really fast. Then, all of a sudden, the slow layer wakes up, and you realize you haven’t paid off that layer. Now you have to figure it out.\n\n---\n\n Let’s first look at a macro example: data centers.\n\n Chips outpace infrastructure.\n\n Chips sit higher in the pace layers than infrastructure. There’s a great New Yorker article about building computer chips , and how they’re perhaps the most complicated thing humans have ever built. Even then, it’s still faster than infrastructure.\n\n---\n\n Late last year, Satya Nadella, CEO of Microsoft, said :\n\n The biggest issue we are now having is not a compute glut, but it’s power… you may actually have a bunch of chips sitting in inventory that I can’t plug in.\n\n It takes time to get local approvals. More time to hire construction workers, build the building, and connect it to utilities.\n\n---\n\n But you can move infrastructure faster. A few people thought, “We can solve this problem with money.”\n\n These are the turbines SpaceX set up, just across the state line, outside the regulations of the state their data center is in, to bus in the power. They couldn’t get utility hookups, so they trucked in turbines and fired them up.\n\n And now there’s a shortage of second-hand replacement turbines for airplanes, because others are stealing this move.\n\n They are using money to force the power layer to go faster.\n\n---\n\n But this upsets the slow layers.\n\n This is from a New York Times article earlier this week showing you can see the pollution these things are creating from space . I am sure this isn’t a surprise to the people living nearby…\n\n---\n\n Data centers lost 46 out of 47 local ballots in the midterms. And they didn’t lose by a little. They lost by a lot. Harwood, North Dakota was the only win.\n\n As stories about turbine pollution spread, this will only get worse.\n\n This is the revenge of the slow layers. Builders came to towns and tried to work around local processes, skipping the community discussion sessions and all the other municipal things that take time . Deals were approved in closed rooms. The data center backlash is a complex issue, but pushing layers to move faster than usual is generating feedback from layers that can’t, or won’t, speed up easily.\n\n---\n\n And it’s not slowing down. Just yesterday, Josh Hawley introduced a data center moratorium bill. He’s the first Republican at the federal level to do such a thing.\n\n---\n\n Pushing a layer faster creates friction.\n\n That’s the macro view. Or rather, that’s the view from lower in the pace layers, where culture, infrastructure, governance, and regulation push against each other. We’re trying to move them faster, and that creates friction.\n\n Eventually the slow layers wake up. You can only outrun them for so long.\n\n---\n\n But let’s zoom up to the software side.\n\n The AI ecosystem moves so quickly. And yet, there are a lot of slow things around the software stack that we haven’t had enough time to properly improve. You can’t accelerate them at the same rate models are advancing.\n\n Technological capability outpaces product design.\n\n---\n\n After the midterms, when the data centers lost, Nilay Patel, the editor-in-chief of The Verge, had this to say on The Vergecast :\n\n The products aren’t good enough to sell people on the costs. You cannot tell people that you have to listen to the whine of a data center in their backyard for AI overviews and some of the most hilarious deep fake slop in history.\n\n It’s not worth it. It just isn’t worth it to anyone. And agents aren’t real and they might not be being used the way that anyone wants them to yet. All these companies are spending more than they’re making on these products. Refrigerators holding blood storage in Europe are being hacked.\n\n The costs are too high. The benefits are not real. And if you connect that to corruption, you’re like, in order to impose these costs on me, these CEOs are in the White House shaking Trump’s hand, renaming it to the Gulf of America, paying for this ballroom that we don’t want. It’s obvious crypto-corruption, and it’s still slop.\n\n The AI industry will not get out of it until they make better products. Until everyone can see without needing to be convinced, without needing an ad campaign, without any of this stuff that just using these products makes your life better.\n\n If you’re someone like me, who uses agents and hands things off to them: it’s important to recognize that you’re the outlier.\n\n People rarely use AI. The products don’t matter to them.\n\n---\n\n This is a slide from Benedict Evans’ latest presentation, “AI Questions.” Generative AI use at work is on the left, and non-work use is on the right.\n\n You can see that use is picking up. But it’s really only picking up for rare usage. The amount of people using AI every day is essentially flat.\n\n The daily group, the weirdos, the people like me, the 10%: they’ve already gone all in. Well, not all in, but they’re using it daily.\n\n Everybody else is abstaining. Because the products aren’t good enough.\n\n---\n\n We have one product-market fit. One .\n\n The product-market fit we have is coding. There are seeds elsewhere, but they pale against coding. If we were to plot these by token use, coding’s advantage would be even more stark.\n\n We still need to figure out the product design for everything else .\n\n---\n\n There’s a Henry Ford quote that gets cited a lot. But as with most great quotes, people forget the context it existed within.\n\n The quote is: “If I had asked customers what they wanted, they would have said a faster horse.”\n\n It’s true. But we forget that for quite a while a faster horse was exactly the product being shipped .\n\n This is what’s called a high wheeler . When the internal combustion engine first came out, this is what they built cars to look like.\n\n Why? Because none of the other layers had caught up yet.\n\n Were there paved roads? No. So you needed giant wheels to get through all the horse paths. Were there still horses and carts and buggies everywhere? Yes. So we used the exact same parts we were making for everything else.\n\n So we built faster horses.\n\n To make the automobile, we had to wait for the other layers to catch up. Paved roads. Different production processes. Gas stations. All of the pace layers underneath. Only then could we start to imagine the ideal product the new technology enabled, which would appeal to the masses.\n\n---\n\n Let’s look at more recent history.\n\n When mobile phones first connected to the internet, our “faster horses” looked like the phone on the left. It still looked like and acted like a phone. Internet on the phone was Wireless Application Protocol . No one used it. It was text only, delivered through a screen the size of a postage stamp, and we had to type with a number pad.\n\n An engine made a faster horse first. The internet made a connected phone first.\n\n Then the iPhone arrived, which refigured what a phone looked like, how it behaved. It brought us apps. Large screens, responsive touchscreens, and faster networks enabled Apple to design an optimal experience for internet on your phone.\n\n ChatGPT came out at the end of 2022. It’s been four years since then, and it feels like we’ve come really far.\n\n But at the same time, the interface is essentially the same. It’s text chat. The models have changed so much, but the product itself, the design, the UX around it, has remained the same.\n\n From a product perspective, with chat, we’re still on the left. We’re waiting for the enabling layers to catch up, and for design to follow. Personal agents like Muse and Dot are starting to push new patterns, but it’s all still text chat.\n\n---\n\n So,..."
+    },
+    {
+      "source": "blog",
+      "name": "The Rundown AI",
+      "title": "OpenAI tries to settle the AI water debate",
+      "url": "https://therundownai.beehiiv.com/p/openai-tries-to-settle-the-ai-water-debate",
+      "publishedAt": "2026-12-10T11:00:00.866Z",
+      "author": "Zach Mink",
+      "description": "Read Online | Sign Up | Advertise Good morning, {{ first_name | AI enthusiasts }}, and welcome to our 4,906 new readers. Outside of…",
+      "content": "Read Online | Sign Up | Advertise\n\n Good morning, {{ first_name | AI enthusiasts }}, and welcome to our 4,906 new readers. Outside of potentially ending the world, the environmental toll might be the single biggest critique from the anti-AI crowd. But how much of it really holds up? Not much, if you ask OpenAI.\n The company’s latest report dives into ChatGPT’s water and electricity use, with totals small enough to count in sesame seeds and teaspoons. For your next shower thought: that water could cover 30M typical prompts!\n P.S. — Got Copilot questions? Join our free workshop on Tuesday to get them answered live by a member of Microsoft’s team, and learn how to build a slide deck in Copilot with Rundown AI Educator Nate Grahek.   Save your seat here .\n\n---\n In today’s AI rundown:\n OpenAI enters AI’s water fight with its own numbers\n\n Nate’s Notebook: Which AI? Start with your context\n\n Talk to your AI instead of typing\n\n Google’s Gemini agent gets coworkers of its own\n\n LATEST DEVELOPMENTS\n\n OPENAI\n 💧  OpenAI enters AI’s water fight with its own numbers\n Image source: OpenAI\n\n The Rundown: OpenAI just published a study estimating the electricity and water behind ChatGPT and Codex, saying a typical query takes about as much energy as a TV running for 15 seconds — wading into the fight over AI’s environmental cost.\n The details:\n OpenAI puts a typical query at a sesame seed’s worth of data center water, below Google’s five drops for Gemini, and a separate fifth of a teaspoon at power plants.\n\n The average query needed about a quarter less electricity in July than in March, and roughly half the data center water, mostly thanks to software gains.\n\n The study covers only about a quarter of inference capacity and leaves out training, with OpenAI calling it a “snapshot” of one month, not full accounting.\n\n Karen Hao’s Empire of AI, a book AI water critics point to, was corrected last December after a unit error made a data center’s water use look 1,000x worse.\n\n Why it matters: Water usage is one of the major talking points of the anti-AI crowd, but if numbers from top labs are to be believed, that argument is either misinformed or misplaced, at least on the H2O front. Will OpenAI’s data change minds? Probably not, especially with the anger shifting to the data centers going up in people’s backyards.\n\n TOGETHER WITH PAVE\n 📊  Stuck living in a spreadsheet?\n\n The Rundown: Pave replaces clunky spreadsheets with customizable apps you can edit, share, and connect to 350+ tools. No spreadsheet? No problem. Just describe the app you want, and Pave builds it in minutes.\n Swap spreadsheet wrangling for:\n Up-to-date reports, with no version chaos\n\n Workflows that run themselves\n\n One place for your data, with custom permissions\n\n Try Pave Free .\n\n NATE’S NOTEBOOK\n 🗂️  Nate’s Notebook: Which AI? Start with your context\n\n The Rundown: Each week, Rundown AI educator Nate Grahek breaks down what he’s seeing while teaching real teams to use AI.\n Nate: The first thing people ask me is which AI they should be using.\n I think that question matters less every month. The leading labs keep leapfrogging each other, and the models are close to a commodity. In my experience, what decides if you get real work done is everything around the model. AI is only as good as how well it knows you and your role, and how easily you can connect it to your data without repeating yourself over and over.\n For many of you, the choice is already made: Copilot is the only AI your company has approved. Here’s the upside: Microsoft already has so much of that context with your emails, meetings, chats, and files.\n Copilot has Projects, which I’ve taught for over a year as the simplest way to stop repeating yourself. It also has Work IQ, which I think of as a custom project for your whole company that nobody had to build.\n Keeping one person’s context organized is hard. Doing it for an entire company, person by person, is exponentially harder. If I’m betting on who gets that right, I’m betting on Microsoft.\n Then there’s PowerPoint. Copilot builds the deck, then gets in and works on it right there next to you. The Claude and ChatGPT add-ins for PowerPoint have always felt clunky to me, and it’s no surprise that Copilot is strong here.\n We’re just scratching the surface. I’ll share more at my free workshop next Tuesday, and someone from Microsoft’s Copilot product team will join to answer your questions.\n\n AI TRAINING\n 🎤  Talk to your AI instead of typing\n\n The Rundown: In this guide, you’ll turn on the microphone, say a full request out loud, check the text, and respond by voice. Talking is about three times faster than typing on a phone, so it’s an easy way to give AI the background it needs.\n Step-by-step:\n Turn on the microphone in the message box: Dictate in ChatGPT or the microphone icon in Claude or the Gemini app\n\n Say what you need in one sentence, then add the background: who it’s for, the deadlines, and what can’t move. End with what you want back, and don’t send yet\n\n Read the text from start to finish, fix any name, number, date, or time that came out wrong, and send it\n\n To change the answer, select the microphone and say what changed, like a new deadline. Ask it to tell you what changed, check the text, and send it\n\n For a spoken conversation, select Start Voice in ChatGPT, the sound wave icon next to the microphone in Claude, or Live in the Gemini phone app\n\n Pro tip: End every request you dictate with “Ask me about anything that’s unclear.” The AI sorts out the ramble, and its questions catch what you forgot to say.\n\n PRESENTED BY DATADOG\n 🛡️ How attackers abuse AI apps, and how to stop them\n\n The Rundown: In one red-team test, a single email with a hidden prompt poisoned a company’s M365 Copilot, which then served employees fraudulent bank details. Datadog’s free AI Security Best Practices Guide maps real attacks like this to MITRE ATLAS and shows how to detect and stop them.\n You’ll learn about:\n How exposed credentials and misconfigured AI infrastructure give attackers a way in\n\n How poisoned models, datasets, and third-party libraries compromise your supply chain\n\n How to catch prompt injection and data exfiltration at your AI interfaces\n\n Download the free guide .\n\n GOOGLE\n 🤝  Google’s Gemini agent gets coworkers of its own\n Image source: Google\n\n The Rundown: Google opened its Gemini work agent to companies around the world, building it into Workspace apps like Gmail and Docs and also previewing minis, AI coworker agents that can have a company email address of their own.\n The details:\n Gemini agent debuted with select companies in October and takes goals rather than step-by-step prompts, working across Gmail, Slack, and other apps.\n\n Google’s Frank Tisellano called it the “same agent everywhere,” sharing one memory and set of skills across Gmail, Docs, and the standalone Gemini app.\n\n Minis are Google’s take on specialized coworker agents, which can be private or shared by a team, with team versions getting a Workspace account of their own.\n\n Google said the model behind a task “may not be a Google model,” with Claude already an admin option and OpenAI previews coming next week.\n\n Why it matters: Context is king, and one agent with memory across Gmail, Docs, Chat, and more is a selling point only Microsoft can match. Google’s agent and Minis are an appealing option for anyone who works heavily across its ecosystem, and being able to call on rival models is a nice bonus for those still partial to other frontier options.\n\n QUICK HITS\n\n COMMUNITY AI WORKFLOW OF THE DAY\n ▸ Michel built a self-updating company stats dashboard\n Today’s workflow comes from reader Michel Abood :\n “I built a password-protected company stats dashboard that shows the numbers I need most on one page, updated on a schedule. It gives me a quick, at-a-glance view of company performance without pulling reports by hand.\n I explained what I wanted to see: monthly sales, yearly sales, top 10 SKUs, current inventory, and inbound inventory. I asked Claude Cowork to walk me through the whole process step by step. I built the dashboard using Claude Code, Railway, Supabase, GitHub, and hosted it on Vercel. Within 2 hours, I had a working prototype, and about another hour later I had a final version.\n We have a back-end system that has all our sales and inventory data. I had Claude Cowork open its own browser and watch me as I navigated those pages. I did it once, and it managed to replicate that on a scheduled basis. So it takes snapshots of all the relevant info, then displays it on separate cards on the site. Everything is available at a glance, which is great when I’m on the phone with customers.”\n See the workflow on our Community Workflow Hub →\n\n---\n How do you use AI? Tell us for a chance to be featured in the newsletter.\n\n 🛠️ Trending AI Tools\n 🦾  Cube Automations - Background agents that keep your semantic layer current. They draft the fix, you approve every change*\n\n 🎨  Ideogram 4.6 Dev - Ideogram’s open-weight image model for precise edits\n\n 🤖  Gemini agent - Google’s Workspace agent, plus team ‘minis’ with their inboxes\n\n 🎥  FLUX 3.1 Video - BFL’s new video model that excels with reference images\n\n *Sponsored Listing\n\n 📰  Everything else in AI today\n Perfect   raised $70M seed funding 61 days after founding, with the AI startup debuting “Intelligent Media,” a platform with personalized video generated live for viewers.\n A University of Toronto PhD student   found a possible dwarf planet roughly a third as wide as Pluto using Claude Fable 5.2, which made the discovery by analyzing public telescope archives for about five hours.\n ElevenLabs   introduced ElevenAI, a new notetaker that writes up meetings and lets users type by talking in any desktop program, now open for early access requests.\n Republican Sen. Josh Hawley   introduced a bill to halt new AI data center buildout for a year nationwide, saying “American families bear the burden of high utility bills” from it.\n JPMorgan is training its own models for forecasting price moves, with NYU professor Xi Chen leading a new AI Market Lab team and recruiting from high-speed trading firms.\n Anthropic debuted Explore, a new Claude page to discover and remix artifacts created by coworkers on Team or Enterprise accounts and other users across the platform.\n\n 🎓 Highlights: News, Guides & Events\n Read our last AI newsletter: Google’s Banana puts editing first\n\n Read our last Tech newsletter: Bezos’s wild space dream\n\n Read our last Robotics newsletter: Off switch for robot emotions\n\n Today’s AI tool guide: Talk to AI instead of typing\n\n RSVP to our Dec. 15 workshop with Nate: Copilot at Work\n\n See you soon,\n Rowan, Zach, Shubham, Jennifer, and Nate — the humans behind The Rundown"
+    },
+    {
+      "source": "blog",
+      "name": "Tomasz Tunguz",
+      "title": "Seeing the World Through AI",
+      "url": "https://tomtunguz.com/seeing-the-world-through-ai/",
+      "publishedAt": "2026-12-10T00:00:00.906Z",
+      "author": "",
+      "description": "Read on tomtunguz.com → Today, most of us see the world through mass media & social media. Read the New York Times, the WSJ, the Economist…",
+      "content": "Read on tomtunguz.com →\n Today, most of us see the world through mass media & social media. Read the New York Times, the WSJ, the Economist ; doomscroll Insta or X.\n\n Those lenses filter our world view. Each news rag has its own filter on the world : left, right, center, bombastic. In social media, the glasses are collaborative filtering, feeding each of us more of what we click on.\n\n What does it mean to look at the world through the lens of AI?\n\n Soon, if not already, we will all look at the world through the lens of AI. AI will read & summarize our news, our social media, our text messages & emails. There’s just too much to digest without AI.\n\n To some that may seem like a scary proposition : am I outsourcing my thinking? For less important things, yes. But we’ll pay attention to the items of greatest import, just as we do today.\n\n Am I at risk of unknown influence in my media?\n\n Not if you control your AI. Today, some unknown AI decides what you see. The Spotify algorithm decides to highlight EDM, but not yacht rock ; modern reggae, not latin music.\n\n That example is innocuous ; but the same analogy extends to the news. Which coverage of a political rally you read reinforces your beliefs in one perspective.\n\n Owning your AI, picking a model, teaching it with your behavior to interrogate, filter, & summarize the way you think is likely the only way to have a more complete view of the world ; not rose colored glasses of the optimist or the smokey aviators of the pessimist, but the hue & transparency of your own choosing.\n\n This means model choice must exist : both open-source & closed, with the freedom & flexibility to select a different set of lenses, polarized or polarizing, depending on your worldview.\n\n This is why sovereign AI, whether individual or corporate, is essential for the future. It’s the freedom to see the world through the AI lens of your choosing."
+    }
+  ],
+  "podcasts": [],
+  "stats": {
+    "xBuilders": 5,
+    "totalTweets": 11,
+    "blogPosts": 8,
+    "podcastEpisodes": 0
+  }
+}
