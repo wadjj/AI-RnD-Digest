@@ -1,0 +1,247 @@
+{
+  "generatedAt": "2026-12-13T09:40:50.502Z",
+  "runKey": "2026-12-13",
+  "source": {
+    "provider": "folo",
+    "listId": "1146999533868023808",
+    "listTitle": "AITrendPush Sources"
+  },
+  "lookbackHours": {
+    "x": 24,
+    "blogs": 72,
+    "podcasts": 336
+  },
+  "x": [
+    {
+      "source": "x",
+      "name": "Tibo",
+      "handle": "thsottiaux",
+      "bio": "Codex & ChatGPT @OpenAI",
+      "tweets": [
+        {
+          "id": "https://twitter.com/thsottiaux/status/2131982894872789205",
+          "text": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.\n\nI have 500 codes to hand out.",
+          "createdAt": "2026-12-13T05:21:47.043Z",
+          "url": "https://x.com/thsottiaux/status/2131982894872789205",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        },
+        {
+          "id": "https://twitter.com/thsottiaux/status/2131944016975696273",
+          "text": "Asked Astra to pick 10 things from the thread and make an edit.\n\n\"Look through https://x.com/thsottiaux/status/2131857045674680493 and find 10 impressive and diverse examples and make a video with music to post back on x. Visual, but don't make the underlying examples about games or animation, people have seen a lot of it and understand it's super good at it already.\"\n\n---\n Tibo: Share some non-visual novel results you've achieved with GPT-6.3 Astra. Physics, math, optimization, hard engineering problems, ...\n\nLink: https://x.com/thsottiaux/status/2131857045674680493",
+          "createdAt": "2026-12-13T02:47:17.844Z",
+          "url": "https://x.com/thsottiaux/status/2131944016975696273",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/thsottiaux/status/2131857045674680493\nTibo: Share some non-visual novel results you've achieved with GPT-6.3 Astra. Physics, math, optimization, hard engineering problems, ...\n\n Link: https://x.com/thsottiaux/status/2131857045674680493"
+        },
+        {
+          "id": "https://twitter.com/thsottiaux/status/2131869234397696476",
+          "text": "Speeds are back within target. Go wild.\n---\n Tibo: We have legit never seen adoption of a model grow this fast and where traffic normally peaks it just keeps growing.\n\nSpeeds of GPT-6.3 Astra are slightly degraded on both default and fast speed on the plans, and we are shuffling a lot of compute quickly to fix. No issues on the API.\n\nLink: https://x.com/thsottiaux/status/2131814510151516209",
+          "createdAt": "2026-12-12T21:50:08.724Z",
+          "url": "https://x.com/thsottiaux/status/2131869234397696476",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/thsottiaux/status/2131814510151516209\nTibo: We have legit never seen adoption of a model grow this fast and where traffic normally peaks it just keeps growing.\n\nSpeeds of GPT-6.3 Astra are slightly degraded on both default and fast speed on the plans, and we are shuffling a lot of compute quickly to fix. No issues on the API.\n\n Link: https://x.com/thsottiaux/status/2131814510151516209"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Thariq",
+      "handle": "trq212",
+      "bio": "at your service, formerly Claude Code @anthropicai",
+      "tweets": [
+        {
+          "id": "https://twitter.com/trq212/status/2131839966821163019",
+          "text": "I would love more high quality “short form” games- like I’d play for 30 min to 1 hour and pay $5\n---\n Three.js: \n\nLink: https://x.com/threejs/status/2131348620851159376",
+          "createdAt": "2026-12-12T19:53:50.815Z",
+          "url": "https://x.com/trq212/status/2131839966821163019",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/threejs/status/2131348620851159376\nThree.js: \n\n Link: https://x.com/threejs/status/2131348620851159376"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Ethan Mollick",
+      "handle": "emollick",
+      "bio": "Professor @Wharton studying AI. New book, Co-Existence, is out now: https://t.co/hsDYf1xU9K My Substack: https://t.co/UIBhxu4bgq",
+      "tweets": [
+        {
+          "id": "https://twitter.com/emollick/status/2131837838727467199",
+          "text": "Here is how big the gap in 3D is between GPT-6 and GPT-6.3, just a few months later.\n\nI gave GPT-6.3 the same assignment as in the quote tweet, to reconstruct the never-built 1784 Cenotaph for Sir Isaac Newton from the same drawings, just using Blender.\n\nA very large improvement.\n\n---\n Ethan Mollick: Another neat one: I had GPT-6 Astra build a model of a famous never-built building, Boullée’s 1784 Centotaph. There were only a few black and white sketches to work with, along with a description.\n\nIt built a full Blender model & directed a dramatic narrated walkthrough of it.\n\nLink: https://x.com/emollick/status/2096270461122347131",
+          "createdAt": "2026-12-12T19:45:23.884Z",
+          "url": "https://x.com/emollick/status/2131837838727467199",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/emollick/status/2096270461122347131\nEthan Mollick: Another neat one: I had GPT-6 Astra build a model of a famous never-built building, Boullée’s 1784 Centotaph. There were only a few black and white sketches to work with, along with a description.\n\nIt built a full Blender model & directed a dramatic narrated walkthrough of it.\n\n Link: https://x.com/emollick/status/2096270461122347131"
+        },
+        {
+          "id": "https://twitter.com/emollick/status/2131831937904071090",
+          "text": "Given how central the distribution of gains was to the conflicts of earlier industrial revolutions, I’m surprised we don’t talk more about how the value created by AI will be divided among the AI labs, the companies deploying it & the workers discovering valuable ways to use it.",
+          "createdAt": "2026-12-12T19:21:56.584Z",
+          "url": "https://x.com/emollick/status/2131831937904071090",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        },
+        {
+          "id": "https://twitter.com/emollick/status/2131811425643594113",
+          "text": "It really is worth a quick click, as you can see from the prompts (in the thread) this was essentially designed by the AI as well, and there is a surprising amount of depth in the simulation (including puppet shows conducted by traveling theater troupes about events in the game).\n---\n Ethan Mollick: I did some early testing and GPT-6.3 Astra is a big improvement in steerability over GPT-6.2 & is far more pleasant.\n\nFor a fun example, here it made a procedurally generated evolving fantasy city with an economy, individuals, quests, relationships & more. https://mossmere.netlify.app/\n\nLink: https://x.com/emollick/status/2131471744556802165",
+          "createdAt": "2026-12-12T18:00:25.707Z",
+          "url": "https://x.com/emollick/status/2131811425643594113",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/emollick/status/2131471744556802165\nEthan Mollick: I did some early testing and GPT-6.3 Astra is a big improvement in steerability over GPT-6.2 & is far more pleasant.\n\nFor a fun example, here it made a procedurally generated evolving fantasy city with an economy, individuals, quests, relationships & more. https://mossmere.netlify.app/\n\n Link: https://x.com/emollick/status/2131471744556802165"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Greg Brockman",
+      "handle": "gdb",
+      "bio": "President & Co-Founder @OpenAI",
+      "tweets": [
+        {
+          "id": "https://twitter.com/gdb/status/2131833816721612879",
+          "text": "we are in a discovery renaissance\n---\n Dan Roberts: We made a transcendent update to our math repo.\n\nhttps://github.com/openai/math/blob/main/history.md#december-12-2026\n\nLink: https://x.com/danintheory/status/2131803672946630736",
+          "createdAt": "2026-12-12T19:29:24.379Z",
+          "url": "https://x.com/gdb/status/2131833816721612879",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/danintheory/status/2131803672946630736\nDan Roberts: We made a transcendent update to our math repo.\n\nhttps://github.com/openai/math/blob/main/history.md#december-12-2026\n\n Link: https://x.com/danintheory/status/2131803672946630736"
+        },
+        {
+          "id": "https://twitter.com/gdb/status/2131807422507581786",
+          "text": "GPT-6.3 can help people in new ways:\n---\n Derya Unutmaz, MD: OpenAI’s GPT-6.3 Astra model has now achieved top radiologist level!\n\nI wouldn’t be surprised if it can compete with the best radiologists in the world.\n\nIts spatial 3D understanding is out of this world.🤯\n\nLink: https://x.com/DeryaTR_/status/2131753858884112698",
+          "createdAt": "2026-12-12T17:44:31.564Z",
+          "url": "https://x.com/gdb/status/2131807422507581786",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/DeryaTR_/status/2131753858884112698\nDerya Unutmaz, MD: OpenAI’s GPT-6.3 Astra model has now achieved top radiologist level!\n\nI wouldn’t be surprised if it can compete with the best radiologists in the world.\n\nIts spatial 3D understanding is out of this world.🤯\n\n Link: https://x.com/DeryaTR_/status/2131753858884112698"
+        },
+        {
+          "id": "https://twitter.com/gdb/status/2131801986035232839",
+          "text": "ai empowers you",
+          "createdAt": "2026-12-12T17:22:55.158Z",
+          "url": "https://x.com/gdb/status/2131801986035232839",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Yi Tay",
+      "handle": "YiTayML",
+      "bio": "research scientist @googledeepmind ✨♊",
+      "tweets": [
+        {
+          "id": "https://twitter.com/YiTayML/status/2131742342365471150",
+          "text": "Enjoyed Sydney with the team! 😊",
+          "createdAt": "2026-12-12T13:25:54.394Z",
+          "url": "https://x.com/YiTayML/status/2131742342365471150",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        }
+      ]
+    }
+  ],
+  "blogs": [
+    {
+      "source": "blog",
+      "name": "Simon Willison's Weblog",
+      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "publishedAt": "2026-12-12T23:54:53.152Z",
+      "author": "",
+      "description": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datase…",
+      "content": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)\n\nThis video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance.\n\n Unlike datasette-auth-github , this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start working straight away.\n\n Here's full documentation on Datasette's approach to authentication and permissions.\n\n Tags: youtube , datasette , bluesky"
+    },
+    {
+      "source": "blog",
+      "name": "Simon Willison's Weblog",
+      "title": "datasette-auth-atproto 0.1",
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "publishedAt": "2026-12-12T23:35:39.932Z",
+      "author": "",
+      "description": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video. It lets you…",
+      "content": "Release: datasette-auth-atproto 0.1\n\n A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier.\n\n The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to kick off the sign in process.\n\n My favorite thing about sign in with Bluesky/AT Protocol though is that there's no setup required . If you want to do OAuth with a provider like GitHub or Google you have to go configure your integration in their labyrinthine dashboards first. With AT Protocol you can just install the Datasette plugin and you're done.\n\n Tags: bluesky , datasette , openai"
+    },
+    {
+      "source": "blog",
+      "name": "Ahead of AI",
+      "title": "How US and Chinese LLMs Build on Each Other",
+      "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+      "publishedAt": "2026-12-12T12:21:28.941Z",
+      "author": "Sebastian Raschka, PhD",
+      "description": "In a short Note on Substack, I recently wrote that US open-weight models wouldn’t be this good without Chinese open-weight models and vice…",
+      "content": "In a short Note on Substack, I recently wrote that US open-weight models wouldn’t be this good without Chinese open-weight models and vice versa. And proprietary models wouldn’t be this good (and cheap) without open-weight models.\n In this article, I wanted to follow up on this post and analyze the contributions from each side in a bit more detail, one component at a time.\n\n Figure 1. A timeline of architectural ideas shared by US and Chinese labs. Updated from my original chart .\n (Note that many people reached out asking about European models, and they are covered later in this article as well.)\n Another point worth mentioning is that both the figure and the article focus on architectural components. I left out training techniques for two reasons. First, most labs don’t share their training techniques, so it would be harder to give proper credit and figure out how many models currently use each technique. Second, at approximately nine thousand words, this article is already one of the longest articles on my blog, and training techniques deserve a separate article (maybe some time in the future).\n Before we begin, I’d like to clarify a few things about the figure above.\n A solid arrow means the later team cited the earlier work or documented using the component explicitly in their technical report.\n\n I used dotted lines where I found the same idea in two models but couldn’t establish a direct connection. For example, Primer and Kimi Linear both apply short convolutions to the queries, keys, and values. The Kimi Linear authors actually cite Gated DeltaNet for this (see Section 4). The solid arrow from Longformer to MiMo-V2-Flash indicates that Xiaomi cites Longformer for sliding-window attention.\n\n The connections are not exhaustive. For instance, I tried to focus on drawing the connections from the earliest appearance of a component or design on one side (in either a paper or an open-weight model) to the other side. However, the plots below show how common these components are among the models in my LLM Architecture Gallery .\n\n In the following sections, I will discuss each concept and connection in a bit more detail.\n 1. Rotary position embeddings (RoPE)\n Let’s start from the top and briefly cover RoPE. I think it’s fair to skip the original transformer design and the first GPT architecture itself, since I’ve covered them many times before. (For a detailed discussion of the original GPT architecture, my book Build a Large Language Model (From Scratch) might be the best place to start.)\n Technically, the looped transformer design comes a bit earlier on the timeline, as shown in the figure below, but since looped transformers were a niche topic in 2018 and have only recently gained popularity, we will revisit them later in Section 13.\n\n Figure 2. RoPE from RoFormer to LLaMA.\n My previous article, Understanding Positional Embeddings in Modern LLMs , covered RoPE and the relevant background in detail (about 10,000 words). So, I hope you will forgive me if I keep the explanation short here.\n RoPE, in short, is about adding explicit positional information into the attention mechanism. Suppose one token is at position 5 and (as query) looks back at a token at position 2. Now, let’s add 3 tokens at the beginning (e.g., think adding a system prompt). We are then at position 8 looking back at position 5. In both cases, the two tokens are 3 positions apart (8 - 5 = 5 - 2 = 3). In other words, the relative distance is the same one that enters the attention score via RoPE.\n\n Figure 3. Where MiniMax-M3 applies RoPE. From my guide to positional embeddings .\n Jianlin Su and colleagues, who proposed RoPE in the RoFormer paper back in 2021, applied a rotation to pairs of features in each query and key. How much we rotate a given pair depends on the position of the token. And each pair has its own rotation rate.\n The original LLaMA paper explicitly credits RoFormer for this idea and design. That’s the first China-to-US arrow in the chart, where it shows a US lab adopting a method from China for an open-weight model (all authors of the RoFormer paper were affiliated with Zhuiyi Technology Co., Ltd. in Shenzhen). (For completeness, EleutherAI’s GPT-NeoX-20B already used RoPE in 2022, before LLaMA came out.)\n Today, almost every transformer-based LLM uses RoPE (see my LLM Architecture Gallery if you want to inspect them).\n Instead of providing a large list of all the architectures that include it, let’s try the inverse: As far as I know, the only notable transformer-based LLM architecture that is NOT using RoPE is Inkling 2 Small , which uses a learned relative-position bias. (See my RoPE article for details.)\n\n Read more"
+    },
+    {
+      "source": "blog",
+      "name": "Sebastian Raschka, PhD",
+      "title": "Inkling 2 Mini Base, a Looped Transformer",
+      "url": "https://sebastianraschka.com/blog/2026/inkling-2-mini-base-looped-transformer.html",
+      "publishedAt": "2026-12-12T00:30:44.317Z",
+      "author": "",
+      "description": "Nice! Thinky just shared the open-weight Inkling 2 Mini base model. Base model releases are rarer than we want them to be.\n\n(P.S. This one…",
+      "content": "Nice! Thinky just shared the open-weight Inkling 2 Mini base model .\n\n Base model releases are rarer than we want them to be.\n\n (P.S. This one happens to be a looped transformer.)\n\n From the model card\n\n 24 layers. The middle 12 run 3 times with shared weights (48 layer applications per token)\n\n Mixture-of-Experts (MoE), 8 of 128 experts per token\n\n Hybrid local/global attention\n\n 26.4B total, 5.4B active (3.4B with a single pass, plus ~1.0B for each extra loop)\n\n ~20 GB checkpoint in NVFP4/MXFP8, runs on a single DGX Spark\n\n Since it’s the checkpoint before SFT and RL, it’s maybe a nice testbed for researchers interested in looking at how much of the looping benefit is already there after pre-training vs. what post-training adds.\n\n Below is the architecture drawing I posted a few weeks ago (the base model shares the same design).\n\n The 24 layers in Inkling 2 Mini add up to 48 layer applications per token.\n\n Update (Dec 12)\n\n I was curious how much latency the extra passes add, so I just tested this on my DGX Spark with vLLM 0.35.0.\n\n In Inkling 2 Mini, only the middle 12 layers (7–18) are looped. Since the number of passes is fixed at 3, I used Thinking Machines’ variable-loop research checkpoint to compare 1, 2, and 3 passes.\n\n With a 4,096-token prompt, I got the following decoding speeds.\n\n 1 pass: 68.0 tokens/s (14.7 ms/token)\n\n 2 passes: 48.6 tokens/s (20.6 ms/token)\n\n 3 passes: 37.8 tokens/s (26.4 ms/token)\n\n I generated 128 tokens per run (batch size 1, no speculative decoding) and took the median of 5 runs per setting.\n\n How come I lost 19.4 tokens/s going from 1 to 2 passes and only 10.8 tokens/s going from 2 to 3? Well, we get tokens/s by dividing 1,000 by the time per token in ms. If you look at the numbers in parentheses, each extra pass added about 5.9 ms per token.\n\n And I’d say 37.8 tokens/s is still pretty snappy for a local LLM.\n\n Why not just add more layers?\n\n Looping doesn’t inherently give the model more latent reasoning capacity than adding the equivalent number of layers. Both approaches allow the model to perform more computation before generating the next token.\n\n Let’s take Nanbeige4.2-3B as a simpler example. It runs the same 22 transformer blocks twice. How does this compare to a regular transformer with 44 blocks of the same size?\n\n Architecture Layers × passes\n Regular 44 × 1\n Looped 22 × 2\n\n Unique layers 44 22\n Layer applications 44 44\n Relative block parameters 2× 1×\n Approximate compute 1× 1×\n\n So, if we do roughly the same amount of computation either way, why bother with the loop?\n\n Parameter efficiency. After block 22, the regular transformer goes on to block 23. In Nanbeige4.2-3B, we go back to block 1. The weights of block 1 are the same, but this time it gets the output of block 22 as input. So, for the 44 block applications, we only have to store 22 sets of weights.\n\n Inductive bias. Suppose we have a = 5 , b = a , and c = b . What’s the value of c ? We have to look up b , which in turn tells us to look up a . Since we repeat the same operation here, it might actually help the model to reuse the same weights.\n\n Does this help in practice? In Table 3 of Saunshi et al. (ICLR 2025) , the authors compared a 12-layer transformer looped twice with a regular 24-layer transformer at the same compute budget.\n\n Benchmark Layers × passes\n Regular 24 × 1\n Looped 12 × 2\n\n Validation perplexity ↓ 7.40 7.90\n Closed-book QA ↑ 11.2% 9.3%\n Math word problems ↑ 29.3% 34.3%\n Reasoning primitives ↑ 47.5% 51.2%\n\n What I found particularly interesting here is that the model with the higher (i.e., worse) validation perplexity solved more math word problems.\n\n The looped 12-layer model did 5 percentage points better (34.3% vs. 29.3%) with only half as many parameters in the transformer blocks. It also scored higher on the reasoning benchmarks. For closed-book QA, the regular 24-layer model did better.\n\n For more on looped transformers, have a look at Figure 6 in my article GPT-6 Astra, Looped Transformers, and Hidden Reasoning .\n\n Original note on Substack"
+    },
+    {
+      "source": "blog",
+      "name": "Stratechery",
+      "title": "Apple, Apps, and AI",
+      "url": "https://stratechery.com/2026/apple-apps-and-ai/",
+      "publishedAt": "Fri, 11 Dec 2026 18:00:00 +0000",
+      "author": "Ben Thompson",
+      "description": "The best Stratechery content from the week of December 7, 2026, including a week of fun with Apple, what perfect chip enforcement might cost, and cryptography questions and concerns.",
+      "content": "The best Stratechery content from the week of December 7, 2026, including a week of fun with Apple, what perfect chip enforcement might cost, and cryptography questions and concerns.\n\n---\n\nListen to this Update in your podcast player\n\n---\n\n(Photo by Justin Sullivan/Getty Images)\nWelcome back to This Week in Stratechery!\n\nAs a reminder, each week, every Friday, we’re sending out this overview of content in the Stratechery bundle; highlighted links are free for everyone . Additionally, you have complete control over what we send to you. If you don’t want to receive This Week in Stratechery emails (there is no podcast), please uncheck the box in your delivery settings .\n\nOn that note, here were a few of our favorites this week.\n\nA Week of Fun with Apple. If you’ve ever found yourself wondering about the future of apps and iOS in the era of agentic computing, you are in luck! The future of the iPhone was a recurring topic all week, including two excellent episodes of Dithering on Tuesday and Friday ; the first hour of Sharp Tech explaining why AI will disrupt mobile computing; and Wednesday’s update, which synthesizes a variety of Ben’s thoughts on Apple strategy and myopia (at least so far). Above all, be sure to check out Ben’s lively conversation with Mark Gurman , whose Bloomberg column this week inspired this unplanned festival of takes. That was Gurman’s first appearance on Stratechery, and by the end, I easily could have gone another hour with both of them. — Andrew Sharp\n\nWhat Might Perfect Chip Enforcement Cost? A month of Jensen Huang outrage in Washington looks like it will yield dramatic policy escalations on Chinese chip access, export controls on chipmaking equipment, and crackdowns on model distillation. For Sharp Text this week, I explained my uneasiness with this multi-dimensional shift . In short, the steps the U.S. is taking will do more short- and medium-term damage to Chinese tech ambitions than most lawmakers realize, and once Beijing internalizes those implications, the resulting response could create more instability than we ever saw when Chinese labs had remote access to Nvidia chips in Southeast Asian data centers. — AS\n\nCryptography Questions and Concerns. In the wake of ominous cryptography warnings and a full blown meltdown in bitcoin markets, Monday’s Update was an excellent explainer on what may have been driving the alarm among tech leaders, while also highlighting questions that remain unanswered as much of the info remains hidden from the public. The post was a welcome departure from a week of hysterical Twitter threads, and the details (or lack thereof) are useful (and unsettling) context for anyone who’s uninitiated. — AS\n\n---\n\nPresented by\n\nHow many people does it take to make a company? Increasingly, just one.\n\nStripe Economics recently looked at the rise of the solopreneur across Stripe and external data. More than twice as many solopreneurs earned over $1 million in 2025 as in 2023 and three times as many crossed $5 million and $10 million.\n\nFor most of history, getting to that kind of scale meant hiring. Building a company requires an unlikely combination of skills: figuring out what to build, coding it, pricing it, marketing it, selling it, and operating it. One person rarely had all of them. But give one person agents and suddenly it’s a viable business.\n\nNow, missing a capability doesn’t mean finding another person, but simply spinning up a chat with your agent-du-jour. Industries with higher AI adoption have generally seen faster growth in nonemployer businesses since early 2025.\n\nThe Internet lowered the minimum viable size of a company. AI may be raising the maximum viable revenue of a one-person company.\n\nRead more about the workings of the internet economy over at Stripe Economics .\n\n---\n\nStratechery Articles and Updates\n\nEncryption and AI, Elliptic-Curve Cryptography, NSA Nationalization — A cryptography primer, including what we do and do not know about recent breakthroughs, and how the NSA’s privileged position is fundamentally changing.\n\nNvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd — The Nvidia-Mellanox story is about trade-offs, the reality of which Nvidia critics deny. Then, the New York Times makes a smart purchase.\n\niOS and AI, The App Inversion, AI Abstraction — Mark Gurman argues that iOS needs to be rethought for AI; I think he’s right, and I think that Apple’s software position is more dire than anyone — including Apple — understands.\n\nAn Interview With Mark Gurman About Covering Apple’s Past and Future — An interview with Mark Gurman about covering Apple, the company’s risk aversion, and why its focus on apps may make it miss the agentic future. Plus, why John Ternus has such a big job in front of him.\n\nSharp Text by Andrew Sharp\n\nCut Off Chinese Chip Access, Crush Chinese AI. And Then What? — Washington’s month of Jensen Huang outrage has led to a near-total inability to consider the potential downside of scorched earth chip policies.\n\nDithering with Ben Thompson and Daring Fireball’s John Gruber\n\niOS in an AI World\n\nApps and AI\n\nAsianometry with Jon Yu\n\nSodium Ion Batteries are Here. Now What?\n\nThe Soviet UNIX Connected a Dying Country\n\nSharp China with Andrew Sharp and Sinocism’s Bill Bishop\n\nPolitburo Meeting and CEWC; Congress Cracks Down on Chips; Nvidia-Gate Continues; Questions Before the G20 Summit\n\nGreatest of All Talk\n\nBurned By the Cup, Scottie Barnes Spreads His Wings, Q&A on Shai, Indy, Pels, and Internet Nonsense\n\nSharp Tech with Andrew Sharp and Ben Thompson\n\nSubscriber Mail: Neon and Ergo, Agent-Only Websites, AI and Cognition, Disrupting School, College Football\n\nWhat Apple’s Getting Wrong With iOS, The Scorched Earth Era of Chip Controls, Q&A on Amazon, AI Tutoring, Normie Clarity\n\nThis week’s Stratechery video is on Agentic Commerce and Cart Construction .\n\n---\n\nAdd to your podcast player: Stratechery | Sharp Tech | Dithering | Sharp China | GOAT | Asianometry\n\n---"
+    }
+  ],
+  "podcasts": [],
+  "stats": {
+    "xBuilders": 5,
+    "totalTweets": 11,
+    "blogPosts": 5,
+    "podcastEpisodes": 0
+  }
+}

@@ -1,12 +1,5 @@
 {
   "seenTweets": {
-    "https://twitter.com/demishassabis/status/2126802664591958209": 1795921472347,
-    "https://twitter.com/emollick/status/2126801264889487423": 1795921472347,
-    "https://twitter.com/emollick/status/2126564206702899646": 1795921472347,
-    "https://twitter.com/emollick/status/2126514496781025710": 1795921472347,
-    "https://twitter.com/_sholtodouglas/status/2126785862591807890": 1795921472348,
-    "https://twitter.com/_sholtodouglas/status/2126778914286759990": 1795921472348,
-    "https://twitter.com/trq212/status/2126714525894533192": 1795921472348,
     "https://twitter.com/emollick/status/2127205101341442452": 1796009340079,
     "https://twitter.com/emollick/status/2127160325669621890": 1796009340079,
     "https://twitter.com/emollick/status/2127156067075608708": 1796009340080,
@@ -112,12 +105,21 @@
     "https://twitter.com/polynoamial/status/2131477171898335355": 1797076335774,
     "https://twitter.com/polynoamial/status/2131471583139238358": 1797076335775,
     "https://twitter.com/polynoamial/status/2131469127340744881": 1797076335775,
-    "https://twitter.com/karpathy/status/2131430554851811792": 1797076335775
+    "https://twitter.com/karpathy/status/2131430554851811792": 1797076335775,
+    "https://twitter.com/thsottiaux/status/2131982894872789205": 1797154850502,
+    "https://twitter.com/thsottiaux/status/2131944016975696273": 1797154850503,
+    "https://twitter.com/thsottiaux/status/2131869234397696476": 1797154850503,
+    "https://twitter.com/trq212/status/2131839966821163019": 1797154850503,
+    "https://twitter.com/emollick/status/2131837838727467199": 1797154850503,
+    "https://twitter.com/emollick/status/2131831937904071090": 1797154850503,
+    "https://twitter.com/emollick/status/2131811425643594113": 1797154850503,
+    "https://twitter.com/gdb/status/2131833816721612879": 1797154850503,
+    "https://twitter.com/gdb/status/2131807422507581786": 1797154850503,
+    "https://twitter.com/gdb/status/2131801986035232839": 1797154850503,
+    "https://twitter.com/YiTayML/status/2131742342365471150": 1797154850503
   },
   "seenVideos": {},
   "seenArticles": {
-    "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations": 1795921472348,
-    "https://simonwillison.net/2026/Nov/28/datasette-charts-pie": 1795921472348,
     "https://simonwillison.net/2026/Nov/29/sqlite-utils": 1796009340080,
     "https://simonwillison.net/2026/Nov/28/datasette-charts": 1796009340080,
     "https://stratechery.com/": 1796122633315,
@@ -188,15 +190,19 @@
     "https://www.dbreunig.com/2026/12/10/the-revenge-of-the-slow-pace-layers-ai-progress.html": 1796988934913,
     "https://therundownai.beehiiv.com/p/openai-tries-to-settle-the-ai-water-debate": 1796988934913,
     "https://tomtunguz.com/seeing-the-world-through-ai": 1796988934913,
-    "https://stratechery.com/2026/apple-apps-and-ai/": 1797076329282,
+    "https://stratechery.com/2026/apple-apps-and-ai": 1797076335775,
     "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette": 1797076335775,
     "https://simonwillison.net/2026/Dec/11/gpt-63-astra": 1797076335775,
     "https://simonwillison.net/2026/Dec/11/datasette-graphql": 1797076335775,
-    "https://stratechery.com/2026/apple-apps-and-ai": 1797076335775,
     "https://sebastianraschka.com/blog/2026/gpt-competition-math-without-chain-of-thought.html": 1797076335775,
     "https://therundownai.beehiiv.com/p/anthropic-s-dario-amodei-is-time-s-person-of-the-year": 1797076335775,
-    "https://tomtunguz.com/state-of-the-art-on-your-laptop": 1797076335775
+    "https://tomtunguz.com/state-of-the-art-on-your-laptop": 1797076335775,
+    "https://stratechery.com/2026/apple-apps-and-ai/": 1797154846548,
+    "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky": 1797154850503,
+    "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto": 1797154850503,
+    "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on": 1797154850503,
+    "https://sebastianraschka.com/blog/2026/inkling-2-mini-base-looped-transformer.html": 1797154850503
   },
-  "lastRunKey": "2026-12-12",
-  "lastRunAt": "2026-12-12T11:52:15.780Z"
+  "lastRunKey": "2026-12-13",
+  "lastRunAt": "2026-12-13T09:40:50.507Z"
 }
