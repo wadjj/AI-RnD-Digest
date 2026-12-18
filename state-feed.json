@@ -1,16 +1,5 @@
 {
   "seenTweets": {
-    "https://twitter.com/emollick/status/2128566267380736350": 1796333678946,
-    "https://twitter.com/emollick/status/2128529616847667682": 1796333678946,
-    "https://twitter.com/emollick/status/2128372737324249281": 1796333678947,
-    "https://twitter.com/gdb/status/2128421415821173115": 1796333678947,
-    "https://twitter.com/gdb/status/2128346455891222668": 1796333678947,
-    "https://twitter.com/gdb/status/2128346246264082813": 1796333678947,
-    "https://twitter.com/thsottiaux/status/2128395632465576043": 1796333678947,
-    "https://twitter.com/JeffDean/status/2128388655459004626": 1796333678947,
-    "https://twitter.com/JeffDean/status/2128384715107537258": 1796333678947,
-    "https://twitter.com/_sholtodouglas/status/2128310812976816608": 1796333678947,
-    "https://twitter.com/trq212/status/2128294166715380114": 1796333678947,
     "https://twitter.com/markchen90/status/2128978744442560614": 1796442018843,
     "https://twitter.com/markchen90/status/2128970794877526406": 1796442018843,
     "https://twitter.com/trq212/status/2128935186499063961": 1796442018843,
@@ -124,18 +113,17 @@
     "https://twitter.com/YiTayML/status/2133341168184512675": 1797474622773,
     "https://twitter.com/gdb/status/2133327061813186900": 1797474622773,
     "https://twitter.com/demishassabis/status/2133243450736730354": 1797474622773,
-    "https://twitter.com/JeffDean/status/2133181605690683397": 1797474622773
+    "https://twitter.com/JeffDean/status/2133181605690683397": 1797474622773,
+    "https://twitter.com/thsottiaux/status/2133642033437065443": 1797557484222,
+    "https://twitter.com/emollick/status/2133641926641668201": 1797557484223,
+    "https://twitter.com/emollick/status/2133607559999229958": 1797557484223,
+    "https://twitter.com/emollick/status/2133439824182857758": 1797557484223,
+    "https://twitter.com/_sholtodouglas/status/2133619422070001694": 1797557484223,
+    "https://twitter.com/gdb/status/2133388226903843134": 1797557484223,
+    "https://twitter.com/bcherny/status/2133385146942529738": 1797557484223
   },
   "seenVideos": {},
   "seenArticles": {
-    "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html": 1796333678947,
-    "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future": 1796333678948,
-    "https://therundownai.beehiiv.com/p/bernie-sanders-declares-ai-a-national-emergency": 1796333678948,
-    "https://simonwillison.net/2026/Dec/3/matthew-prince": 1796333678948,
-    "https://simonwillison.net/2026/Dec/2/datasette-charts": 1796333678948,
-    "https://simonwillison.net/2026/Dec/2/datasette": 1796333678949,
-    "https://tomtunguz.com/dan-shiebler-office-hours-debrief": 1796333678949,
-    "https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html": 1796333678949,
     "https://simonwillison.net/2026/Dec/4/talk-python": 1796442018844,
     "https://simonwillison.net/2026/Dec/4/datasette-lite": 1796442018844,
     "https://simonwillison.net/2026/Dec/4/november": 1796442018844,
@@ -194,7 +182,7 @@
     "https://simonwillison.net/2026/Dec/13/shot-scraper-video": 1797242418675,
     "https://simonwillison.net/2026/Dec/13/astra-is-a-beast": 1797242418676,
     "https://sebastianraschka.com/blog/2026/open-weight-llms-mistral-llama-qwen.html": 1797242418676,
-    "https://stratechery.com/2026/ai-computers": 1797350596800,
+    "https://stratechery.com/2026/ai-computers": 1797474617673,
     "https://stratechery.com/2026/the-lakers-rsn-deal-the-mlb-lockout": 1797350596800,
     "https://therundownai.beehiiv.com/p/openai-skydive-runs-your-computer-by-voice": 1797350596801,
     "https://therundownai.beehiiv.com/p/openai-wins-back-the-crowd": 1797350596802,
@@ -203,7 +191,6 @@
     "https://simonwillison.net/2026/Dec/14/sqlite-utils": 1797350596802,
     "https://sebastianraschka.com/blog/2026/updated-llm-memory-calculator.html": 1797350596802,
     "https://tomtunguz.com/why-is-it-so-hard-to-build-a-company-in-the-era-of-ai": 1797350596802,
-    "https://stratechery.com/2026/ai-computers/": 1797474617673,
     "https://simonwillison.net/2026/Dec/16/datasette-enrichments": 1797474622773,
     "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends": 1797474622773,
     "https://simonwillison.net/2026/Dec/16/sighting-420517649": 1797474622774,
@@ -212,8 +199,14 @@
     "https://therundownai.beehiiv.com/p/google-gives-music-its-own-nano-banana": 1797474622774,
     "https://stratechery.com/2026/skydive-the-transition-period-claude-widgets": 1797474622774,
     "https://tomtunguz.com/how-would-i-redesign-my-organization-today": 1797474622774,
-    "https://tomtunguz.com/state-of-ai-2026-office-hours": 1797474622774
+    "https://tomtunguz.com/state-of-ai-2026-office-hours": 1797474622774,
+    "https://simonwillison.net/2026/Dec/18/gilad-edelman": 1797557484223,
+    "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon": 1797557484224,
+    "https://simonwillison.net/2026/Dec/17/datasette-paper": 1797557484224,
+    "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce": 1797557484225,
+    "https://therundownai.beehiiv.com/p/four-states-sue-ai-labs-over-safety-risks": 1797557484225,
+    "https://tomtunguz.com/from-chat-to-agents-to-exploration": 1797557484225
   },
-  "lastRunKey": "2026-12-17",
-  "lastRunAt": "2026-12-17T02:30:22.781Z"
+  "lastRunKey": "2026-12-18",
+  "lastRunAt": "2026-12-18T01:31:24.231Z"
 }
