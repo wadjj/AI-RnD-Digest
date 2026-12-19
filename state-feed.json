@@ -120,7 +120,18 @@
     "https://twitter.com/emollick/status/2133439824182857758": 1797557484223,
     "https://twitter.com/_sholtodouglas/status/2133619422070001694": 1797557484223,
     "https://twitter.com/gdb/status/2133388226903843134": 1797557484223,
-    "https://twitter.com/bcherny/status/2133385146942529738": 1797557484223
+    "https://twitter.com/bcherny/status/2133385146942529738": 1797557484223,
+    "https://twitter.com/gdb/status/2134028025931223136": 1797643353313,
+    "https://twitter.com/gdb/status/2133993424911282209": 1797643353313,
+    "https://twitter.com/gdb/status/2133987515887730969": 1797643353313,
+    "https://twitter.com/thsottiaux/status/2134009075126161575": 1797643353313,
+    "https://twitter.com/thsottiaux/status/2134008577266188647": 1797643353313,
+    "https://twitter.com/thsottiaux/status/2133735828254077216": 1797643353313,
+    "https://twitter.com/demishassabis/status/2133998167653818577": 1797643353313,
+    "https://twitter.com/demishassabis/status/2133966950648643796": 1797643353314,
+    "https://twitter.com/emollick/status/2133973655617150994": 1797643353314,
+    "https://twitter.com/emollick/status/2133950257721647553": 1797643353314,
+    "https://twitter.com/markchen90/status/2133783504379142459": 1797643353314
   },
   "seenVideos": {},
   "seenArticles": {
@@ -205,8 +216,17 @@
     "https://simonwillison.net/2026/Dec/17/datasette-paper": 1797557484224,
     "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce": 1797557484225,
     "https://therundownai.beehiiv.com/p/four-states-sue-ai-labs-over-safety-risks": 1797557484225,
-    "https://tomtunguz.com/from-chat-to-agents-to-exploration": 1797557484225
+    "https://tomtunguz.com/from-chat-to-agents-to-exploration": 1797557484225,
+    "https://stratechery.com/2026/widgets-and-workbenches/": 1797643349029,
+    "https://simonwillison.net/2026/Dec/18/search-open-data-portals": 1797643353314,
+    "https://simonwillison.net/2026/Dec/18/datasette-import-from-url": 1797643353314,
+    "https://simonwillison.net/2026/Dec/18/datasette-open-data-search": 1797643353314,
+    "https://stratechery.com/2026/widgets-and-workbenches": 1797643353314,
+    "https://stratechery.com/2026/sharp-tech-on-video-building-new-computers-openais-skydive-and-claude-widgets-physical-world-moats": 1797643353314,
+    "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html": 1797643353315,
+    "https://therundownai.beehiiv.com/p/claude-digs-up-biology-s-hidden-secrets": 1797643353315,
+    "https://tomtunguz.com/half-of-software-gained-no-value-in-2026": 1797643353315
   },
-  "lastRunKey": "2026-12-18",
-  "lastRunAt": "2026-12-18T01:31:24.231Z"
+  "lastRunKey": "2026-12-19",
+  "lastRunAt": "2026-12-19T01:22:33.321Z"
 }
