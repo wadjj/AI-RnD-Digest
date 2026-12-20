@@ -1,15 +1,5 @@
 {
   "seenTweets": {
-    "https://twitter.com/markchen90/status/2128978744442560614": 1796442018843,
-    "https://twitter.com/markchen90/status/2128970794877526406": 1796442018843,
-    "https://twitter.com/trq212/status/2128935186499063961": 1796442018843,
-    "https://twitter.com/trq212/status/2128900569637208571": 1796442018844,
-    "https://twitter.com/emollick/status/2128906869754241122": 1796442018844,
-    "https://twitter.com/emollick/status/2128724675572400425": 1796442018844,
-    "https://twitter.com/emollick/status/2128723592926118079": 1796442018844,
-    "https://twitter.com/demishassabis/status/2128793286521614719": 1796442018844,
-    "https://twitter.com/demishassabis/status/2128762910063419759": 1796442018844,
-    "https://twitter.com/thsottiaux/status/2128718792188703039": 1796442018844,
     "https://twitter.com/gdb/status/2129309238795379179": 1796527075105,
     "https://twitter.com/gdb/status/2129308371669184764": 1796527075105,
     "https://twitter.com/gdb/status/2129300662572007763": 1796527075105,
@@ -131,19 +121,11 @@
     "https://twitter.com/demishassabis/status/2133966950648643796": 1797643353314,
     "https://twitter.com/emollick/status/2133973655617150994": 1797643353314,
     "https://twitter.com/emollick/status/2133950257721647553": 1797643353314,
-    "https://twitter.com/markchen90/status/2133783504379142459": 1797643353314
+    "https://twitter.com/markchen90/status/2133783504379142459": 1797643353314,
+    "https://twitter.com/gdb/status/2134185146978902229": 1797728650093
   },
   "seenVideos": {},
   "seenArticles": {
-    "https://simonwillison.net/2026/Dec/4/talk-python": 1796442018844,
-    "https://simonwillison.net/2026/Dec/4/datasette-lite": 1796442018844,
-    "https://simonwillison.net/2026/Dec/4/november": 1796442018844,
-    "https://stratechery.com/2026/agent-questions": 1796442018844,
-    "https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns": 1796442018844,
-    "https://sebastianraschka.com/blog/2026/good-morning-qwen4.html": 1796442018844,
-    "https://therundownai.beehiiv.com/p/ai-discoveries-trigger-big-tech-encryption-alarm": 1796442018844,
-    "https://timkellogg.me/blog/2026/12/04/qwen4-ngram-memory": 1796442018845,
-    "https://www.letta.com/blog/is-search-all-you-need": 1796442018845,
     "https://simonwillison.net/2026/Dec/5/datasette-agent": 1796527075105,
     "https://simonwillison.net/2026/Dec/5/datasette-llm": 1796527075105,
     "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic": 1796527075105,
@@ -217,16 +199,22 @@
     "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce": 1797557484225,
     "https://therundownai.beehiiv.com/p/four-states-sue-ai-labs-over-safety-risks": 1797557484225,
     "https://tomtunguz.com/from-chat-to-agents-to-exploration": 1797557484225,
-    "https://stratechery.com/2026/widgets-and-workbenches/": 1797643349029,
+    "https://stratechery.com/2026/widgets-and-workbenches": 1797643353314,
     "https://simonwillison.net/2026/Dec/18/search-open-data-portals": 1797643353314,
     "https://simonwillison.net/2026/Dec/18/datasette-import-from-url": 1797643353314,
     "https://simonwillison.net/2026/Dec/18/datasette-open-data-search": 1797643353314,
-    "https://stratechery.com/2026/widgets-and-workbenches": 1797643353314,
     "https://stratechery.com/2026/sharp-tech-on-video-building-new-computers-openais-skydive-and-claude-widgets-physical-world-moats": 1797643353314,
     "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html": 1797643353315,
     "https://therundownai.beehiiv.com/p/claude-digs-up-biology-s-hidden-secrets": 1797643353315,
-    "https://tomtunguz.com/half-of-software-gained-no-value-in-2026": 1797643353315
+    "https://tomtunguz.com/half-of-software-gained-no-value-in-2026": 1797643353315,
+    "https://stratechery.com/2026/widgets-and-workbenches/": 1797728647562,
+    "https://simonwillison.net/2026/Dec/19/datasette-io": 1797728650093,
+    "https://simonwillison.net/2026/Dec/19/maciej-ceglowski": 1797728650093,
+    "https://simonwillison.net/2026/Dec/18/ijson-pyodide": 1797728650094,
+    "https://hardcoresoftware.learningbyshipping.com/p/244-succession-planning-for-business": 1797728650094,
+    "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4": 1797728650095,
+    "https://openai.com/index/how-we-built-intelligent-ui": 1797728650096
   },
-  "lastRunKey": "2026-12-19",
-  "lastRunAt": "2026-12-19T01:22:33.321Z"
+  "lastRunKey": "2026-12-20",
+  "lastRunAt": "2026-12-20T01:04:10.107Z"
 }
