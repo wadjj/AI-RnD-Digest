@@ -1,0 +1,283 @@
+{
+  "generatedAt": "2026-12-21T01:19:31.123Z",
+  "runKey": "2026-12-21",
+  "source": {
+    "provider": "folo",
+    "listId": "1146999533868023808",
+    "listTitle": "AITrendPush Sources"
+  },
+  "lookbackHours": {
+    "x": 24,
+    "blogs": 72,
+    "podcasts": 336
+  },
+  "x": [
+    {
+      "source": "x",
+      "name": "Greg Brockman",
+      "handle": "gdb",
+      "bio": "President & Co-Founder @OpenAI",
+      "tweets": [
+        {
+          "id": "https://twitter.com/gdb/status/2134783114593587486",
+          "text": "about 1/3 of the US population uses chat every week\n---\n Kalshi: 6.1% of US households now pay for AI, with ChatGPT accounting for two-thirds of them\n\nLink: https://x.com/Kalshi/status/2134619849187860925",
+          "createdAt": "2026-12-20T22:48:51.699Z",
+          "url": "https://x.com/gdb/status/2134783114593587486",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/Kalshi/status/2134619849187860925\nKalshi: 6.1% of US households now pay for AI, with ChatGPT accounting for two-thirds of them\n\n Link: https://x.com/Kalshi/status/2134619849187860925"
+        },
+        {
+          "id": "https://twitter.com/gdb/status/2134700180142424413",
+          "text": "♥️\n---\n Frederick James: ChatGPT just saved my wife's life\n\nHer symptoms:\n- Constant need to urinate\n- Burning when urinating\n- Lower back pain right side\n\nWe did tests at hospital\nDoctor said was all clear\n\nI sent results to Astra 6.3:\n- Elevated leucocyte (100)\n- Elevated erythrocytes (150)\n- CRP 10.4 (inflammation)\n\nDiagnosis: Confirmed UTI, very likely kidney infection. Left untreated can cause: permenant kidney damage & sepsis.\n\nShe's now on a course of antibiotics. Not ideal, but better than the alternative.\n\nAI access is a human right.\n\nLink: https://x.com/frederickjames/status/2134653427406025066",
+          "createdAt": "2026-12-20T17:19:18.992Z",
+          "url": "https://x.com/gdb/status/2134700180142424413",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/frederickjames/status/2134653427406025066\nFrederick James: ChatGPT just saved my wife's life\n\nHer symptoms:\n- Constant need to urinate\n- Burning when urinating\n- Lower back pain right side\n\nWe did tests at hospital\nDoctor said was all clear\n\nI sent results to Astra 6.3:\n- Elevated leucocyte (100)\n- Elevated erythrocytes (150)\n- CRP 10.4 (inflammation)\n\nDiagnosis: Confirmed UTI, very likely kidney infection. Left untreated can cause: permenant kidney damage & sepsis.\n\nShe's now on a course of antibiotics. Not ideal, but better than the alternative.\n\nAI access is a human right.\n\n Link: https://x.com/frederickjames/status/2134653427406025066"
+        },
+        {
+          "id": "https://twitter.com/gdb/status/2134599510777364765",
+          "text": "♥️\n---\n lua ~ 🌸: so chatgpt somewhat saved my dads life recently\n\na couple of weeks ago, my dad ate a kebab from the local kebab shop and got a pretty bad case of food poisoning. he never gets sick ever, so it was pretty shocking already to see something wreck him for a full 5 days.\n\non the 6th day he seemed over the illness but then suddenly he was feeling weak in the legs and shaky in the hands.\n\nwe all just passed it off as him still recovering from the food poisoning, having not eaten much and he had lost a significant amount of weight\n\nanother day passed and his “muscle weakness” (so we thought) was getting worse and he suddenly couldn’t lift his feet to take a step and his arms so weak he couldn’t open a bottle of water\n\nmy mum is a pretty avid chatgpt user and basically consults it constantly\nshe asked if it’s just muscle weakness from the food poisoning and it said it was possible, but seemed more likely that he had Guillain-Barré syndrome, despite it being rare.\n\nmum argued with it for a day, and it was adamant that she needed to take him to hospital and would not sway from this.\nshe finally relented and put dad in a car and drove him to emergency despite his arguments\n\nthe small town hospital were reluctant to consider it was this syndrome and argued that he was just weak from the food poisoning\nmum consulted her oracle and it urged her to push back and not take no for an answer\n\nthey ended up calling the larger hospital an hour away, and they told them to put my dad in an ambulance and send him there asap.\n\nturns out he did have Guillain-Barré and his antibodies were attacking his nervous system and damaging his nerves.\nafter a 5 day hospital stay, they treated him and concluded that they had caught it in the most earliest stage, and if left another day or two he would likely be on a ventilator and would take him a very long time to recover.\n\nthey said that it usually does get passed off as weakness from the initial illness and often goes untreated until it gets significantly worse, causing more nerve damage.\nat this stage he will only need a few months to recover and regain full movement of his legs and hands.\n\nthe whole thing has really shaken up my family, my dad has never even had a headache in his life. our family friends are all shocked by it too, we would never have expected someone like my dad to get sick like this but we are all so thankful that mums a crazy chatgpt addict.\n\nLink: https://x.com/x0_lua/status/2134466349644783871",
+          "createdAt": "2026-12-20T10:39:16.880Z",
+          "url": "https://x.com/gdb/status/2134599510777364765",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/x0_lua/status/2134466349644783871\nlua ~ 🌸: so chatgpt somewhat saved my dads life recently\n\na couple of weeks ago, my dad ate a kebab from the local kebab shop and got a pretty bad case of food poisoning. he never gets sick ever, so it was pretty shocking already to see something wreck him for a full 5 days.\n\non the 6th day he seemed over the illness but then suddenly he was feeling weak in the legs and shaky in the hands.\n\nwe all just passed it off as him still recovering from the food poisoning, having not eaten much and he had lost a significant amount of weight\n\nanother day passed and his “muscle weakness” (so we thought) was getting worse and he suddenly couldn’t lift his feet to take a step and his arms so weak he couldn’t open a bottle of water\n\nmy mum is a pretty avid chatgpt user and basically consults it constantly\nshe asked if it’s just muscle weakness from the food poisoning and it said it was possible, but seemed more likely that he had Guillain-Barré syndrome, despite it being rare.\n\nmum argued with it for a day, and it was adamant that she needed to take him to hospital and would not sway from this.\nshe finally relented and put dad in a car and drove him to emergency despite his arguments\n\nthe small town hospital were reluctant to consider it was this syndrome and argued that he was just weak from the food poisoning\nmum consulted her oracle and it urged her to push back and not take no for an answer\n\nthey ended up calling the larger hospital an hour away, and they told them to put my dad in an ambulance and send him there asap.\n\nturns out he did have Guillain-Barré and his antibodies were attacking his nervous system and damaging his nerves.\nafter a 5 day hospital stay, they treated him and concluded that they had caught it in the most earliest stage, and if left another day or two he would likely be on a ventilator and would take him a very long time to recover.\n\nthey said that it usually does get passed off as weakness from the initial illness and often goes untreated until it gets significantly worse, causing more nerve damage.\nat this stage he will only need a few months to recover and regain full movement of his legs and hands.\n\nthe whole thing has really shaken up my family, my dad has never even had a headache in his life. our family friends are all shocked by it too, we would never have expected someone like my dad to get sick like this but we are all so thankful that mums a crazy chatgpt addict.\n\n Link: https://x.com/x0_lua/status/2134466349644783871"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Thariq",
+      "handle": "trq212",
+      "bio": "at your service, formerly Claude Code @anthropicai",
+      "tweets": [
+        {
+          "id": "https://twitter.com/trq212/status/2134763663517200446",
+          "text": "doing full Recursive Self Improvement today (hit a new bench press PR)",
+          "createdAt": "2026-12-20T21:31:34.328Z",
+          "url": "https://x.com/trq212/status/2134763663517200446",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Jeff Dean",
+      "handle": "JeffDean",
+      "bio": "Co-founder & CEO of Discovery Loop. Former Chief Scientist, Google. Helped build many Google products, TPUs, Gemini, TensorFlow, MapReduce, Bigtable, ...",
+      "tweets": [
+        {
+          "id": "https://twitter.com/JeffDean/status/2134743412075024535",
+          "text": "Well said, @StefanoErmon. The spread of scientific discoveries and the ability to discover things more easily is at the heart of our mission at Discovery Loop.\n\n@DiscoLoopAI\n---\n Stefano Ermon: “Much of the danger comes from the risk of discoveries spreading.”\n\nThe spread of discoveries is the point of science. Never been a stronger argument for open models and open research.\n\nhttps://www.anthropic.com/news/expanding-safeguards-ai-research\n\nLink: https://x.com/StefanoErmon/status/2134144679306481854",
+          "createdAt": "2026-12-20T20:11:05.899Z",
+          "url": "https://x.com/JeffDean/status/2134743412075024535",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/StefanoErmon/status/2134144679306481854\nStefano Ermon: “Much of the danger comes from the risk of discoveries spreading.”\n\nThe spread of discoveries is the point of science. Never been a stronger argument for open models and open research.\n\nhttps://www.anthropic.com/news/expanding-safeguards-ai-research\n\n Link: https://x.com/StefanoErmon/status/2134144679306481854"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Demis Hassabis",
+      "handle": "demishassabis",
+      "bio": "Nobel Laureate. Co-Founder & Chair @GoogleDeepMind; Chief Scientist of Alphabet. Founder & CEO @IsomorphicLabs. Trying to understand the nature of reality...",
+      "tweets": [
+        {
+          "id": "https://twitter.com/demishassabis/status/2134734679341433298",
+          "text": "An epic and super fun evening with the legends @MagnusCarlsen and @GMHikaru... and turns out the perfect way to celebrate the Nobel, which I'd only found out about the previous day (the chess & poker evening already was planned by the wonderful @AAMortazavi!) - great memories ❤️\n---\n Ali Mortazavi: Convergence - Chess, AI, Biotech and Poker\n\nLink: https://x.com/AAMortazavi/status/2134392090884718794",
+          "createdAt": "2026-12-20T19:36:23.000Z",
+          "url": "https://x.com/demishassabis/status/2134734679341433298",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/AAMortazavi/status/2134392090884718794\nAli Mortazavi: Convergence - Chess, AI, Biotech and Poker\n\n Link: https://x.com/AAMortazavi/status/2134392090884718794"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Ethan Mollick",
+      "handle": "emollick",
+      "bio": "Professor @Wharton studying AI. New book, Co-Existence, is out now: https://t.co/hsDYf1xU9K My Substack: https://t.co/UIBhxu4bgq",
+      "tweets": [
+        {
+          "id": "https://twitter.com/emollick/status/2134702631868321927",
+          "text": "Undervalued lesson of 2026 is that the government has considerable power over what the AI Labs can do and what they can release.\n\nYou should expect professions with government influence (doctors, lawyers, teachers) to slow AI use & require humans for doing certain types of work.",
+          "createdAt": "2026-12-20T17:29:02.081Z",
+          "url": "https://x.com/emollick/status/2134702631868321927",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        },
+        {
+          "id": "https://twitter.com/emollick/status/2134668655048741087",
+          "text": "This year, AI became much more powerful which also had the effect of making AI much more accessible & easy-to-use for most people.\n\nPrompting formulas are now a conversation. Context management is automated. Knowing what to ask for is being replaced by proactive friendly agents",
+          "createdAt": "2026-12-20T15:14:02.607Z",
+          "url": "https://x.com/emollick/status/2134668655048741087",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        },
+        {
+          "id": "https://twitter.com/emollick/status/2134531365622477233",
+          "text": "Hey Carbon, make me a mnemonic device for all of the current Gemini 4 models.\n\nYes, got it, thank you.",
+          "createdAt": "2026-12-20T06:08:29.210Z",
+          "url": "https://x.com/emollick/status/2134531365622477233",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Noam Brown",
+      "handle": "polynoamial",
+      "bio": "Researching reasoning @OpenAI | Co-created Libratus/Pluribus superhuman poker AIs, CICERO Diplomacy AI, and OpenAI o-series 🍓 reasoning models",
+      "tweets": [
+        {
+          "id": "https://twitter.com/polynoamial/status/2134533624510709928",
+          "text": "In math, years of steady LLM progress led to a sudden phase transition when performance finally surpassed top humans. LLMs have now solved 3 millennium prize problems in ~3 months.\n\nWe’re seeing the same steady progress in other domains like robotics, bio, and AI research itself.\n---\n Sam Altman: The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q:\n\nhttps://www.alphaxiv.org/pdf/2612.birch-and-swinnerton-dyer-rank-conjecture\n\nLink: https://x.com/sama/status/2134459705598894566",
+          "createdAt": "2026-12-20T06:17:28.629Z",
+          "url": "https://x.com/polynoamial/status/2134533624510709928",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/sama/status/2134459705598894566\nSam Altman: The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q:\n\nhttps://www.alphaxiv.org/pdf/2612.birch-and-swinnerton-dyer-rank-conjecture\n\n Link: https://x.com/sama/status/2134459705598894566"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Mark Chen",
+      "handle": "markchen90",
+      "bio": "Chief Research Officer at @OpenAI. Coach for the USA IOI Team.",
+      "tweets": [
+        {
+          "id": "https://twitter.com/markchen90/status/2134510655688577043",
+          "text": "🥱🥱🥱 Yang Mills wen?\n---\n Dan Roberts: We made a millennial update to our math repo.\n\nhttps://github.com/openai/math/blob/main/history.md#december-19-2026\n\nLink: https://x.com/danintheory/status/2134458685774876774",
+          "createdAt": "2026-12-20T04:46:12.401Z",
+          "url": "https://x.com/markchen90/status/2134510655688577043",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/danintheory/status/2134458685774876774\nDan Roberts: We made a millennial update to our math repo.\n\nhttps://github.com/openai/math/blob/main/history.md#december-19-2026\n\n Link: https://x.com/danintheory/status/2134458685774876774"
+        }
+      ]
+    }
+  ],
+  "blogs": [
+    {
+      "source": "blog",
+      "name": "Simon Willison's Weblog",
+      "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "publishedAt": "2026-12-20T22:50:17.245Z",
+      "author": "",
+      "description": "The Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and…",
+      "content": "The Web Component (Datasette Advent Day 20)\n\n Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works.\n\n Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN.\n\n The new Datasette Lite Web Component configuration tool provides a UI for configuring Datasette Lite plus copy-paste HTML you can drop into any application to load it from UNPKG and display your own data.\n\n Tags: youtube , datasette , web-components , datasette-lite"
+    },
+    {
+      "source": "blog",
+      "name": "Simon Willison's Weblog",
+      "title": "datasette-unsafe-root-for-all 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+      "publishedAt": "2026-12-18T15:33:37.992Z",
+      "author": "",
+      "description": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation:\n\nfrom datasette impor…",
+      "content": "Release: datasette-unsafe-root-for-all 0.1a0\n\n A really simple Datasette plugin - here's the full implementation:\n\n from datasette import hookimpl\n\n @ hookimpl\n def actor_from_request ():\n return { \"id\" : \"root\" }\n\n I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins:\n\n uvx --with datasette-unsafe-root-for-all datasette\n\n Tags: datasette , uv"
+    },
+    {
+      "source": "blog",
+      "name": "Simon Willison's Weblog",
+      "title": "Quoting Hang Xu",
+      "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+      "publishedAt": "2026-12-18T08:03:51.645Z",
+      "author": "",
+      "description": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus…",
+      "content": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...]\n\n Instead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of 'builders'.\n\n — Hang Xu , with the perfect illustration of working with coding agents\n\n Tags: coding-agents , llms , ai , generative-ai"
+    },
+    {
+      "source": "blog",
+      "name": "Sebastian Raschka, PhD",
+      "title": "Muse Glimmer 1.5 vs. Qwen4",
+      "url": "https://sebastianraschka.com/blog/2026/muse-glimmer-1-5-vs-qwen4.html",
+      "publishedAt": "2026-12-20T12:00:00.178Z",
+      "author": "",
+      "description": "Ok, that was quick! About 2 weeks ago, I mentioned that Qwen4-35B-A3B might be my next daily driver on the DGX Spark. And I think it’s…",
+      "content": "Ok, that was quick! About 2 weeks ago, I mentioned that Qwen4-35B-A3B might be my next daily driver on the DGX Spark. And I think it’s already time to update that recommendation.\n\n If you’re looking for an open-weight LLM in the 30B range, especially for coding, I’d try Meta’s Muse Glimmer 1.5 first.\n\n I just went back to my notes on the original Muse Glimmer from August. The first item on my list was that it “only” had a 131k-token context window. Well, I can cross that one off the list. It’s now 8× as long (1,048,576 tokens).\n\n Architecture-wise, I could pretty much reuse my old figure. Meta kept the same text decoder architecture and added a new vision encoder that also supports video. And this time around, they distilled Glimmer from Muse Wonder instead of Muse Spark.\n\n Figure 1. The 2 versions of Muse Glimmer use the same 52-layer architecture. Only 13 of the layers attend to the entire input. The other 39 use a sliding window of 2,048 tokens. I omitted the vision encoder here.\n\n What caught my eye was the improvement on Terminal-Bench 4.1, a benchmark for coding agents. Glimmer went from 0.5% to 34.8%. For comparison, Qwen4-35B-A3B scored 21.2%.\n\n Overall, Glimmer went from 6 to 31 points on the Artificial Analysis (AA) Intelligence Index v5.1 . As of December 19, that’s the highest score of any open-weight LLM under 40B parameters. Qwen4-35B-A3B comes in second with 24 points.\n\n I also updated my step plot below. I used AA’s Progress Index here so I could include the earlier Qwen models. Back in August, Glimmer was about on par with Qwen3.6-27B. With this one update, it passed both Qwen3.8-27B and Qwen4-35B-A3B.\n\n Figure 2. Each step marks a new high for that model family among the models shown. The open circles are the other releases. The table shows AA’s Intelligence Index v5.1 results at high reasoning effort for Glimmer 1.0 and xhigh for Glimmer 1.5 and Qwen4.\n\n Now, how fast is Glimmer 1.5 on my DGX Spark? I reran the experiment from my Qwen4 post with the 4-bit ( Q4_K_M ) versions of Glimmer 1.5 and Qwen4 .\n\n For Qwen4, I used --lazy-mode on in llama.cpp. As I mentioned in my previous post , this lets me leave Qwen4’s 20B-parameter n-gram table on the SSD and load only the rows I need.\n\n Figure 3. Prompt processing (left) and text generation (right) on my DGX Spark. Each bar shows the median of 5 runs after a warmup, with 256 output tokens per run. I used llama.cpp b12977 with an 8,192-token context window, a 16-bit KV cache, and one request at a time.\n\n With a 4,096-token prompt, I got 54.1 tokens/s for Qwen4 vs. 11.6 tokens/s for Glimmer.\n\n Why is Qwen4 so much faster even though it’s the larger model? Glimmer is a dense 30B model. Qwen4-35B-A3B is a mixture-of-experts model, and the A3B in the name means that only 3B parameters are active per token.\n\n And how much memory do the 2 models use? For comparison, I also ran Qwen4 with lazy mode turned off.\n\n Figure 4. I sampled unified memory every 0.1 seconds and plotted the peak above the Spark’s idle baseline (left). On the right is the median time it took to process 4,096 input tokens and generate 256 tokens. I ran each experiment 5 times.\n\n If we include the time it took to process the prompt, Qwen4 was about 4× as fast as Glimmer (6.4 seconds with lazy mode on vs. 26.1 seconds).\n\n So yeah, memory-wise, Muse and Qwen4 use about the same (assuming you use lazy mode to offload the n-gram table). More on that in my other write-up ."
+    },
+    {
+      "source": "blog",
+      "name": "Tomasz Tunguz",
+      "title": "The 2022–2026 AI Product Strategy Pillar Guide",
+      "url": "https://tomtunguz.com/guides/ai-product-strategy/",
+      "publishedAt": "2026-12-20T00:00:00.778Z",
+      "author": "",
+      "description": "Read on tomtunguz.com → AI advantage is moving from the model alone to the product system around it. Use current evidence to choose models…",
+      "content": "Read on tomtunguz.com →\n AI advantage is moving from the model alone to the product system around it. Use current evidence to choose models, design workflows, and continuously re-earn product-market fit.\n\n This guide compiles dated coverage from 2022 through 2026. Source dates are shown so historical benchmarks are not mistaken for current conditions.\n\n Treat product-market fit as a continuous process\n\n Key Takeaways\n\n Classic software product-market fit could erode quickly as AI changed customer expectations.\n\n The product harness, including data flows, tools, and governance, is now a strategic asset.\n\n Current sources\n\n Product-Market Fit is No Longer Static (October 2025) : A 2025 synthesis of why PMF must be continuously re-earned in the AI era.\n\n The Harness Is the New Battleground (July 2026) : A 2026 argument that the system around the model, not the model itself, creates the next advantage.\n\n Match the model to the workflow\n\n Key Takeaways\n\n Model choice depends on time to market, IP strategy, data security, and infrastructure cost.\n\n A 2023 Harvard study reported 12% more tasks completed and 25% faster execution, alongside a 19% accuracy reduction in strategic work.\n\n Productivity gains can be uneven across tasks, so evaluate real workflows rather than leaderboard scores alone.\n\n Current sources\n\n Which AI Model Should You Pick for Your Startup? (May 2023) : A 2023 framework for choosing between large and small models.\n\n Centaurs & Cyborgs : The Jagged Frontier of AI (October 2023) : A 2023 study showing both productivity gains and task-specific accuracy risks.\n\n Frequently Asked Questions\n\n What is AI product-market fit in 2026?\n\nAI product-market fit is a continuous process. Re-test customer value as models, workflows, trust requirements, and expectations change.\n\n Should a startup build or choose an AI model?\n\nChoose the model and build strategy around time to market, proprietary data, security, IP, and unit economics. Revisit the decision as capabilities and prices change.\n\n Where is defensible AI advantage created?\n\nAdvantage can come from proprietary data, workflow integration, distribution, and the harness around the model. The model alone is increasingly easy to replicate.\n\n Foundational Archive (Pre-2022)\n\n These older posts provide context. Their dated metrics and market conditions are not presented as current benchmarks.\n\n The Great Game of Risk Played in Category Creation, and Why the Winning Strategy is Aggression (2021) : Category creation remains a useful strategic counterpoint.\n\n What is the Product the Customer Buys Before They Buy Yours? (2021) : An older framework for understanding the customer’s real buying job."
+    },
+    {
+      "source": "blog",
+      "name": "Tomasz Tunguz",
+      "title": "The 2022–2026 AI Infrastructure Pillar Guide",
+      "url": "https://tomtunguz.com/guides/ai-infrastructure/",
+      "publishedAt": "2026-12-20T00:00:00.214Z",
+      "author": "",
+      "description": "Read on tomtunguz.com → AI infrastructure is being rebuilt around accelerated computing and enormous capacity commitments. Current sources…",
+      "content": "Read on tomtunguz.com →\n AI infrastructure is being rebuilt around accelerated computing and enormous capacity commitments. Current sources separate durable pricing power from cyclical capital spending.\n\n This guide compiles dated coverage from 2022 through 2026. Source dates are shown so historical benchmarks are not mistaken for current conditions.\n\n Capacity and capital expenditure define the market\n\n Key Takeaways\n\n Large infrastructure commitments signal expected demand, but they also create execution and utilization risk.\n\n Cloud providers reported $40b in Q1 2024 AI infrastructure capex; OpenAI disclosed over $1.09t in commitments for 2025–2035.\n\n Founders should track capacity, supply, and customer commitments rather than treating announced spend as realized revenue.\n\n Current sources\n\n The AI Bullwhip (August 2026) : An August 2026 map of the AI supply chain and the bullwhip effects across it.\n\n The Capex Conquest in the Cloud (May 2024) : A May 2024 analysis of cloud capital expenditure and the AI infrastructure buildout.\n\n Compute economics shape product strategy\n\n Key Takeaways\n\n Compute cost and availability affect model choice, product architecture, and pricing.\n\n Infrastructure pricing power depends on scarce capacity and customer dependence, not just hardware shipments.\n\n Current sources\n\n OpenAI’s $1 Trillion Infrastructure Spend (November 2025) : A November 2025 examination of long-term AI infrastructure commitments.\n\n The Dawn of AI : Pricing Power & Profits in NVidia’s Business (August 2023) : A 2023 analysis of NVIDIA pricing power and the early economics of AI infrastructure.\n\n Frequently Asked Questions\n\n What is driving AI infrastructure demand?\n\nAI training and inference require accelerated computing capacity. Cloud and model providers are making large long-term commitments to support that demand.\n\n Why do chips matter to AI companies?\n\nChips determine capacity, performance, and cost. Supply constraints or changes in accelerator economics can reshape model and product strategy.\n\n How should founders evaluate AI infrastructure trends?\n\nSeparate announced capacity from deployed capacity and realized demand. Track utilization, customer commitments, supply, and unit economics.\n\n Foundational Archive (Pre-2022)\n\n These older posts provide context. Their dated metrics and market conditions are not presented as current benchmarks.\n\n The Identity Crisis Facing Open Source Companies in the Cloud (2021) : An older look at how cloud economics changed open-source business models.\n\n Data Meshes, Apache Iceberg & Project Nessie - Novel Ideas in the Data World (2021) : Earlier thinking on data infrastructure and architectural change."
+    },
+    {
+      "source": "blog",
+      "name": "Stratechery",
+      "title": "Widgets and Workbenches",
+      "url": "https://stratechery.com/2026/widgets-and-workbenches/",
+      "publishedAt": "Fri, 18 Dec 2026 18:00:00 +0000",
+      "author": "Ben Thompson",
+      "description": "The best Stratechery content from the week of December 14, 2026, including the future of devices in an AI world, widgets and Skydive, and Andy Jassy on Amazon, AWS, and agents.",
+      "content": "The best Stratechery content from the week of December 14, 2026, including the future of devices in an AI world, widgets and Skydive, and Andy Jassy on Amazon, AWS, and agents.\n\n---\n\nListen to this Update in your podcast player\n\n---\n\nWelcome back to This Week in Stratechery!\n\nAs a reminder, each week, every Friday, we’re sending out this overview of content in the Stratechery bundle; highlighted links are free for everyone . Additionally, you have complete control over what we send to you. If you don’t want to receive This Week in Stratechery emails (there is no podcast), please uncheck the box in your delivery settings .\n\nOn that note, here were a few of our favorites this week.\n\nThe Future of Devices in an AI World . Tech history is defined by the ever more personal nature of an individual’s computer, from a terminal to a PC to a phone. Now there is an increasing divide in the tech world between those who believe the phone will always be the center of a person’s computing life, and others — including me — who think that the phone will be one device amongst many. To explain why I think that, I unveiled my latest computer : no, I’m not fitting a 300 pound workbench in my pocket; the point is that what I want is not a phone for everything, but my AI to be everywhere (including on my phone). — Ben Thompson\n\nSay Hello to Widgets and Skydive . Speaking of new paradigms! On the same day Ben’s article ran, OpenAI released Skydive, a new interface for voice-activated computer use, while Anthropic and Claude released Widgets — on-demand, customized, and interactive widgets for the iOS and MacOS Home Screen. Wednesday’s Update covered both changes , including Ben’s surprising enthusiasm for Widgets, and why Skydive feels like a incredible product for an era of computing that may be transformed faster than anyone realizes. — Andrew Sharp\n\nAndy Jassy on Amazon, AWS, and Agents . This week’s Stratechery Interview with Amazon CEO Andy Jassy provides a capstone of sorts to two months of Stratechery and Sharp Tech conversations on the future of agents and e-commerce (and Amazon’s role in it), but I’ll add two qualifiers here. First, e-commerce aside, as usual my favorite part of the interview was the background section where we heard about Jassy’s beginnings in business (and his takeover from Bezos in 2021). Second, while Jassy provides a nice bookend to the past few months of coverage, I have no doubt the lively debates over agentic commerce (and the future of advertising businesses) will continue throughout 2027. — AS\n\n---\n\nPresented by\n\nOne of the big questions coming 2026 was whether intelligence would become a commodity. The assumption, of course, was that this would be bad news for the companies selling the most expensive intelligence.\n\nWell, there’s some really interesting data on this from OpenRouter. Because OpenRouter gives developers access to hundreds of models through a single API, it has a unique view into how the market for intelligence is evolving. Its annual State of AI report analyzes 3.1 quadrillion tokens and 209 billion requests.\n\nTheir research showed in 2026, open-weight models accounted for 78% of token consumption, yet closed-weight models still captured nearly three-quarters of spend. Even as cheaper models became more widely used, spending on closed-weight models grew nearly sixfold from January to mid-November.\n\nThis is where Jevons paradox gets particularly interesting in the context of AI. As the cost of intelligence comes down, it’s not just that existing applications get cheaper to run. There are entire categories of applications that now make economic sense that didn’t before. And those applications might use cheap models for the vast majority of their work, but still rely on frontier models for the hardest problems.\n\nIn other words, the proliferation of open-weight models may actually be good for the frontier labs.\n\nYou can read the full report at openrouter.ai\n\n---\n\nStratechery Articles and Updates\n\nAI Computers — The last paradigm was one device and many apps; the new paradigm is one AI and many devices.\n\nThe Lakers RSN Deal, The MLB Lockout — The Lakers might lose their RSN deal; the reasons explain another big sports story: the MLB lockout. Free distribution changes everything.\n\nSkydive, The Transition Period, Claude Widgets — Skydive is impressive, but less important than it seems; Claude Widgets is more impressive strategically, and an embarrassment for Apple.\n\nAn Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce — An interview with Amazon CEO Andy Jassy about building AWS, why AI is the biggest opportunity Amazon has ever seen, and what exactly agentic commerce means.\n\nSharp Text by Andrew Sharp\n\nThe 2026 Year in Review — Reviewing the year on Sharp Text, plus a few words from Conan in 2010.\n\nDithering with Ben Thompson and Daring Fireball’s John Gruber\n\nSiri Is the Answer\n\nSkydive\n\nAsianometry with Jon Yu\n\nThe Rise and Fall of the United Air Monopoly\n\nThe Missing Piece Between SRAM and HBM\n\nSharp China with Andrew Sharp and Sinocism’s Bill Bishop\n\nTrump and Xi at the G20; CEWC and What Would Lead to an Economic Pivot; NDAA Uncertainty and Continued Nvidia Fallout\n\nGreatest of All Talk\n\nTrade Season and the Untradeables, Dogs and Dog Days and The CUP, Steph Curry Alternate Timelines\n\nSharp Tech with Andrew Sharp and Ben Thompson\n\nSubscriber Mail: Bots Blocking Agents, Tech Credibility, The New York Times and Letterboxd, Internal Models, Holiday Gifts\n\nBuilding New Computers, OpenAI’s Skydive and Claude Widgets, Apple, Apps, and Physical World Moats\n\nThis week’s Sharp Tech video is on Building New Computers, OpenAI’s Skydive and Claude Widgets, Physical World Moats .\n\n---\n\nAdd to your podcast player: Stratechery | Sharp Tech | Dithering | Sharp China | GOAT | Asianometry\n\n---"
+    }
+  ],
+  "podcasts": [],
+  "stats": {
+    "xBuilders": 7,
+    "totalTweets": 11,
+    "blogPosts": 7,
+    "podcastEpisodes": 0
+  }
+}
