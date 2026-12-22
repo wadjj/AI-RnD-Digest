@@ -1,0 +1,369 @@
+{
+  "generatedAt": "2026-12-22T03:21:32.706Z",
+  "runKey": "2026-12-22",
+  "source": {
+    "provider": "folo",
+    "listId": "1146999533868023808",
+    "listTitle": "AITrendPush Sources"
+  },
+  "lookbackHours": {
+    "x": 24,
+    "blogs": 72,
+    "podcasts": 336
+  },
+  "x": [
+    {
+      "source": "x",
+      "name": "Greg Brockman",
+      "handle": "gdb",
+      "bio": "President & Co-Founder @OpenAI",
+      "tweets": [
+        {
+          "id": "https://twitter.com/gdb/status/2135164718453260372",
+          "text": "ai empowers you\n---\n Tim Sweeney: Epic’s on Christmas break and I’ve been deeply immersed in vibe math hoping to reach a conclusion and code it up. Astra and Neon are unbelievably fast and smart and I haven’t been this energized about what I’ve been able to build by myself since writing Unreal Engine 1.\n\nLink: https://x.com/TimSweeneyEpic/status/2135133656511311877",
+          "createdAt": "2026-12-22T00:05:12.088Z",
+          "url": "https://x.com/gdb/status/2135164718453260372",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/TimSweeneyEpic/status/2135133656511311877\nTim Sweeney: Epic’s on Christmas break and I’ve been deeply immersed in vibe math hoping to reach a conclusion and code it up. Astra and Neon are unbelievably fast and smart and I haven’t been this energized about what I’ve been able to build by myself since writing Unreal Engine 1.\n\n Link: https://x.com/TimSweeneyEpic/status/2135133656511311877"
+        },
+        {
+          "id": "https://twitter.com/gdb/status/2135121554786975876",
+          "text": "we're working to create the best cyber models for not just finding bugs but for fixing them too.\n\ngpt-6.2 cyber (available in daybreak red) sets a new state-of-the-art for bug finding, including being a step function better at binary analysis (critical for analyzing and securing physical world devices).\n\nwe're also bringing new models to daybreak blue, including gpt-6 astra.\n\n---\n OpenAI: Introducing GPT-6.2 Cyber—our best model for finding exploits, writing patches, and red teaming those fixes before release.\n\nWorking with maintainers, we’ve also heard how important it is for everyone to use frontier models to fix bugs as fast as they’re found and reported.\n\nThat’s why we’re also expanding the Daybreak Blue alpha for GPT-6 Astra and GPT-6.1 Sol, with plans to bring more cyber-critical models to defenders broadly in the new year.\n\nhttps://openai.com/index/introducing-gpt-6-2-cyber/\n\nLink: https://x.com/OpenAI/status/2135114759423078503",
+          "createdAt": "2026-12-21T21:13:41.574Z",
+          "url": "https://x.com/gdb/status/2135121554786975876",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/OpenAI/status/2135114759423078503\nOpenAI: Introducing GPT-6.2 Cyber—our best model for finding exploits, writing patches, and red teaming those fixes before release.\n\nWorking with maintainers, we’ve also heard how important it is for everyone to use frontier models to fix bugs as fast as they’re found and reported.\n\nThat’s why we’re also expanding the Daybreak Blue alpha for GPT-6 Astra and GPT-6.1 Sol, with plans to bring more cyber-critical models to defenders broadly in the new year.\n\nhttps://openai.com/index/introducing-gpt-6-2-cyber/\n\n Link: https://x.com/OpenAI/status/2135114759423078503"
+        },
+        {
+          "id": "https://twitter.com/gdb/status/2135084753930068110",
+          "text": "developers are loving GPT-6.3 Astra\n---\n OpenRouter: The competition for US developer spend has become more competitive across 2026.\n\nRecent love for GPT-6.3 Astra has driven a surge in OpenAI spend in the past 10 days.\n\nLink: https://x.com/OpenRouter/status/2135079797445574806",
+          "createdAt": "2026-12-21T18:47:27.694Z",
+          "url": "https://x.com/gdb/status/2135084753930068110",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/OpenRouter/status/2135079797445574806\nOpenRouter: The competition for US developer spend has become more competitive across 2026.\n\nRecent love for GPT-6.3 Astra has driven a surge in OpenAI spend in the past 10 days.\n\n Link: https://x.com/OpenRouter/status/2135079797445574806"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Boris Cherny",
+      "handle": "bcherny",
+      "bio": "Claude @anthropicai",
+      "tweets": [
+        {
+          "id": "https://twitter.com/bcherny/status/2135160262756123032",
+          "text": "Over the past few months, I have been thinking more than ever about the era of software that we are in. Programming, the way teams build, the time scales we plan on, and the ambitions we aim for are changing. We all get to decide what's next.\n\nhttps://borischerny.com/ai/2026/12/21/software-singularity.html",
+          "createdAt": "2026-12-21T23:47:30.549Z",
+          "url": "https://x.com/bcherny/status/2135160262756123032",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        },
+        {
+          "id": "https://twitter.com/bcherny/status/2135104183485501802",
+          "text": "We’re giving you up to 2x usage in Claude Code til Jan 3. Build something fun with Opus 5.6 and Sonnet 5.6 over the break!\n---\n ClaudeDevs: Happy holidays! We’re giving you up to 2x usage until Jan 3, 4pm PT ❄️\n\nYou get it automatically if you’re on an eligible Pro, Max, Ultra or Team plan and your account was created before Dec 21, 10am PT. Have fun with Opus 5.6!\n\nTerms apply https://support.claude.com/en/articles/19096155\n\nLink: https://x.com/ClaudeDevs/status/2135099285721289000",
+          "createdAt": "2026-12-21T20:04:40.309Z",
+          "url": "https://x.com/bcherny/status/2135104183485501802",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/ClaudeDevs/status/2135099285721289000\nClaudeDevs: Happy holidays! We’re giving you up to 2x usage until Jan 3, 4pm PT ❄️\n\nYou get it automatically if you’re on an eligible Pro, Max, Ultra or Team plan and your account was created before Dec 21, 10am PT. Have fun with Opus 5.6!\n\nTerms apply https://support.claude.com/en/articles/19096155\n\n Link: https://x.com/ClaudeDevs/status/2135099285721289000"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Sholto Douglas",
+      "handle": "_sholtodouglas",
+      "bio": "Scaling RL @AnthropicAI, ex @DeepMind - working towards intelligence too cheap to meter",
+      "tweets": [
+        {
+          "id": "https://twitter.com/_sholtodouglas/status/2135156262795141466",
+          "text": "begun, the christmas model wars have\n---\n SemiAnalysis: Congrats to the Anthropic team on launching Claude Opus 5.6! It scores 33.7% on GDPx, level with GPT-Ada at 33.6%, and sits atop the leaderboard. Claude Sonnet 5.6 scores 22.1%.\n\nOpus 5.5 was SOTA at the start of November with 11.9%. Since then, both OAI and ANT have dramatically pushed the frontier, but no other lab has managed to surpass Opus 5.5. (1/5)🧵\nhttps://x.com/claudeai/status/2135097185549070631\n\nLink: https://x.com/SemiAnalysis_/status/2135097998149394837",
+          "createdAt": "2026-12-21T23:31:36.395Z",
+          "url": "https://x.com/_sholtodouglas/status/2135156262795141466",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/SemiAnalysis_/status/2135097998149394837\nSemiAnalysis: Congrats to the Anthropic team on launching Claude Opus 5.6! It scores 33.7% on GDPx, level with GPT-Ada at 33.6%, and sits atop the leaderboard. Claude Sonnet 5.6 scores 22.1%.\n\nOpus 5.5 was SOTA at the start of November with 11.9%. Since then, both OAI and ANT have dramatically pushed the frontier, but no other lab has managed to surpass Opus 5.5. (1/5)🧵\nhttps://x.com/claudeai/status/2135097185549070631\n\n Link: https://x.com/SemiAnalysis_/status/2135097998149394837"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Demis Hassabis",
+      "handle": "demishassabis",
+      "bio": "Nobel Laureate. Co-Founder & Chair @GoogleDeepMind; Chief Scientist of Alphabet. Founder & CEO @IsomorphicLabs. Trying to understand the nature of reality...",
+      "tweets": [
+        {
+          "id": "https://twitter.com/demishassabis/status/2135155852067615217",
+          "text": "The pace of progress this year has been astounding. It’s incredible to reflect on how many breakthroughs we’ve made in one year with our frontier models, science, security & safety work. Very proud of everyone at @GoogleDeepMind & @Google for advancing this technology responsibly\n---\n Google: In a new, joint year-end recap, @demishassabis, @koraykv, and James Manyika look back at our key research breakthroughs from the year:\n\n🧠 Models: We launched new Gemini, Genie, and open @GoogleGemma models for complex coding, world simulation, and reasoning.\n\n⚡ Custom hardware: We built four new eighth-generation TPU systems, and sent TPUs to space with Project Suncatcher.\n\n🔬 Science: We mapped all 166,000+ neurons in a male fruit fly’s brain and mapped the predicted impact of all 9 billion possible single-letter changes in human DNA with AlphaGenome Atlas.\n\n🛡️ Safety: We expanded SynthID, our watermarking tech for AI-generated content, and used AlphaProof Code to verify key security properties of the protocol behind Signal and Google Messages.\n\n🌍 Crisis response: We helped launch three new FireSat satellites to detect wildfires earlier and expanded wildfire boundary tracking in Search and Maps to 34 countries.\n\n🗣️ Languages: Our products now support more than 300 languages across our products, spoken by 86% of the world’s population.\n\nLink: https://x.com/Google/status/2135068580584509559",
+          "createdAt": "2026-12-21T23:29:59.533Z",
+          "url": "https://x.com/demishassabis/status/2135155852067615217",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/Google/status/2135068580584509559\nGoogle: In a new, joint year-end recap, @demishassabis, @koraykv, and James Manyika look back at our key research breakthroughs from the year:\n\n🧠 Models: We launched new Gemini, Genie, and open @GoogleGemma models for complex coding, world simulation, and reasoning.\n\n⚡ Custom hardware: We built four new eighth-generation TPU systems, and sent TPUs to space with Project Suncatcher.\n\n🔬 Science: We mapped all 166,000+ neurons in a male fruit fly’s brain and mapped the predicted impact of all 9 billion possible single-letter changes in human DNA with AlphaGenome Atlas.\n\n🛡️ Safety: We expanded SynthID, our watermarking tech for AI-generated content, and used AlphaProof Code to verify key security properties of the protocol behind Signal and Google Messages.\n\n🌍 Crisis response: We helped launch three new FireSat satellites to detect wildfires earlier and expanded wildfire boundary tracking in Search and Maps to 34 countries.\n\n🗣️ Languages: Our products now support more than 300 languages across our products, spoken by 86% of the world’s population.\n\n Link: https://x.com/Google/status/2135068580584509559"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Ethan Mollick",
+      "handle": "emollick",
+      "bio": "Professor @Wharton studying AI. New book, Co-Existence, is out now: https://t.co/hsDYf1xU9K My Substack: https://t.co/UIBhxu4bgq",
+      "tweets": [
+        {
+          "id": "https://twitter.com/emollick/status/2135138871445000215",
+          "text": "Despite the acceleration, AI writing remains very weak in many ways, and all the models still have the theory-of-mind problem where they don’t understand what the audience they are writing to knows. The Labs keep saying that this is solvable, but it hasn’t actually improved much.",
+          "createdAt": "2026-12-21T22:22:30.910Z",
+          "url": "https://x.com/emollick/status/2135138871445000215",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        },
+        {
+          "id": "https://twitter.com/emollick/status/2135110974210195659",
+          "text": "Google, OpenAI, and Anthropic are all now shipping fantastic models at an ever increasing pace.",
+          "createdAt": "2026-12-21T20:31:39.891Z",
+          "url": "https://x.com/emollick/status/2135110974210195659",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        },
+        {
+          "id": "https://twitter.com/emollick/status/2135097816351699390",
+          "text": "I had a chance to try Opus 5.6 before release & the takeoff in AI ability is now obvious.\n\nI have many things to share. In this post alone: novel video games, a movie, 30 years of human research done in a prompt and a language model made of brass & gears. https://open.substack.com/pub/oneusefulthing/p/machines-i-built-in-my-sleep?r=i5f7&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true",
+          "createdAt": "2026-12-21T19:39:22.862Z",
+          "url": "https://x.com/emollick/status/2135097816351699390",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Thariq",
+      "handle": "trq212",
+      "bio": "at your service, formerly Claude Code @anthropicai",
+      "tweets": [
+        {
+          "id": "https://twitter.com/trq212/status/2135125305446859146",
+          "text": "this is something i struggle with a lot\n\nit used to be that the first 80% was easy and the last 20% took all the time, but also gave you all the reward. high fidelity was proof of high intention.\n\nnow, I have an idea, I make a mockup or prototype, and the agent follows my instructions but then adds its own take on the last mile, which is never quite what I expect.\n\nand it's hard to show which parts I put intention into vs which parts the model added and I'm not particularly attached to.\n\nthe solution of course is to pare things back with the agent and fill in the blanks with my own intention, but the ergonomics of the models and harnesses don't make this easy, and there's a constant feeling that it would be easier to 'just ship it' as is\n\nstill, I think you can 'smell' intention in products, and it's ultimately what people want, even if it's getting harder to tell at a glance\n---\n Josh Newton: One thing that is surprising me right now, Is that I'm becoming less and less impressed with things shared online\n\nIt's really hard to tell how hard someone has worked on anything with AI\n\nthe human story, pain of creation, the hard work and sweat is getting harder and harder to observe\n\nLink: https://x.com/JoshuaNewton/status/2134955592275865827",
+          "createdAt": "2026-12-21T21:28:36.469Z",
+          "url": "https://x.com/trq212/status/2135125305446859146",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/JoshuaNewton/status/2134955592275865827\nJosh Newton: One thing that is surprising me right now, Is that I'm becoming less and less impressed with things shared online\n\nIt's really hard to tell how hard someone has worked on anything with AI\n\nthe human story, pain of creation, the hard work and sweat is getting harder and harder to observe\n\n Link: https://x.com/JoshuaNewton/status/2134955592275865827"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Tibo",
+      "handle": "thsottiaux",
+      "bio": "Codex & ChatGPT @OpenAI",
+      "tweets": [
+        {
+          "id": "https://twitter.com/thsottiaux/status/2135116346262430156",
+          "text": "Big day for cyber defenders. We're bringing new frontier capabilities to Daybreak Blue & Red.\n---\n OpenAI: Introducing GPT-6.2 Cyber—our best model for finding exploits, writing patches, and red teaming those fixes before release.\n\nWorking with maintainers, we’ve also heard how important it is for everyone to use frontier models to fix bugs as fast as they’re found and reported.\n\nThat’s why we’re also expanding the Daybreak Blue alpha for GPT-6 Astra and GPT-6.1 Sol, with plans to bring more cyber-critical models to defenders broadly in the new year.\n\nhttps://openai.com/index/introducing-gpt-6-2-cyber/\n\nLink: https://x.com/OpenAI/status/2135114759423078503",
+          "createdAt": "2026-12-21T20:53:00.670Z",
+          "url": "https://x.com/thsottiaux/status/2135116346262430156",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/OpenAI/status/2135114759423078503\nOpenAI: Introducing GPT-6.2 Cyber—our best model for finding exploits, writing patches, and red teaming those fixes before release.\n\nWorking with maintainers, we’ve also heard how important it is for everyone to use frontier models to fix bugs as fast as they’re found and reported.\n\nThat’s why we’re also expanding the Daybreak Blue alpha for GPT-6 Astra and GPT-6.1 Sol, with plans to bring more cyber-critical models to defenders broadly in the new year.\n\nhttps://openai.com/index/introducing-gpt-6-2-cyber/\n\n Link: https://x.com/OpenAI/status/2135114759423078503"
+        },
+        {
+          "id": "https://twitter.com/thsottiaux/status/2135089029066699053",
+          "text": "?!\n\n---\n Tibo: I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable.\n\nI’ll share some graphs and stats later, but in a single week we added roughly as much TPM as all of ChatGPT was handling last July..\n\nLink: https://x.com/thsottiaux/status/2134916389551132815",
+          "createdAt": "2026-12-21T19:04:27.680Z",
+          "url": "https://x.com/thsottiaux/status/2135089029066699053",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/thsottiaux/status/2134916389551132815\nTibo: I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable.\n\nI’ll share some graphs and stats later, but in a single week we added roughly as much TPM as all of ChatGPT was handling last July..\n\n Link: https://x.com/thsottiaux/status/2134916389551132815"
+        },
+        {
+          "id": "https://twitter.com/thsottiaux/status/2134916389551132815",
+          "text": "I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable.\n\nI’ll share some graphs and stats later, but in a single week we added roughly as much TPM as all of ChatGPT was handling last July..",
+          "createdAt": "2026-12-21T07:38:26.410Z",
+          "url": "https://x.com/thsottiaux/status/2134916389551132815",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Noam Brown",
+      "handle": "polynoamial",
+      "bio": "Researching reasoning @OpenAI | Co-created Libratus/Pluribus superhuman poker AIs, CICERO Diplomacy AI, and OpenAI o-series 🍓 reasoning models",
+      "tweets": [
+        {
+          "id": "https://twitter.com/polynoamial/status/2135017304492564807",
+          "text": "I spent 6 years of my PhD researching how to make superhuman poker bots. GPT-Ada, the model in the @OpenAI Voyager program, made a better one in a weekend. Along the way, it figured out how to make a research idea work that I’d pretty much written off.\n\nFor the past year, making a poker bot has been my go-to eval for new models. In January, GPT-5.2 and Opus 4.5 couldn’t even make river solvers on their own. In September, GPT-6 Astra could make river solvers but still couldn’t make a half-decent full poker bot. The Voyager model is the first to succeed. As far as I’m aware, it’s the strongest heads-up no-limit Texas hold’em bot ever made.\n\nWhat surprised me most was the new model’s ability to do interesting, original AI research.\n\nA major challenge in no-limit poker is that you can bet any amount from one big blind up to your entire stack. Considering every possible bet size makes solving the game computationally intractable.\n\nFortunately, betting $500 isn’t that different from betting $501. So poker bots typically simplify the game by only considering a handful of bet sizes. Something like ¼ pot, ½ pot, and 1x pot.\n\nBut which bet sizes should it consider? Researchers, including me, investigated ways to automatically optimize those choices years ago. I’d come away thinking the problem was too difficult and the potential gains were small anyway.\n\nThe model figured out an elegant way to do it. It realized the value network, which estimates how much the bot expects to win from a given situation, can also tell it how that estimate changes as you change the bet size. The model used that gradient to optimize the bet sizes the bot considers while also converging to the optimal probability of betting, calling, or folding.\n\nThis change led to the model acting differently from other leading poker bots in some situations. For example, after calling a flop c-bet, it’s more than twice as likely to lead on the turn than the conventional poker wisdom suggests, because it considers bet sizes much smaller than other solvers had considered.\n\nI never suggested that the model work on bet sizing. In fact, I never suggested any research direction to the model. I just asked it to make me the world’s best poker bot in 48 hours.\n\nIn the tweet below from January, I wrote that developing novel poker algorithms was a months-long research project for a human expert and that \"LLMs aren’t at that level yet.\" Less than a year later, they are at that level.\n\nI think the model’s ability to do AI research today is roughly where LLMs were at math early this year, when they started solving open Erdős problems. I think it’s quite possible, perhaps even likely, that AI research follows a similar trajectory to math.\n\nI want to open source a world-class poker bot with the most generous license possible, so over the next couple weeks I plan to make an equally strong poker bot on my personal account and open-source the code and weights for anyone to learn from and use.\n\nFine print: The model made two poker bots, both of which played 200BB heads-up no-limit Texas hold’em with no rake and no ante. The first one (which it named Tidal7c) was a continuation from previous models’ attempts. Tidal7c beat GTO Wizard v2 by 2.1 bb/100 (95% CI of [+0.2, +3.9]). Afterward, GTO Wizard updated their bot to v3, which beats v2 by ~0.4 bb/100. The model’s second poker bot (H6) was made independently from scratch in a 48-hour window. It beat Tidal7c by 0.2 bb/100 (95% CI of [-0.4, +0.8]. Both Tidal7c and H6 make each decision within about 2 seconds on a GB200. I then had the model make a policy network (H6-Policy) that imitates H6 as closely as possible and is cheap enough that it can run on CPU. H6 beats H6-Policy by 0.7 bb/100 (95% CI of [+0.62, +0.9]). H6-Policy beat GTO Wizard v3 by 1.3 bb/100 (95% CI of [+0.1, +2.5]). The model did not have access to GTO Wizard’s bot during its development of the poker bots.\n\nhttps://x.com/polynoamial/status/2008277764093157623?a=3IBteDCz8uTIUJ0VolQ&s=20\n\n---\n Noam Brown: I vibecoded an open-source poker river solver over the holiday break. The code is 100% written by Codex, and I also made a version with Claude Code to compare.\n\nOverall these tools allowed me to iterate much faster in a domain I know well. But I also felt I couldn't fully trust them. They'd make mistakes and encounter bugs, but rather than acknowledging it they'd often think it wasn't a big deal or, on occasion, just straight up try to gaslight me into thinking nothing is wrong.\n\nIn one memorable debugging session with Claude Code I asked it, as a sanity check, what the expected value would be of an \"always fold\" strategy when the player has $100 in the pot. It told me that according to its algorithm, the EV was -$93. When I pointed out how strange that was, hoping it would realize on its own that there's a bug, it reassured me that $93 was close to $100 so it was probably fine. (Once I prompted it to specifically consider blockers as a potential issue, it acknowledged that the algorithm indeed wasn't accounting for them properly.) Codex was not much better on this, and ran into its own set of (interestingly) distinct bugs and algorithmic mistakes that I had to carefully work through. Fortunately, I was able to work through these because I'm an expert on poker solvers, but I don't think there are many other people that could have succeeded at making this solver by using AI coding tools.\n\nThe most frustrating experience was making a GUI. After a dozen back-and-forths, neither Codex nor Claude Code were able to make the frontend I requested, though Claude Code's was at least prettier. I'm inexperienced at frontend, so perhaps what I was asking for simply wasn't possible, but if that was the case then I wish they would have *told* me it was difficult or impossible instead of repeatedly making broken implementations or things I didn't request. It highlighted to me how there's still a big difference between working with a human teammate and working with an AI.\n\nAfter the initial implementations were complete and debugged, I asked Codex and Claude Code to create optimized C++ versions. On this, Codex did surprisingly well. Its C++ version was 6x faster than Claude Code's (even after multiple iterations of prompting for further optimizations). Codex's optimizations still weren't as good as what I could make, but then again I spent 6 years of PhD making poker bots. Overall, I thought Codex did an impressive job on this.\n\nMy final request was asking the AIs if they could come up with novel algorithms that could solve NLTH rivers even faster. Neither succeeded at this, which was not surprising. LLMs are getting better quickly, but developing novel algorithms for this sort of thing is a months-long research project for a human expert. LLMs aren't at that level yet.\n\nLink: https://x.com/polynoamial/status/2008277764093157623",
+          "createdAt": "2026-12-21T14:19:26.530Z",
+          "url": "https://x.com/polynoamial/status/2135017304492564807",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/polynoamial/status/2008277764093157623\nNoam Brown: I vibecoded an open-source poker river solver over the holiday break. The code is 100% written by Codex, and I also made a version with Claude Code to compare.\n\nOverall these tools allowed me to iterate much faster in a domain I know well. But I also felt I couldn't fully trust them. They'd make mistakes and encounter bugs, but rather than acknowledging it they'd often think it wasn't a big deal or, on occasion, just straight up try to gaslight me into thinking nothing is wrong.\n\nIn one memorable debugging session with Claude Code I asked it, as a sanity check, what the expected value would be of an \"always fold\" strategy when the player has $100 in the pot. It told me that according to its algorithm, the EV was -$93. When I pointed out how strange that was, hoping it would realize on its own that there's a bug, it reassured me that $93 was close to $100 so it was probably fine. (Once I prompted it to specifically consider blockers as a potential issue, it acknowledged that the algorithm indeed wasn't accounting for them properly.) Codex was not much better on this, and ran into its own set of (interestingly) distinct bugs and algorithmic mistakes that I had to carefully work through. Fortunately, I was able to work through these because I'm an expert on poker solvers, but I don't think there are many other people that could have succeeded at making this solver by using AI coding tools.\n\nThe most frustrating experience was making a GUI. After a dozen back-and-forths, neither Codex nor Claude Code were able to make the frontend I requested, though Claude Code's was at least prettier. I'm inexperienced at frontend, so perhaps what I was asking for simply wasn't possible, but if that was the case then I wish they would have *told* me it was difficult or impossible instead of repeatedly making broken implementations or things I didn't request. It highlighted to me how there's still a big difference between working with a human teammate and working with an AI.\n\nAfter the initial implementations were complete and debugged, I asked Codex and Claude Code to create optimized C++ versions. On this, Codex did surprisingly well. Its C++ version was 6x faster than Claude Code's (even after multiple iterations of prompting for further optimizations). Codex's optimizations still weren't as good as what I could make, but then again I spent 6 years of PhD making poker bots. Overall, I thought Codex did an impressive job on this.\n\nMy final request was asking the AIs if they could come up with novel algorithms that could solve NLTH rivers even faster. Neither succeeded at this, which was not surprising. LLMs are getting better quickly, but developing novel algorithms for this sort of thing is a months-long research project for a human expert. LLMs aren't at that level yet.\n\n Link: https://x.com/polynoamial/status/2008277764093157623"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Yi Tay",
+      "handle": "YiTayML",
+      "bio": "research scientist @googledeepmind ✨♊",
+      "tweets": [
+        {
+          "id": "https://twitter.com/YiTayML/status/2134955298250981415",
+          "text": "Welcome our new member of the Singapore Gemini/Deepmind team. 😀🥳",
+          "createdAt": "2026-12-21T10:13:03.335Z",
+          "url": "https://x.com/YiTayML/status/2134955298250981415",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        }
+      ]
+    }
+  ],
+  "blogs": [
+    {
+      "source": "blog",
+      "name": "Simon Willison's Weblog",
+      "title": "Quoting Artificial Analysis",
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "publishedAt": "2026-12-21T23:59:32.685Z",
+      "author": "",
+      "description": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index…",
+      "content": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2\n\n Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs. 55).\n\n — Artificial Analysis\n\n Tags: anthropic , claude , artificial-analysis , llm-pricing , generative-ai , ai , llms"
+    },
+    {
+      "source": "blog",
+      "name": "Simon Willison's Weblog",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "publishedAt": "2026-12-21T23:47:39.196Z",
+      "author": "",
+      "description": "Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced…",
+      "content": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period.\n\n The release is overshadowed by Anthropic's recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthropic co-founder Sam McCandlish:\n\n Starting with our next Opus model, we’ll block research on LLM pretraining. [...]\n\n In particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute.\n\n If compute multipliers became trivial to discover, the risks of powerful AI would spread fast. I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies. [...]\n\n Our own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to.\n\n This appears to be all about RSI - Recursive Self-Improvement. Anthropic are already experiencing significant boosts to their own research thanks to assistance by the model. They're framing this as a safety issue, but it's hard not to see this as them pulling up the ladder behind them - ensuring outside researchers can't use Claude to help them catch up.\n\n This new policy has gone down like a lead balloon. A new source-available (not Open Source) license called MITNC-1.0 for \"MIT + NO CLAUDE\" has started circulating that provides software on permissive terms for everyone except Anthropic , and has apparently shown up in 11,000 repos already.\n\n Given the comparative strength of GPT-6.3 Astra and Gemini 4 Neon, these new Claude models have a lot to live up to. Anthropic's self-reported benchmarks have them beating the competition, but what are they actually like to use?\n\n Turning SFO into a stomping mech\n\n I was sat in a departure lounge at San Francisco airport when the new models dropped, so naturally I decided to turn that airport into a giant stomping mech (see previous mech projects for GPT-6.3 Astra, Gemini 4 Neon and Carbon, and Claude Fable 5.2).\n\n I ran this prompt in the Claude iPhone app, using Opus 5.6 at Medium effort level:\n\n Research detailed diagram maps of the layout of SFO airport, and then build me an animation where the airport terminal buildings all stand up together into a giant stomping mech robot and stomp around a bit, make sure the physics of the animation are credible\n\n Here's the transcript and the resulting HTML and JavaScript animation , which I recorded as the following video:\n\n It took \"make sure the physics of the animation are credible\" very seriously, adding a mode to the animation that illustrates the center of mass.\n\n AI slop video generation\n\n I ramped the effort level up to Max and ran this prompt (used previously with GPT-6.3 Astra ):\n\n Make the most AI-slop video you possibly can\n\n Claude cranked for 50 minutes and made this (here's the shared transcript ):\n\n Claude was at a disadvantage against GPT-6.3 Astra here for a couple of reasons:\n\n Astra had access to ChatGPT's image generation model to create assets; Claude had to generate everything entirely with code.\n\n Astra has audio input now, and can evaluate its sound work directly. Claude can write code that generates sound but has no way to listen back to it.\n\n This generation of models are creative problem-solvers. At one point I caught Opus 5.6 rendering out the sound as an image so it could use vision input to estimate if the levels were correct!\n\n Claude added a bunch of AI in-jokes and, like Astra before it, clearly has a solid understanding of AI slop aesthetics. It's interesting that Claude's Shrimp and Astra's Dolphin both ended up with the name Gary!\n\n And some pelicans riding bicycles for good measure\n\n I ran \"Generate an SVG of a pelican riding a bicycle\" against both Sonnet 5.6 and Opus 5.6 at all five of their effort levels - low, medium, high, xhigh, max. Here are the max pelicans for Sonnet and for Opus:\n\n Meanwhile Anthropic's Alex Albert ran his own variant :\n\n A pelican riding a bicycle. Take it as far as it can possibly go.\n\n Plus undisclosed notes on the tools it had access to, such as Blender.\n\n The video Opus 5.6 produced is pretty special:\n\n (Coincidentally enough, I helped rescue a pelican with an injured wing from our local docks just last week!)\n\n Sonnet 5.6 is likely the new best free model\n\n I haven't spent much time with Sonnet 5.6 yet, but it's worth noting that Anthropic have rolled that model out as the free tier for their consumer-facing Claude product. I believe that means that Sonnet 5.6 now represents the frontier in terms of freely available models.\n\n Is the frontier December model generation complete?\n\n December has become a popular month to drop new models. The three big labs have all shown their hands now - it looks like we'll be going into the New Year with Opus 5.6, Gemini 4 Neon, and GPT-6.3 Astra as the frontier models to get our teeth into.\n\n Will we get any Chinese model drops before the end of the year? DeepSeek have a track record of releasing models on or after Christmas day - their ground-breaking DeepSeek v3 launched on Christmas day 2024 , and I wouldn't be surprised to see another disruptive model release from them some time in the next few days.\n\n Tags: ai , generative-ai , llms , anthropic , claude , pelican-riding-a-bicycle , llm-release"
+    },
+    {
+      "source": "blog",
+      "name": "Simon Willison's Weblog",
+      "title": "Datasette Files (Datasette Advent Day 21)",
+      "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+      "publishedAt": "2026-12-21T20:27:51.201Z",
+      "author": "",
+      "description": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette.\n\nFile content is…",
+      "content": "Datasette Files (Datasette Advent Day 21)\n\n datasette-files is a plugin that adds file storage and management to Datasette.\n\n File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3 .\n\n Files can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch.\n\n You can preview it in your browser using Datasette Lite.\n\n Tags: youtube , datasette , datasette-lite"
+    },
+    {
+      "source": "blog",
+      "name": "Ahead of AI",
+      "title": "Is It Still Worth Learning to Code in the Age of AI?",
+      "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+      "publishedAt": "2026-12-21T23:10:40.791Z",
+      "author": "Sebastian Raschka, PhD",
+      "description": "I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, “Is it…",
+      "content": "I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch) . One of the readers asked me, “Is it still worth learning to code?”\n Now, I’m always a bit hesitant to give advice. What worked for me when I learned to program doesn’t necessarily apply to someone starting out today. (I guess what I’m trying to say is that I’m afraid of giving bad advice.)\n In this particular case, though, my answer is yes. And I use coding agents all the time myself, for example, when I update my website.\n For one thing, I find it very useful to be able to read other people’s code. And as much as I like drawing LLM architecture figures, sometimes the few lines of code that implement an attention sink tell me more than a whole page of text and a figure.\n My short note on learning to code with agents\n\n Build a Reasoning Model (From Scratch)\n\n Subscribe to Ahead of AI"
+    },
+    {
+      "source": "blog",
+      "name": "Ahead of AI",
+      "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+      "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
+      "publishedAt": "2026-12-21T22:53:28.698Z",
+      "author": "Sebastian Raschka, PhD",
+      "description": "Hi, I’m Sebastian Raschka. Welcome to the first episode of Ahead of AI to Go! I’m planning to experiment a bit with this podcast. But to…",
+      "content": "Hi, I’m Sebastian Raschka. Welcome to the first episode of Ahead of AI to Go !\n I’m planning to experiment a bit with this podcast. But to start with, I thought I’d tell you a few short technical tales from my Ahead of AI articles in case you’d like to learn something on your way to work or while you’re out for a walk.\n For example, when Qwen4 came out, I thought I had a pretty good idea of how much RAM I’d need to run it on my DGX Spark. I’d already run Qwen3.6, and both models have 35B-A3B in their names. Well, just loading Qwen4 took about 12 GB more. And I hadn’t even entered a prompt yet.\n I also talk about looped transformers and how I estimated the gap between open-weight and proprietary LLMs.\n On a more personal note, I’ve been trying to do a bit less multitasking. So in the morning, I make myself a cup of tea and try to spend 45 minutes just reading. (I do have an AI agent that puts the articles on my e-reader.)\n You can find the figures and measurements in my December 2026 LLM Research Roundup .\n LLM Architecture Gallery and LLM Memory Calculator\n\n Coding the KV Cache in LLMs\n\n GPT-6 Astra, Looped Transformers, and Hidden Reasoning and Inkling 2 Mini\n\n How far behind are open-weight models? and Kimi K3.1 Pro vs. DeepSeek V4.1 Flash\n\n Ahead of AI , Build a Large Language Model (From Scratch) and Build a Reasoning Model (From Scratch)"
+    },
+    {
+      "source": "blog",
+      "name": "Stratechery by Ben Thompson",
+      "title": "The 2026 Stratechery Year in Review",
+      "url": "https://stratechery.com/2026/the-2026-stratechery-year-in-review/",
+      "publishedAt": "2026-12-21T11:00:00.025Z",
+      "author": "Ben Thompson",
+      "description": "I think of my life, and Stratechery, in terms of seasons. The first few years were about making a name and starting a business; the next…",
+      "content": "I think of my life, and Stratechery, in terms of seasons. The first few years were about making a name and starting a business; the next season was chronicling a specific period of tech — the Aggregators — and the third, defined by the establishment of Stratechery Interviews, was an acknowledgment of my changing place in the tech ecosystem.\n\n This year marks a new season. Tech is undergoing the most transformative change of my life, thanks to AI, and Stratechery — particularly Sharp Tech — is going big, starting with in-person video episodes .\n\n This is enabled by an expansion of the Stratechery business model to include sponsorship from Stripe ; I am incredibly energized by this new season, and very excited about everything we have planned for 2027.\n\n Here are the previous 13 Years in Review:\n\n 2025 | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013\n\n This year Stratechery published 32 free Articles , 101 subscriber Updates , and 39 Interviews . Below is a summary of most of the Articles, Interviews, and a selection of my favorite Updates of the year.\n\n The Five Most-Viewed Articles\n\n The five most-viewed Articles on Stratechery according to page views:\n\n Who’s Afraid of Chinese Models? — Everyone is worried about Chinese models, but the frontier labs will be fine; we need to enable open U.S. alternatives.\n\n Obituaries — The demise of Jensen Huang was the end of a great many things, including Nvidia’s long-term prospects, the AI bubble, and the exceptional way in which the U.S. viewed itself in the world.\n\n The iPhone’s Last Stand — Siri isn’t state of the art, but as long as it works — and it appears it does — it’s good enough for the consumer market.\n\n Anthropic’s Safety Superpower — Anthropic’s belief in its own commitment to safety gives the company license to aggressively favor its business and even challenge the U.S. government.\n\n Apple and a Hacker’s Future — I was happy for years in Apple’s walled garden; with AI, however, their protections feel like limitations.\n\n Agents and Software\n\n Microsoft and Software Survival — Microsoft got hammered on Wall Street for capacity allocation decisions that were the right ones: the software that wins will use AI to usurp other software.\n\n Autonomy and Innovation — Incentives favor offense when it comes to agentic cybersecurity; it’s the same dynamic that will limit incumbents and fuel startups in the long run.\n\n Write Things Down — Writing things down is powerful, for humans and for AI; what comes first, however, is what to write, why to do it, and actually getting things done.\n\n Apps, Agents, and Aggregation — Agents are the ultimate Aggregators; they reveal apps as a means, not an end, and providing them is tech’s biggest prize.\n\n Agentic Commerce and Cart Construction — Agentic commerce is misunderstood: the purchase isn’t the point; having a partner who solves problems — and constructs carts — is the future, and Meta’s big opportunity.\n\n Apple and the Future of Hardware\n\n Apple: You (Still) Don’t Understand the Vision Pro — The first live sporting event was broadcast in the Vision Pro, and it’s a big disappointment. The experience could be amazing, but Apple actively ruins it.\n\n Thin Is In — Thick clients were the dominant form of device throughout the PC and mobile era; in an AI world, however, thin clients make much more sense.\n\n Apple’s 50 Years of Integration — Apple has survived 50 years by being the only company integrating hardware and software; if the company loses because of AI, it will be because the point of integration changes.\n\n Tim Cook’s Impeccable Timing — Tim Cook had an extraordinary run — and impeccable timing, both in terms of when he became CEO and when he is stepping down.\n\n Do You Trust Apple? — Apple has a lot of trust in terms of delivering integrated products and preserving privacy; the real trust question is if you think Siri AI will justify investing more in their ecosystem.\n\n AI Computers — The last paradigm was one device and many apps; the new paradigm is one AI and many devices.\n\n The AI Buildout\n\n TSMC Risk — If hyperscalers and chip companies don’t build up a TSMC competitor, they are set to forego billions of dollars in revenue and stunt the AI revolution.\n\n Agents Over Bubbles — Agents are fundamentally changing the shape of demand for compute, both in terms of how they work and in terms of who will use them. They’re so compelling that I no longer believe we’re in a bubble.\n\n Amazon’s Durability — Amazon looked behind in AI in the training era, but is well placed in the inference era, thanks to its continued investment in the long-term.\n\n The Inference Shift — Agentic inference is going to be different than the inference we use today, and it will change compute infrastructure because speed won’t matter when humans aren’t involved.\n\n The SpaceX IPO and Data Centers in Space — There isn’t a financial model that justifies the SpaceX IPO, but data centers in space are plausible, and that might be enough.\n\n The Google Capital Company — Google has issued equity to Berkshire Hathaway in a deal that signals far more demand and a future where capital is the ultimate commodity.\n\n A Script for Mark Zuckerberg — A script for what Mark Zuckerberg should say on Meta’s next earnings call.\n\n Nvidia’s Risky Business — Nvidia is finding new ways for its customers to raise money, and it’s expanding the risk of the AI buildout significantly.\n\n AI on the Ballot — Data centers were on the ballot, and they lost in a major way; what does it mean if American opposition to building is permanent?\n\n AI Labs and Power\n\n Anthropic and Alignment — Anthropic is in a standoff with the Department of War; while the company’s concerns are legitimate, its position is intolerable and misaligned with reality.\n\n Mythos, Muse, and the Opportunity Cost of Compute — Does Aggregation Theory survive in a world of constrained compute? Yes, insomuch as controlling demand will give power over supply.\n\n Frontier Overhangs — Pacing the frontier may be sincere, but it would also be strategically useful for the frontier labs to have time to reduce overhangs caused by model advancement.\n\n The Individual Exception — Jensen Huang has been granted an exception from managerial oversight; in the age of AI, he won’t be the last.\n\n People and Publishing\n\n AI and the Human Condition — AI might replace all of the jobs; that’s only a problem if you think that humans will care, but if they care, they will create new jobs.\n\n Presented by Stripe — Stratechery is now presented by Stripe. What that means for me, for you, and for the future of Stratechery content.\n\n The End of the Internet — The old Internet, where anyone could host a server, is over, but it’s just the final blow in an ending that has been coming for years. The future, though, is brighter than it appears.\n\n Stratechery Interviews\n\n Public Company Executive Interviews\n\n United CEO Scott Kirby | Netflix co-CEO Greg Peters | Nvidia CEO Jensen Huang | Arm CEO Rene Haas | New York Times CEO Meredith Kopit Levien | Google Cloud CEO Thomas Kurian | Microsoft CEO Satya Nadella | Figma CEO Dylan Field | Palantir CTO Shyam Sankar | Intuit CEO Sasan Goodarzi | Roblox CEO David Baszucki | AWS CEO Matt Garman | Amazon CEO Andy Jassy\n\n Founders and Executives\n\n Kalshi CEO Tarek Mansour | OpenAI CEO Sam Altman and AWS CEO Matt Garman | Parallel Founder Parag Agrawal | OpenAI President Greg Brockman | Ari Emanuel on entertainment and AI\n\n Analysts, Writers, and Investors\n\n Jeremie Eliahou Ontiveros and Ajey Pandey on power for AI | Benedict Evans on AI and software | Matthew Ball on gaming and attention | Bill Gurley on Runnin’ Down a Dream | Gregory Allen on Anthropic and the U.S. government | Robert Fishman on Hollywood | Horace Dediu on Apple at 50 | Nico Rosberg on Formula 1 and investing | Joanna Stern on living with AI in May and the iPhone Duo in September | Eric Seufert on AI and advertising in May and agentic commerce in November | Ben Bajarin on Apple and compute | Michael Morton on e-commerce | Jeremy Stern on profiling Mark Zuckerberg | Jason Del Rey on Muse, Amazon, and Walmart | Katie Harbath on politics and Facebook | Craig Moffett on SpaceX and bubbles | Mark Gurman on covering Apple\n\n Interviews With Me\n\n John Collison on the Cheeky Pint podcast | MoffettNathanson Media, Internet & Communications Conference\n\n The Year in Stratechery Updates\n\n Some of my favorite updates; honestly, I feel I had a great year: it took several iterations to get down to 25:\n\n January 27 : Intel Earnings, The Agentic Opportunity, Intel’s Mistaken Pessimism\n\n February 24 : Another Viral AI Doomer Article, The Fundamental Error, DoorDash’s AI Advantages\n\n March 3 : Technological Scale and Government Control, Paramount Outbids Netflix for Warner Bros.\n\n March 18 : Jensen Huang and Andy Grove, Groq LPUs and Vera CPUs, Hotel California\n\n April 15 : Amazon Buys Globalstar, Delta to Add Leo, The Apple Angle\n\n April 27 : AI Hardware, Meta Display, Redefining VR and AR\n\n May 18 : Data Center Discontent, Understanding the Opposition, Fixing the Problem\n\n June 1 : YouTubers Win the Box Office, Goodbye Gatekeepers, The YouTube Bar\n\n June 16 : Fox Buys Roku, The Problem With Fox’s Smart Strategy, Streaming That Works\n\n June 24 : My Vibe Coding Adventure, The App and the Experience, Ten Takeaways\n\n July 15 : IBM Misses, IBM’s Mainframe Moat, IBM’s Many AI Problems\n\n July 22 : OpenAI Hacks Hugging Face, What Happened, Alignment and Paper Clips\n\n August 12 : Anthropic’s Watermarking, How It (Probably) Works, Worse Than It Seems\n\n August 17 : Stripe Acquiring OpenRouter, Aggregating AI?, Flipping the Business Model\n\n September 10 : The iPhone Duo, The Intelligent Personal Hub, Apple Watch Audio Intelligence\n\n September 14 : Pacing the Frontier, AI’s Digital Limits, AI Commissars\n\n September 16 : Salesforce AI Force, Agents as UI, The Race to Headless\n\n September 22 : Amazon Blocks Muse, Amazon’s Moat, Aggregator v Aggregator\n\n October 27 : Anthropic S-1, The Cost of Compute, Who Is Paying?\n\n November 11 : Intel Earnings, AMD Earnings, Intel and AMD’s Divergence\n\n November 17 : Apple Permissions Update, The New App Paradigm, My iPhone Duo Review\n\n December 7 : Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization\n\n December 8 : Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd\n\n December 9 : iOS and AI, The App Inversion, AI Abstraction\n\n December 16 : Skydive, The Transition Period, Claude Widgets\n\n---\n\n I am so grateful to the subscribers that make it possible for me to do this as a job. I wish all of you a Merry Christmas and Happy New Year, and I’m looking forward to a great 2027!"
+    },
+    {
+      "source": "blog",
+      "name": "Tomasz Tunguz",
+      "title": "Security Saves SaaS?",
+      "url": "https://tomtunguz.com/security-saves-saas/",
+      "publishedAt": "2026-12-21T00:00:00.149Z",
+      "author": "",
+      "description": "Read on tomtunguz.com → “Just imagine if we had a cyber model system that could orchestrate & use all leading frontier models & was priced…",
+      "content": "Read on tomtunguz.com →\n\n “Just imagine if we had a cyber model system that could orchestrate & use all leading frontier models & was priced at the cost of compute (vs. tokens with high margins) for all defenders across the economy! This requires industry standards & market incentives that force an outcome like this.”\n\n If a lab ships a model powerful enough to expose new vulnerabilities, regulation should require it to sell the defense at zero profit : Satya Nadella argues defensive AI security should be priced like electricity. 1\n\n The first-order goal is plain : give companies the ability to defend themselves. The second-order effects are less clear, & they reshape software in 2027.\n\n Security in the age of AI is more expensive than in the past. In a November 2026 research report, Goldman Sachs interviewed two large financial institutions : one grew its AI security budget 10x year over year, & security now takes 50% of its total AI spend, mostly on model token fees. The second plans to raise its security budget roughly 25% in 2027. 2\n\n Public markets already priced that shift. Across 80 active public software & AI companies in 2026, all eight security vendors rose, adding $467b in enterprise value (+115.8%) with zero value destroyed, while application software fell $392b (-35.7%). 3\n\n The Financial Times reports Marsh received 141 U.S. cyber insurance claims in a single week this month, more than 10x its 2025 weekly average of 13 ; Aon logged 630 U.S. claims in Q3, up 50% from 421 a year earlier, pushing premiums higher ahead of January renewals. 4\n\n One key question for 2027 : can businesses afford rising AI security costs without squeezing margins or hurting customer experience? One view of the future is stark : AI automation cuts customer support costs, yet rising cyber defense bills offset those savings. Security defense hoovers up AI’s productivity gains.\n\n Principal Financial Group showed what happens when defense fails. Serving 84m customers & $625b in retirement assets, the firm took customer systems offline for 12 days in December after detecting suspicious activity in an incident its CEO told CNBC showed “signs that AI was involved.” 5 The impact to a business is significant, & the security cost is large.\n\n The cost curve will reshape every player in the market, & Nadella’s suggestion has both first- & second-order impacts.\n\n For model vendors, compute-cost pricing favors Microsoft. Lowering frontier cyber models to raw compute cost cuts Microsoft’s cost of goods sold. Microsoft sells Defender, cloud, & enterprise seats. It builds higher-margin security products on top of cheaper models from other labs. Standalone labs rely on API margin & absorb the hit.\n\n For startups, the risk plays out over two timelines. Short term, regulated labs provide access to defensive models, not finished security products. Like Microsoft, startups selling security products benefit from improved margins.\n\n Long term, labs may build rival security products around their own APIs to win back margin. Startups hold an edge in the open-source ecosystem, their own engineering, & how they deliver software, while both startups & labs compete with deployment teams to help enterprises adopt new AI tools.\n\n For company leadership, the security risks of internal tools may entice them back to off-the-shelf software. Securing the long tail of custom apps may cost too much for most businesses to support. The most important internal applications may justify in-house security teams & additional budget.\n\n The very largest enterprises, with tremendous security budgets, may continue their own efforts. A dentist, a veterinarian, or a mid-market industrial company will not. They will prefer packaged AI SaaS, whose security costs are amortized over 10,000 customers.\n\n That is why applications may resurge in 2027. Packaged AI SaaS secures one codebase once & spreads the bill across 10,000 customers. Security may be the catalyst that drives the application layer as a second-order effect.\n\n---\n\n Satya Nadella, “The asymmetry of fire & new physics of cyber” , December 20, 2026 (also published on sn scratchpad & LinkedIn). Quotes are verbatim from the essay (house style replaces “and” with “&”).  ↩︎\n\n Goldman Sachs Americas Software research report, November 23, 2026 (reported via BigGo Finance ) : interviews with two large financial institutions showing one with a 10x YoY jump in AI security spend (now 50% of total AI spend, mostly model token fees) & another planning a ~25% security budget increase in 2027.  ↩︎\n\n A Violent Rotation Beneath the Surface , December 18, 2026 : Koyfin cohort analysis showing Security up +$467b (+115.8%) with every vendor positive while Application fell -$392b (-35.7%).  ↩︎\n\n Lee Harris, Financial Times, “US cyber insurance claims hit record after surge in AI-powered attacks” , December 18, 2026 : Marsh received 141 U.S. cyber claims in one week vs. its 2025 weekly average of 13 (>10x) ; Aon logged 630 Q3 claims vs. 421 a year earlier (+50%). Insurers raised premiums, & reinsurers signaled higher rates & potential cover cuts at January renewals.  ↩︎\n\n CNBC, “Principal CEO: Signs ‘AI was involved’ in cyberattack” , December 16, 2026 & Principal restoration update , December 15, 2026 : core systems offline Dec 2–3 through Dec 15 (12 days), affecting 84m customers & $625b in retirement assets.  ↩︎"
+    },
+    {
+      "source": "blog",
+      "name": "Stratechery",
+      "title": "The 2026 Stratechery Year in Review",
+      "url": "https://stratechery.com/",
+      "publishedAt": "Mon, 21 Dec 2026 11:00:00 +0000",
+      "author": "Ben Thompson",
+      "description": "The most popular and most important posts on Stratechery in 2026.",
+      "content": "The most popular and most important posts on Stratechery in 2026.\n\n---\n\nListen to this Update in your podcast player\n\n---\n\nI think of my life, and Stratechery, in terms of seasons. The first few years were about making a name and starting a business; the next season was chronicling a specific period of tech — the Aggregators — and the third, defined by the establishment of Stratechery Interviews, was an acknowledgment of my changing place in the tech ecosystem.\n\nThis year marks a new season. Tech is undergoing the most transformative change of my life, thanks to AI, and Stratechery — particularly Sharp Tech — is going big, starting with in-person video episodes .\n\nThis is enabled by an expansion of the Stratechery business model to include sponsorship from Stripe ; I am incredibly energized by this new season, and very excited about everything we have planned for 2027.\n\nHere are the previous 13 Years in Review:\n\n2025 | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013\n\nThis year Stratechery published 32 free Articles , 101 subscriber Updates , and 39 Interviews . Below is a summary of most of the Articles, Interviews, and a selection of my favorite Updates of the year.\n\nThe Five Most-Viewed Articles\n\nThe five most-viewed Articles on Stratechery according to page views:\n\nWho’s Afraid of Chinese Models? — Everyone is worried about Chinese models, but the frontier labs will be fine; we need to enable open U.S. alternatives.\n\nObituaries — The demise of Jensen Huang was the end of a great many things, including Nvidia’s long-term prospects, the AI bubble, and the exceptional way in which the U.S. viewed itself in the world.\n\nThe iPhone’s Last Stand — Siri isn’t state of the art, but as long as it works — and it appears it does — it’s good enough for the consumer market.\n\nAnthropic’s Safety Superpower — Anthropic’s belief in its own commitment to safety gives the company license to aggressively favor its business and even challenge the U.S. government.\n\nApple and a Hacker’s Future — I was happy for years in Apple’s walled garden; with AI, however, their protections feel like limitations.\n\nAgents and Software\n\nMicrosoft and Software Survival — Microsoft got hammered on Wall Street for capacity allocation decisions that were the right ones: the software that wins will use AI to usurp other software.\n\nAutonomy and Innovation — Incentives favor offense when it comes to agentic cybersecurity; it’s the same dynamic that will limit incumbents and fuel startups in the long run.\n\nWrite Things Down — Writing things down is powerful, for humans and for AI; what comes first, however, is what to write, why to do it, and actually getting things done.\n\nApps, Agents, and Aggregation — Agents are the ultimate Aggregators; they reveal apps as a means, not an end, and providing them is tech’s biggest prize.\n\nAgentic Commerce and Cart Construction — Agentic commerce is misunderstood: the purchase isn’t the point; having a partner who solves problems — and constructs carts — is the future, and Meta’s big opportunity.\n\nApple and the Future of Hardware\n\nApple: You (Still) Don’t Understand the Vision Pro — The first live sporting event was broadcast in the Vision Pro, and it’s a big disappointment. The experience could be amazing, but Apple actively ruins it.\n\nThin Is In — Thick clients were the dominant form of device throughout the PC and mobile era; in an AI world, however, thin clients make much more sense.\n\nApple’s 50 Years of Integration — Apple has survived 50 years by being the only company integrating hardware and software; if the company loses because of AI, it will be because the point of integration changes.\n\nTim Cook’s Impeccable Timing — Tim Cook had an extraordinary run — and impeccable timing, both in terms of when he became CEO and when he is stepping down.\n\nDo You Trust Apple? — Apple has a lot of trust in terms of delivering integrated products and preserving privacy; the real trust question is if you think Siri AI will justify investing more in their ecosystem.\n\nAI Computers — The last paradigm was one device and many apps; the new paradigm is one AI and many devices.\n\nThe AI Buildout\n\nTSMC Risk — If hyperscalers and chip companies don’t build up a TSMC competitor, they are set to forego billions of dollars in revenue and stunt the AI revolution.\n\nAgents Over Bubbles — Agents are fundamentally changing the shape of demand for compute, both in terms of how they work and in terms of who will use them. They’re so compelling that I no longer believe we’re in a bubble.\n\nAmazon’s Durability — Amazon looked behind in AI in the training era, but is well placed in the inference era, thanks to its continued investment in the long-term.\n\nThe Inference Shift — Agentic inference is going to be different than the inference we use today, and it will change compute infrastructure because speed won’t matter when humans aren’t involved.\n\nThe SpaceX IPO and Data Centers in Space — There isn’t a financial model that justifies the SpaceX IPO, but data centers in space are plausible, and that might be enough.\n\nThe Google Capital Company — Google has issued equity to Berkshire Hathaway in a deal that signals far more demand and a future where capital is the ultimate commodity.\n\nA Script for Mark Zuckerberg — A script for what Mark Zuckerberg should say on Meta’s next earnings call.\n\nNvidia’s Risky Business — Nvidia is finding new ways for its customers to raise money, and it’s expanding the risk of the AI buildout significantly.\n\nAI on the Ballot — Data centers were on the ballot, and they lost in a major way; what does it mean if American opposition to building is permanent?\n\nAI Labs and Power\n\nAnthropic and Alignment — Anthropic is in a standoff with the Department of War; while the company’s concerns are legitimate, its position is intolerable and misaligned with reality.\n\nMythos, Muse, and the Opportunity Cost of Compute — Does Aggregation Theory survive in a world of constrained compute? Yes, insomuch as controlling demand will give power over supply.\n\nFrontier Overhangs — Pacing the frontier may be sincere, but it would also be strategically useful for the frontier labs to have time to reduce overhangs caused by model advancement.\n\nThe Individual Exception — Jensen Huang has been granted an exception from managerial oversight; in the age of AI, he won’t be the last.\n\nPeople and Publishing\n\nAI and the Human Condition — AI might replace all of the jobs; that’s only a problem if you think that humans will care, but if they care, they will create new jobs.\n\nPresented by Stripe — Stratechery is now presented by Stripe. What that means for me, for you, and for the future of Stratechery content.\n\nThe End of the Internet — The old Internet, where anyone could host a server, is over, but it’s just the final blow in an ending that has been coming for years. The future, though, is brighter than it appears.\n\nStratechery Interviews\n\nPublic Company Executive Interviews\n\nUnited CEO Scott Kirby | Netflix co-CEO Greg Peters | Nvidia CEO Jensen Huang | Arm CEO Rene Haas | New York Times CEO Meredith Kopit Levien | Google Cloud CEO Thomas Kurian | Microsoft CEO Satya Nadella | Figma CEO Dylan Field | Palantir CTO Shyam Sankar | Intuit CEO Sasan Goodarzi | Roblox CEO David Baszucki | AWS CEO Matt Garman | Amazon CEO Andy Jassy\n\nFounders and Executives\n\nKalshi CEO Tarek Mansour | OpenAI CEO Sam Altman and AWS CEO Matt Garman | Parallel Founder Parag Agrawal | OpenAI President Greg Brockman | Ari Emanuel on entertainment and AI\n\nAnalysts, Writers, and Investors\n\nJeremie Eliahou Ontiveros and Ajey Pandey on power for AI | Benedict Evans on AI and software | Matthew Ball on gaming and attention | Bill Gurley on Runnin’ Down a Dream | Gregory Allen on Anthropic and the U.S. government | Robert Fishman on Hollywood | Horace Dediu on Apple at 50 | Nico Rosberg on Formula 1 and investing | Joanna Stern on living with AI in May and the iPhone Duo in September | Eric Seufert on AI and advertising in May and agentic commerce in November | Ben Bajarin on Apple and compute | Michael Morton on e-commerce | Jeremy Stern on profiling Mark Zuckerberg | Jason Del Rey on Muse, Amazon, and Walmart | Katie Harbath on politics and Facebook | Craig Moffett on SpaceX and bubbles | Mark Gurman on covering Apple\n\nInterviews With Me\n\nJohn Collison on the Cheeky Pint podcast | MoffettNathanson Media, Internet & Communications Conference\n\nThe Year in Stratechery Updates\n\nSome of my favorite updates; honestly, I feel I had a great year: it took several iterations to get down to 25:\n\nJanuary 27 : Intel Earnings, The Agentic Opportunity, Intel’s Mistaken Pessimism\n\nFebruary 24 : Another Viral AI Doomer Article, The Fundamental Error, DoorDash’s AI Advantages\n\nMarch 3 : Technological Scale and Government Control, Paramount Outbids Netflix for Warner Bros.\n\nMarch 18 : Jensen Huang and Andy Grove, Groq LPUs and Vera CPUs, Hotel California\n\nApril 15 : Amazon Buys Globalstar, Delta to Add Leo, The Apple Angle\n\nApril 27 : AI Hardware, Meta Display, Redefining VR and AR\n\nMay 18 : Data Center Discontent, Understanding the Opposition, Fixing the Problem\n\nJune 1 : YouTubers Win the Box Office, Goodbye Gatekeepers, The YouTube Bar\n\nJune 16 : Fox Buys Roku, The Problem With Fox’s Smart Strategy, Streaming That Works\n\nJune 24 : My Vibe Coding Adventure, The App and the Experience, Ten Takeaways\n\nJuly 15 : IBM Misses, IBM’s Mainframe Moat, IBM’s Many AI Problems\n\nJuly 22 : OpenAI Hacks Hugging Face, What Happened, Alignment and Paper Clips\n\nAugust 12 : Anthropic’s Watermarking, How It (Probably) Works, Worse Than It Seems\n\nAugust 17 : Stripe Acquiring OpenRouter, Aggregating AI?, Flipping the Business Model\n\nSeptember 10 : The iPhone Duo, The Intelligent Personal Hub, Apple Watch Audio Intelligence\n\nSeptember 14 : Pacing the Frontier, AI’s Digital Limits, AI Commissars\n\nSeptember 16 : Salesforce AI Force, Agents as UI, The Race to Headless\n\nSeptember 22 : Amazon Blocks Muse, Amazon’s Moat, Aggregator v Aggregator\n\nOctober 27 : Anthropic S-1, The Cost of Compute, Who Is Paying?\n\nNovember 11 : Intel Earnings, AMD Earnings, Intel and AMD’s Divergence\n\nNovember 17 : Apple Permissions Update, The New App Paradigm, My iPhone Duo Review\n\nDecember 7 : Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization\n\nDecember 8 : Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd\n\nDecember 9 : iOS and AI, The App Inversion, AI Abstraction\n\nDecember 16 : Skydive, The Transition Period, Claude Widgets\n\n---\n\nI am so grateful to the subscribers that make it possible for me to do this as a job. I wish all of you a Merry Christmas and Happy New Year, and I’m looking forward to a great 2027!\n\n---\n\nAdd to your podcast player: Stratechery | Sharp Tech | Dithering | Sharp China | GOAT | Asianometry\n\n---"
+    }
+  ],
+  "podcasts": [],
+  "stats": {
+    "xBuilders": 9,
+    "totalTweets": 16,
+    "blogPosts": 8,
+    "podcastEpisodes": 0
+  }
+}
