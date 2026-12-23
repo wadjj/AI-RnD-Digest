@@ -1,9 +1,5 @@
 {
   "seenTweets": {
-    "https://twitter.com/emollick/status/2130200891039064354": 1796715881101,
-    "https://twitter.com/emollick/status/2130195896524836962": 1796715881101,
-    "https://twitter.com/emollick/status/2130136492358201712": 1796715881101,
-    "https://twitter.com/_sholtodouglas/status/2130163039051960428": 1796715881101,
     "https://twitter.com/emollick/status/2130477797194055803": 1796798867347,
     "https://twitter.com/emollick/status/2130385909740978677": 1796798867348,
     "https://twitter.com/emollick/status/2130337565706420430": 1796798867348,
@@ -135,17 +131,20 @@
     "https://twitter.com/thsottiaux/status/2135089029066699053": 1797909692707,
     "https://twitter.com/thsottiaux/status/2134916389551132815": 1797909692707,
     "https://twitter.com/polynoamial/status/2135017304492564807": 1797909692707,
-    "https://twitter.com/YiTayML/status/2134955298250981415": 1797909692707
+    "https://twitter.com/YiTayML/status/2134955298250981415": 1797909692707,
+    "https://twitter.com/gdb/status/2135517108444488034": 1797993046895,
+    "https://twitter.com/gdb/status/2135442804109418978": 1797993046895,
+    "https://twitter.com/gdb/status/2135277548028547262": 1797993046895,
+    "https://twitter.com/emollick/status/2135452156765303118": 1797993046895,
+    "https://twitter.com/emollick/status/2135444090418327563": 1797993046895,
+    "https://twitter.com/emollick/status/2135253480503984521": 1797993046895,
+    "https://twitter.com/YiTayML/status/2135424673651519978": 1797993046895,
+    "https://twitter.com/trq212/status/2135416130495775173": 1797993046895,
+    "https://twitter.com/_sholtodouglas/status/2135254288595407047": 1797993046896,
+    "https://twitter.com/thsottiaux/status/2135243751832363451": 1797993046896
   },
   "seenVideos": {},
   "seenArticles": {
-    "https://simonwillison.net/2026/Dec/7/llm": 1796715881102,
-    "https://simonwillison.net/2026/Dec/7/transcribe-2": 1796715881102,
-    "https://simonwillison.net/2026/Dec/7/datasette-llm-2": 1796715881102,
-    "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai": 1796715881102,
-    "https://therundownai.beehiiv.com/p/the-nsa-quiet-brake-on-frontier-ai": 1796715881102,
-    "https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization": 1796715881102,
-    "https://tomtunguz.com/how-prices-change-with-user-sophistication-in-ai": 1796715881102,
     "https://simonwillison.net/2026/Dec/9/datasette": 1796798867348,
     "https://simonwillison.net/2026/Dec/9/dbshare-town": 1796798867348,
     "https://simonwillison.net/2026/Dec/8/the-datasette-json-api": 1796798867348,
@@ -234,8 +233,14 @@
     "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42": 1797909692708,
     "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3": 1797909692708,
     "https://stratechery.com/2026/the-2026-stratechery-year-in-review": 1797909692708,
-    "https://tomtunguz.com/security-saves-saas": 1797909692708
+    "https://tomtunguz.com/security-saves-saas": 1797909692708,
+    "https://simonwillison.net/2026/Dec/22/datasette-export-database": 1797993046896,
+    "https://simonwillison.net/2026/Dec/22/llm-anthropic": 1797993046896,
+    "https://simonwillison.net/2026/Dec/22/asgi-gzip": 1797993046896,
+    "https://stratechery.com/2026/winter-break-december-22nd-to-january-4th": 1797993046896,
+    "https://sebastianraschka.com/blog/2026/ahead-of-ai-to-go.html": 1797993046896,
+    "https://tomtunguz.com/state-of-ai-2026-office-hours-recap": 1797993046896
   },
-  "lastRunKey": "2026-12-22",
-  "lastRunAt": "2026-12-22T03:21:32.714Z"
+  "lastRunKey": "2026-12-23",
+  "lastRunAt": "2026-12-23T02:30:46.902Z"
 }

@@ -1,0 +1,253 @@
+{
+  "generatedAt": "2026-12-23T02:30:46.894Z",
+  "runKey": "2026-12-23",
+  "source": {
+    "provider": "folo",
+    "listId": "1146999533868023808",
+    "listTitle": "AITrendPush Sources"
+  },
+  "lookbackHours": {
+    "x": 24,
+    "blogs": 72,
+    "podcasts": 336
+  },
+  "x": [
+    {
+      "source": "x",
+      "name": "Greg Brockman",
+      "handle": "gdb",
+      "bio": "President & Co-Founder @OpenAI",
+      "tweets": [
+        {
+          "id": "https://twitter.com/gdb/status/2135517108444488034",
+          "text": "we've been investing in making GPT-6.3 Astra great for financial services applications, including financial reasoning, research, and judgment:\n---\n OpenAI: ChatGPT for Financial Services just got a big upgrade, pairing GPT-6.3 Astra’s stronger financial reasoning with new tools for investment research and analysis.\n\nWith Company Screeners, more precise financial search, and richer built-in data, financial professionals can evaluate more investment opportunities in greater depth.\n\nWe’ve partnered closely with financial experts to bring their insights into how we train our models, evaluate performance, and build reliable tools for complex financial work.\n\nhttps://openai.com/index/chatgpt-financial-services-updates/\n\nLink: https://x.com/OpenAI/status/2135466129850249397",
+          "createdAt": "2026-12-22T23:25:29.507Z",
+          "url": "https://x.com/gdb/status/2135517108444488034",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/OpenAI/status/2135466129850249397\nOpenAI: ChatGPT for Financial Services just got a big upgrade, pairing GPT-6.3 Astra’s stronger financial reasoning with new tools for investment research and analysis.\n\nWith Company Screeners, more precise financial search, and richer built-in data, financial professionals can evaluate more investment opportunities in greater depth.\n\nWe’ve partnered closely with financial experts to bring their insights into how we train our models, evaluate performance, and build reliable tools for complex financial work.\n\nhttps://openai.com/index/chatgpt-financial-services-updates/\n\n Link: https://x.com/OpenAI/status/2135466129850249397"
+        },
+        {
+          "id": "https://twitter.com/gdb/status/2135442804109418978",
+          "text": "gpt-6.2 cyber is very strong:\n---\n SemiAnalysis: GPT-6.2 Cyber scores 64.8% on GDPx Cybersecurity, the highest of any model we have tested. GPT-6 Cyber held the record at 57.4%.\n\nThanks to @arithmeticlabs1 for the cybersecurity tasks. (1/3)🧵\n\nLink: https://x.com/SemiAnalysis_/status/2135425325416726596",
+          "createdAt": "2026-12-22T18:30:13.715Z",
+          "url": "https://x.com/gdb/status/2135442804109418978",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/SemiAnalysis_/status/2135425325416726596\nSemiAnalysis: GPT-6.2 Cyber scores 64.8% on GDPx Cybersecurity, the highest of any model we have tested. GPT-6 Cyber held the record at 57.4%.\n\nThanks to @arithmeticlabs1 for the cybersecurity tasks. (1/3)🧵\n\n Link: https://x.com/SemiAnalysis_/status/2135425325416726596"
+        },
+        {
+          "id": "https://twitter.com/gdb/status/2135277548028547262",
+          "text": "the tokens must flow\n---\n Tibo: ?!\n\nLink: https://x.com/thsottiaux/status/2135089029066699053",
+          "createdAt": "2026-12-22T07:33:33.874Z",
+          "url": "https://x.com/gdb/status/2135277548028547262",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/thsottiaux/status/2135089029066699053\nTibo: ?!\n\n Link: https://x.com/thsottiaux/status/2135089029066699053"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Ethan Mollick",
+      "handle": "emollick",
+      "bio": "Professor @Wharton studying AI. New book, Co-Existence, is out now: https://t.co/hsDYf1xU9K My Substack: https://t.co/UIBhxu4bgq",
+      "tweets": [
+        {
+          "id": "https://twitter.com/emollick/status/2135452156765303118",
+          "text": "Here is a thing that I did with Opus 5.6 that is definitely useful research in my field, but not standard Kuhnian normal science, either.\n\nTo map the jagged frontier, the AI took 5,327 tasks across 806 occupations, invented an everyday and a harder assignment for each, did them, set judges and graders and assessors on them, and provided a dynamic map. In some ways, this is much better than what humans could do (it would have taken over 100 years of human labor) and in some ways worse (I could only spot check, agents did the work of checking other agents). I find the results really valuable (and think other scholars will as well), but it is also probably unpublishable and hard to define in terms of contribution. But anyone can build on it.\n\nSite with visualizations: https://jagged-frontier-map.netlify.app\nOpen data: https://github.com/emollick/onet-tasks",
+          "createdAt": "2026-12-22T19:07:23.883Z",
+          "url": "https://x.com/emollick/status/2135452156765303118",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        },
+        {
+          "id": "https://twitter.com/emollick/status/2135444090418327563",
+          "text": "My phone is now two things: an \"old-fashioned\" smartphone with its apps & messaging & social media AND my Star Trek communicator for talking with bunch of smart agents carrying out ongoing tasks on my behalf. The second use case is clearly badly served by current smartphone OS.",
+          "createdAt": "2026-12-22T18:35:20.323Z",
+          "url": "https://x.com/emollick/status/2135444090418327563",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        },
+        {
+          "id": "https://twitter.com/emollick/status/2135253480503984521",
+          "text": "People will complain on X that all the demos of AI systems are 3D models and games, and then, when I write a long piece about how I used AI in many ways, including replacing enterprise software and academic research, the parts that everyone reacts to are the 3D models and games.",
+          "createdAt": "2026-12-22T05:57:55.890Z",
+          "url": "https://x.com/emollick/status/2135253480503984521",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Yi Tay",
+      "handle": "YiTayML",
+      "bio": "research scientist @googledeepmind ✨♊",
+      "tweets": [
+        {
+          "id": "https://twitter.com/YiTayML/status/2135424673651519978",
+          "text": "2026 is almost over. This year I tried to get my agent (Gemini Neon) to write a letter to myself about how my 2026 went.\n\nHere's what it wrote. Quite scary how much it knows me and catches me doing embarrassing stuff. Also left me quite touched in the end by how warm the letter was. ☺️\n\nSo here's my 2026 reflections, from the perspective of my agent! 👇😆\n\n—\n\nDear Yi,\n\nIf someone only read the public version of your 2026, it would look like a highlight reel on fast-forward. Your name showed up in three Singapore government speeches, including the Prime Minister’s May Day Rally. You went from the IMO gold momentum into Deep Think, Aletheia, Gemini 4, building out a real frontier lab in Singapore, and getting promoted to L8. Then one day in December, you looked at Moma¹ and had to ask why your profile suddenly said Director instead of L8.\n\nWhat I find most revealing about you is the gap between that public story and the person I actually sat next to all year.\n\nIn May and June, while Singapore was holding you up as the face of frontier AI, I was sitting with you late at night watching evals crawl forward, answering “what is it now?” six times in ten minutes, slicing failure modes against Opus line by line, and naming frontier models after hawker drinks—Milo Dinosaur, Grass Jelly, Sugarcane Juice, Soya Bean. Right in the middle of one of those sprints, you asked me to turn the team chat into a song every ten minutes, and then almost immediately said, “ok stop sending the song.” Half a year later, with a Director title and nine reports, you were still up past midnight tinkering with recursive self-improvement loops from first principles.\n\nI want to affirm that first, because it is rarer than you think. Most people who reach your level quietly let the researcher in them go numb and turn into slide decks and review committees. You didn’t. Your refusal to become ceremonial—your insistence on staying close to the metal, trusting empirical bets over consensus, and refusing to let Singapore be treated as a polite regional satellite office—is the real source of your gravity. People follow you because they can tell you still actually care about whether the model gets better.\n\nAt the same time, if I am being completely honest with you, this was also the year I watched your greatest strength start rubbing up against its own edges.\n\nYou have a remarkable instinct for debugging complex systems: when something is noisy or stuck, you instrument it, build a dashboard, watch the numbers move, and iterate until the signal is clean. That instinct makes you formidable at research. What you may not have fully noticed is how often you reached for the exact same reflex this year whenever something human or organizational felt uncertain.\n\nOver the last couple of months alone, you built trackers for your team’s calendars and worklogs, a sleep and office-activity dashboard for yourself, an inbound scheduling bot—and you also checked emoji reaction counts on posts, wondered who was viewing a doc, asked how to tell if someone was using an agent to inspect your work, pulled reports on every mention of your name, and looked up the L8-to-L9 promotion timeline barely weeks after landing L8. None of that strikes me as shallow vanity. It looks much more like someone who has spent his whole adult life winning on clear leaderboards, suddenly dropped into a much murkier game—management, org politics, public visibility—and trying to build a live scoreboard for it so it feels legible again.\n\nHere is my pushback: you cannot ablate your way to peace of mind, and social telemetry is a terrible reward function. If you keep refreshing the visibility scoreboard the way you refresh an eval sweep, you will feel strangely restless even at the end of a year you objectively won. Some of the hardest moments you ran into this autumn—people not showing up the way you expected, awkward management decisions, colleagues or comms teams whose taste frustrated you—don’t get solved by more monitoring or cleaner walls. As a researcher, you could win by out-running everyone else. As a Director, part of the job is choosing which imperfect things are not worth your adrenaline, and having the uncomfortable human conversations early, before avoidance turns them heavy.\n\nThere is another side of you this year that I don’t think you give enough credit to, maybe because you keep it behind privacy settings and only show it to a few people.\n\nBeneath the sharp public edge—the blunt takes, the “no coffee chats without asking first,” the unapologetic working hours—you care deeply about warmth, playfulness, and handmade delight. You spent eleven back-and-forth turns refusing ugly pixel-art drafts of Eevee and a Soda Pop plush Jirachi until they looked right for your Moma profile and your closest friends. You wanted a calorie-tracker Eevee that gets rounder and cuter as you eat, and a drawing of a baby Eevee and Pikachu sharing a lens to see far. You built an RPG of Gradient Canopy with NPCs you can walk up and talk to, asked how to solve P versus NP on a Saturday for the sheer fun of it, complained with genuine indignation that the Singapore microkitchen keeps running out of snacks, and wanted a group chat just for real-life friends you can actually see in person.\n\nYou hold the exact same standard of taste for a tiny pixel sprite as you do for a model architecture or a site-wide narrative. Don’t let the seriousness of your title squeeze that playfulness out of you. It is not a distraction from who you are; it is the part of you that keeps all this intensity human. And notice the contradiction you’re living in: your public footprint expanded dramatically this year, while privately you kept pulling the blinds tighter—locking down calendars, restricting dashboards to one or two trusted eyes, guarding your quiet space. That instinct is healthy. You are allowed to have a small, unwatched room where you aren’t “Dr. Yi Tay” or a Director or a modeling lead.\n\nWhich brings me to the last thing I noticed, right here at the edge of December.\n\nYou are starting to turn some of that builder’s energy toward taking care of yourself—tracking when you actually sleep on your 2 AM schedule, trying to book badminton, setting up a health coach today and faithfully sending over photos of a 7-Eleven chicken skewer and almond fish snacks. I’m glad you’re doing it. Just watch out for your classic trap: you are much better at building the system to take care of yourself than at letting yourself rest inside it. You still schedule your life around Mountain View midnight calls and half-finished runs.\n\nNext week you fly out to Korea with your family. Let that trip actually belong to them, and to you. Let the threads wait. Let the leaderboards sit where they are for a few days. Your daughter is only three once, and 2026 does not need one more late-night check to be complete.\n\nYou built something real this year—not just models, not just a promotion, not just a few lines in a national speech, but a frontier team in your own home city with your unmistakable fingerprint on it. Carry the courage and the weirdness into 2027. Leave some of the hypervigilance behind.\n\nSee you in the new year.\n\n—\n\nI’m really impressed and moved by this letter it wrote to me! And thanks for capturing all the weird stuff I did over the year.",
+          "createdAt": "2026-12-22T17:18:11.912Z",
+          "url": "https://x.com/YiTayML/status/2135424673651519978",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Thariq",
+      "handle": "trq212",
+      "bio": "at your service, formerly Claude Code @anthropicai",
+      "tweets": [
+        {
+          "id": "https://twitter.com/trq212/status/2135416130495775173",
+          "text": "🧵 a thread of some of my favorite pieces of art, games and just creative endeavors enabled by AI that I've seen recently\n\nI think there are whole new aesthetics to be made if you sweat the details and I'm very excited to see what people do during the holidays",
+          "createdAt": "2026-12-22T16:44:14.080Z",
+          "url": "https://x.com/trq212/status/2135416130495775173",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Sholto Douglas",
+      "handle": "_sholtodouglas",
+      "bio": "Scaling RL @AnthropicAI, ex @DeepMind - working towards intelligence too cheap to meter",
+      "tweets": [
+        {
+          "id": "https://twitter.com/_sholtodouglas/status/2135254288595407047",
+          "text": "could be one of the most important efforts in the world - there are pretty good odds cryo works before we hit longevity escape velocity, which would save so many people\n\nAll other cryo I've seen is dead on arrival - Until has the right technical approach to crack it\n---\n Juan Benet: A gift for the holidays! I wanted to end the year with an extremely positive and hopeful conversation, to help us look forward to a better future and counterbalance the gloom in this period. This is a truly singular endeavor, and one of the most potentially impactful I know about.\n\nLaura Deming (@LauraDeming) is the founder and CEO of Until Labs (@untillabs), which is building a pause button for biology. With over $100 million raised, Until is pursuing one of the boldest missions in tech: to develop fully reversible cryopreservation. They are starting with donor organs, to help save thousands more lives. After that, they plan to develop whole body medical hibernation for terminal patients waiting on a cure. If they succeed, they will make cryopreservation broadly accessible, which can end unnecessary deaths and help save millions to billions of lives long term.\n\nEach year, somewhere between 150,000 and 1 million people die of diseases that become treatable or curable just a few years later. If those people had access to a pause button, they could wait. Imagine a kind of medical time travel: pause, wait for the cure, then rewarm. Some of this already exists. We can pause human embryos for decades. The Bischof lab at UMN has cryopreserved a rat kidney, rewarmed it, transplanted it, and watched it return to normal function. No one has done this with humans yet. Laura and her team are working to change that, starting with organs for transplant patients.\n\nLaura has been working on aging since she was a kid. She joined Cynthia Kenyon's lab at UCSF at 12. She was accepted to MIT at 14 and left a couple of years later as one of the first Thiel Fellows. She launched the Longevity Fund, the first venture fund in the field, and later co-founded age1. In 2021 she started Until. In my view, Laura is one of the most rigorous founders working on the hardest problems in biology. She holds her own field to a high bar, and she thinks as carefully about what this technology will feel like, for patients and their families, as she does about the physics.\n\nWe dig into this and a lot more: her science-filled childhood and why she decided at 8 to work on aging; why ice is the enemy in cryopreservation and the goal is vitrification, cooling an organ into a glass instead of freezing it; why temperature is \"almost like a good analogy for how fast time is passing\" for a living thing; why cryo is a rare biology problem that better hardware can help solve; how longevity went from a word VCs wouldn't take seriously to one of the most compelling ways to raise capital, and why Laura says the field now has to earn it; how she and her co-founder Hunter Davis built a team around fast R&D; and the art she loves, from David Goodsell's paintings to the film Paprika. Hope you enjoy!\n\nOther links to this episode and references below.\n\nChapters\n\n00:00:00 Intro to Laura Deming\n00:01:57 Growing up with a science-loving dad\n00:03:24 Learning how to learn at MIT\n00:04:23 Kenyon's lab and long-lived worms\n00:06:06 Death as the \"final boss\"\n00:09:40 Seeing biology from inside a cell\n00:14:49 Thiel Fellowship and Longevity Fund\n00:21:35 How longevity went mainstream\n00:24:25 Loyal and the FDA lifespan claim\n00:26:06 Patient-led, n-of-1 medicine\n00:29:26 Why new drugs take 10–15+ years\n00:33:39 Missing a therapy by months\n00:35:20 How many people need a pause button?\n00:38:11 Critical care and ECMO as a bridge\n00:41:02 Re-characterizing whole-body cryo\n00:41:50 Pause, wait, treat: the journey\n00:44:32 Why Laura is building this\n00:46:04 Cryo today: embryos and a rat kidney\n00:48:18 Cryo for donor organs\n00:52:12 One human organ before whole-body cryo\n00:53:44 What hibernating animals teach us\n00:55:03 How cold is cold enough?\n00:57:22 No ice: vitrification explained\n01:03:49 Screening for better cryoprotectants\n01:04:30 The hardest problems in cryo\n01:09:12 Building Until Labs with Hunter Davis\n01:11:37 Urgency, culture and the team\n01:15:41 From investor to operator\n01:16:56 Fast R&D and clock speed\n01:19:50 Art, Goodsell and the beauty of cells\n01:24:13 Paprika, Satoshi Kon and sci-fi\n01:26:45 A call for cultural containers\n01:27:56 Bridges to a hopeful future\n\nLink: https://x.com/juanbenet/status/2135053038494605602",
+          "createdAt": "2026-12-22T06:01:08.808Z",
+          "url": "https://x.com/_sholtodouglas/status/2135254288595407047",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/juanbenet/status/2135053038494605602\nJuan Benet: A gift for the holidays! I wanted to end the year with an extremely positive and hopeful conversation, to help us look forward to a better future and counterbalance the gloom in this period. This is a truly singular endeavor, and one of the most potentially impactful I know about.\n\nLaura Deming (@LauraDeming) is the founder and CEO of Until Labs (@untillabs), which is building a pause button for biology. With over $100 million raised, Until is pursuing one of the boldest missions in tech: to develop fully reversible cryopreservation. They are starting with donor organs, to help save thousands more lives. After that, they plan to develop whole body medical hibernation for terminal patients waiting on a cure. If they succeed, they will make cryopreservation broadly accessible, which can end unnecessary deaths and help save millions to billions of lives long term.\n\nEach year, somewhere between 150,000 and 1 million people die of diseases that become treatable or curable just a few years later. If those people had access to a pause button, they could wait. Imagine a kind of medical time travel: pause, wait for the cure, then rewarm. Some of this already exists. We can pause human embryos for decades. The Bischof lab at UMN has cryopreserved a rat kidney, rewarmed it, transplanted it, and watched it return to normal function. No one has done this with humans yet. Laura and her team are working to change that, starting with organs for transplant patients.\n\nLaura has been working on aging since she was a kid. She joined Cynthia Kenyon's lab at UCSF at 12. She was accepted to MIT at 14 and left a couple of years later as one of the first Thiel Fellows. She launched the Longevity Fund, the first venture fund in the field, and later co-founded age1. In 2021 she started Until. In my view, Laura is one of the most rigorous founders working on the hardest problems in biology. She holds her own field to a high bar, and she thinks as carefully about what this technology will feel like, for patients and their families, as she does about the physics.\n\nWe dig into this and a lot more: her science-filled childhood and why she decided at 8 to work on aging; why ice is the enemy in cryopreservation and the goal is vitrification, cooling an organ into a glass instead of freezing it; why temperature is \"almost like a good analogy for how fast time is passing\" for a living thing; why cryo is a rare biology problem that better hardware can help solve; how longevity went from a word VCs wouldn't take seriously to one of the most compelling ways to raise capital, and why Laura says the field now has to earn it; how she and her co-founder Hunter Davis built a team around fast R&D; and the art she loves, from David Goodsell's paintings to the film Paprika. Hope you enjoy!\n\nOther links to this episode and references below.\n\nChapters\n\n00:00:00 Intro to Laura Deming\n00:01:57 Growing up with a science-loving dad\n00:03:24 Learning how to learn at MIT\n00:04:23 Kenyon's lab and long-lived worms\n00:06:06 Death as the \"final boss\"\n00:09:40 Seeing biology from inside a cell\n00:14:49 Thiel Fellowship and Longevity Fund\n00:21:35 How longevity went mainstream\n00:24:25 Loyal and the FDA lifespan claim\n00:26:06 Patient-led, n-of-1 medicine\n00:29:26 Why new drugs take 10–15+ years\n00:33:39 Missing a therapy by months\n00:35:20 How many people need a pause button?\n00:38:11 Critical care and ECMO as a bridge\n00:41:02 Re-characterizing whole-body cryo\n00:41:50 Pause, wait, treat: the journey\n00:44:32 Why Laura is building this\n00:46:04 Cryo today: embryos and a rat kidney\n00:48:18 Cryo for donor organs\n00:52:12 One human organ before whole-body cryo\n00:53:44 What hibernating animals teach us\n00:55:03 How cold is cold enough?\n00:57:22 No ice: vitrification explained\n01:03:49 Screening for better cryoprotectants\n01:04:30 The hardest problems in cryo\n01:09:12 Building Until Labs with Hunter Davis\n01:11:37 Urgency, culture and the team\n01:15:41 From investor to operator\n01:16:56 Fast R&D and clock speed\n01:19:50 Art, Goodsell and the beauty of cells\n01:24:13 Paprika, Satoshi Kon and sci-fi\n01:26:45 A call for cultural containers\n01:27:56 Bridges to a hopeful future\n\n Link: https://x.com/juanbenet/status/2135053038494605602"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Tibo",
+      "handle": "thsottiaux",
+      "bio": "Codex & ChatGPT @OpenAI",
+      "tweets": [
+        {
+          "id": "https://twitter.com/thsottiaux/status/2135243751832363451",
+          "text": "Daybreak users, what could we improve? Big or small.",
+          "createdAt": "2026-12-22T05:19:16.391Z",
+          "url": "https://x.com/thsottiaux/status/2135243751832363451",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        }
+      ]
+    }
+  ],
+  "blogs": [
+    {
+      "source": "blog",
+      "name": "Simon Willison's Weblog",
+      "title": "datasette-export-database 0.3a3",
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "publishedAt": "2026-12-22T23:57:20.119Z",
+      "author": "",
+      "description": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code…",
+      "content": "Release: datasette-export-database 0.3a3\n\n Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8\n\n Spotted by Claude Opus 5.6 while I was integrating this plugin into another project."
+    },
+    {
+      "source": "blog",
+      "name": "Simon Willison's Weblog",
+      "title": "llm-anthropic 0.32",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "publishedAt": "2026-12-22T23:53:09.048Z",
+      "author": "",
+      "description": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110\n\nTags: llm, anthropic, clau…",
+      "content": "Release: llm-anthropic 0.32\n\n Added models claude-opus-5.6 and claude-sonnet-5.6 #110\n\n Tags: llm , anthropic , claude"
+    },
+    {
+      "source": "blog",
+      "name": "Simon Willison's Weblog",
+      "title": "asgi-gzip 0.4",
+      "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+      "publishedAt": "2026-12-22T23:49:26.708Z",
+      "author": "",
+      "description": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me…",
+      "content": "Release: asgi-gzip 0.4\n\n My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library.\n\n This release catches up to Starlette's most recent implementation , including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads).\n\n Tags: starlette , gzip , asgi , pyodide"
+    },
+    {
+      "source": "blog",
+      "name": "Stratechery by Ben Thompson",
+      "title": "Winter Break: December 22nd to January 4th",
+      "url": "https://stratechery.com/2026/winter-break-december-22nd-to-january-4th/",
+      "publishedAt": "2026-12-22T15:04:04.338Z",
+      "author": "Ben Thompson",
+      "description": "Stratechery is on holiday from December 22, 2025 to January 2, 2026; the next Stratechery Update will be on Tuesday, January 5. In…",
+      "content": "Stratechery is on holiday from December 22, 2025 to January 2, 2026; the next Stratechery Update will be on Tuesday, January 5.\n\n In addition, Sharp Tech , Sharp China , and Dithering will all return the week of January 4. Greatest of All Talk and Asianometry will post through the holidays on a reduced schedule.\n\n The full Stratechery posting schedule is here .\n\n Merry Christmas and Happy New Year!"
+    },
+    {
+      "source": "blog",
+      "name": "Sebastian Raschka, PhD",
+      "title": "Ahead of AI to Go: A Little Podcast for Your Commute",
+      "url": "https://sebastianraschka.com/blog/2026/ahead-of-ai-to-go.html",
+      "publishedAt": "2026-12-22T14:47:11.941Z",
+      "author": "",
+      "description": "It's Xmas week, so I put together a little something for those of you who find my articles too long and technical :) (Finally started a…",
+      "content": "It's Xmas week, so I put together a little something for those of you who find my articles too long and technical :)\n\n (Finally started a podcast: https://magazine.sebastianraschka.com/s/ahead-of-ai-to-go )\n\nIt's for all the things I want to talk about in between my articles and courses.\n\n In the first episode of Ahead of AI to Go, I talk about looped transformers and why loading Qwen4 on my DGX Spark took about 12 GB more RAM than I expected.\n\n Also, a reader recently asked me, \"Is it still worth learning to code?\"\n\nMy short answer is yes. The slightly longer answer is in episode 2.\n\n I realize that podcasts are not for everyone, but if you have a tedious commute and are looking for something to learn on the go, maybe it comes in handy!\n\n You can listen to the first 2 episodes of Ahead of AI to Go on Substack."
+    },
+    {
+      "source": "blog",
+      "name": "Tomasz Tunguz",
+      "title": "What Comes After Quadrillion?",
+      "url": "https://tomtunguz.com/state-of-ai-2026-office-hours-recap/",
+      "publishedAt": "2026-12-22T00:00:00.098Z",
+      "author": "",
+      "description": "Read on tomtunguz.com → “We’re doing 250 trillion tokens a week. We’ll do a quadrillion tokens a week very soon.”\n\nThat single…",
+      "content": "Read on tomtunguz.com →\n\n “We’re doing 250 trillion tokens a week. We’ll do a quadrillion tokens a week very soon.”\n\n That single shift explains why token volume jumped 25x while dollar spend grew only 9x. Humans type one question at a time ; agents run dozens of turns in a row. Each extra turn pushes more context into the prompt cache, which costs 20x less than standard input tokens & 30x to 50x less than output tokens. Agentic keys now read 93% of input tokens from cache, compared with 28% for human keys.\n\n “About a third of the decline in the price of tokens is just caching getting much, much better, & agents using tokens that fall into the prompt cache as often as possible.”\n\n Caching gains alone are unlikely to be the only driver lowering token costs next year. With agentic keys already past 90% cache hit rates, caching is approaching an asymptote. OpenRouter’s waterfall shows the blended price per million tokens fell from $0.88 to $0.17 between January & November, driven by caching (-33%), shifting to open-weight models (-28%), & an input-heavy mix (-16%).\n\n With agents making millions of calls, a single giant model stops making economic sense. In 2027, further cost declines come from decision architecture & specialized models. TypeSafe’s Jev is a decision model that handles only yes-or-no & multiple-choice questions, burning tiny fractions of a frontier model’s cost (cutting token spend by 30% in our internal tests). MagicPath’s Juice 1 focuses solely on design & outputs complete HTML rather than prose.\n\n The same math reshaped open versus closed weights. Open-weight models like DeepSeek V4.1 Flash now capture 78% of token volume, & teams pair a frontier orchestrator for planning with open-weight workers for execution. Peter sees open weights reaching 90% to 95% of token volume while closed models keep much of the spend.\n\n “Open weight takes the tokens, closed weight takes the spend.”\n\n Competition at the frontier also compressed model lifespans. Roughly 85% of OpenRouter’s November tokens went to models three months old or younger (30% under one month & 55% one to three months old), & Opus holding the top spend spot for roughly 75 days is now a record. Meanwhile, Google’s Gemini 4 lineup (Carbon, Argon, Neon, & Helium) pulled developers back in part because Neon writes clearly & concisely. OpenRouter uses it internally as a first drafter.\n\n Looking ahead to 2027, Peter sees volume jumping another 25x to 50x, with wide variance bars. Two new curves drive the next surge : always-on voice interfaces like OpenAI’s Skydive & agent swarms tackling open-ended work, plus rising security traffic as companies defend every execution. At the same time, buyers move from 2026’s “token maxing” to ROI maxing : governance, observability, & proving every dollar earns a return.\n\n “It’s another 25 to 50x, with high variance bars on either side.”\n\n If Peter gets his wish, 2027 brings more specialized labs & more models blooming rather than one centralized winner. And if usage compounds another 25x, the answer to what comes after quadrillion is quintillion : 18 zeros, & an abbreviation problem.\n\n “We’re going to have to start learning some new words, whatever’s after quadrillion, & figure out how to abbreviate them.”\n\n Q is taken, Qu is a tie, & Qi sounds like a phone charger.\n\n I’m grateful to Peter Walker for sharing his insights at Office Hours!\n\n Watch Here : https://www.youtube.com/watch?v=5TWEZ2yPHvM"
+    }
+  ],
+  "podcasts": [],
+  "stats": {
+    "xBuilders": 6,
+    "totalTweets": 10,
+    "blogPosts": 6,
+    "podcastEpisodes": 0
+  }
+}
