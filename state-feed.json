@@ -1,11 +1,5 @@
 {
   "seenTweets": {
-    "https://twitter.com/emollick/status/2130477797194055803": 1796798867347,
-    "https://twitter.com/emollick/status/2130385909740978677": 1796798867348,
-    "https://twitter.com/emollick/status/2130337565706420430": 1796798867348,
-    "https://twitter.com/demishassabis/status/2130371548532167164": 1796798867348,
-    "https://twitter.com/demishassabis/status/2130305683853906053": 1796798867348,
-    "https://twitter.com/thsottiaux/status/2130209164953841732": 1796798867348,
     "https://twitter.com/gdb/status/2130834282784636951": 1796898510495,
     "https://twitter.com/gdb/status/2130718761158357054": 1796898510495,
     "https://twitter.com/bcherny/status/2130776914809979363": 1796898510495,
@@ -141,17 +135,20 @@
     "https://twitter.com/YiTayML/status/2135424673651519978": 1797993046895,
     "https://twitter.com/trq212/status/2135416130495775173": 1797993046895,
     "https://twitter.com/_sholtodouglas/status/2135254288595407047": 1797993046896,
-    "https://twitter.com/thsottiaux/status/2135243751832363451": 1797993046896
+    "https://twitter.com/thsottiaux/status/2135243751832363451": 1797993046896,
+    "https://twitter.com/thsottiaux/status/2135894450614550969": 1798080150379,
+    "https://twitter.com/thsottiaux/status/2135873593020199358": 1798080150379,
+    "https://twitter.com/thsottiaux/status/2135837162646167813": 1798080150379,
+    "https://twitter.com/emollick/status/2135827950323048848": 1798080150379,
+    "https://twitter.com/emollick/status/2135770883444863037": 1798080150380,
+    "https://twitter.com/emollick/status/2135750159606698404": 1798080150380,
+    "https://twitter.com/bcherny/status/2135821781680509089": 1798080150380,
+    "https://twitter.com/gdb/status/2135806633389523194": 1798080150380,
+    "https://twitter.com/gdb/status/2135636807824126178": 1798080150380,
+    "https://twitter.com/gdb/status/2135635288143909067": 1798080150380
   },
   "seenVideos": {},
   "seenArticles": {
-    "https://simonwillison.net/2026/Dec/9/datasette": 1796798867348,
-    "https://simonwillison.net/2026/Dec/9/dbshare-town": 1796798867348,
-    "https://simonwillison.net/2026/Dec/8/the-datasette-json-api": 1796798867348,
-    "https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd": 1796798867348,
-    "https://therundownai.beehiiv.com/p/real-time-ai-avatar-has-a-shaq-sized-moment": 1796798867348,
-    "https://lovable.dev/blog/why-businesses-should-hire-a-lovable-partner": 1796798867349,
-    "https://tomtunguz.com/the-three-models-every-ai-harness-needs": 1796798867349,
     "https://simonwillison.net/2026/Dec/10/claude-model-4": 1796898510496,
     "https://simonwillison.net/2026/Dec/10/donate": 1796898510496,
     "https://simonwillison.net/2026/Dec/9/running-local-llms": 1796898510496,
@@ -239,8 +236,11 @@
     "https://simonwillison.net/2026/Dec/22/asgi-gzip": 1797993046896,
     "https://stratechery.com/2026/winter-break-december-22nd-to-january-4th": 1797993046896,
     "https://sebastianraschka.com/blog/2026/ahead-of-ai-to-go.html": 1797993046896,
-    "https://tomtunguz.com/state-of-ai-2026-office-hours-recap": 1797993046896
+    "https://tomtunguz.com/state-of-ai-2026-office-hours-recap": 1797993046896,
+    "https://simonwillison.net/2026/Dec/23/datasette-edit": 1798080150380,
+    "https://simonwillison.net/2026/Dec/23/boris-cherny": 1798080150380,
+    "https://simonwillison.net/2026/Dec/22/opentelemetry-traces": 1798080150380
   },
-  "lastRunKey": "2026-12-23",
-  "lastRunAt": "2026-12-23T02:30:46.902Z"
+  "lastRunKey": "2026-12-24",
+  "lastRunAt": "2026-12-24T02:42:30.385Z"
 }

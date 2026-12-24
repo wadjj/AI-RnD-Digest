@@ -1,0 +1,207 @@
+{
+  "generatedAt": "2026-12-24T02:42:30.379Z",
+  "runKey": "2026-12-24",
+  "source": {
+    "provider": "folo",
+    "listId": "1146999533868023808",
+    "listTitle": "AITrendPush Sources"
+  },
+  "lookbackHours": {
+    "x": 24,
+    "blogs": 72,
+    "podcasts": 336
+  },
+  "x": [
+    {
+      "source": "x",
+      "name": "Tibo",
+      "handle": "thsottiaux",
+      "bio": "Codex & ChatGPT @OpenAI",
+      "tweets": [
+        {
+          "id": "https://twitter.com/thsottiaux/status/2135894450614550969",
+          "text": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before.\n---\n OpenAI Developers: We’ve improved sound generation in ChatGPT and Codex.\n\nGenerate and layer realistic audio effects, ambience, instrumental music, and speech in high-fidelity stereo for your games, videos, and worlds.\n\nHeadphones on 🔊\n\nLink: https://x.com/OpenAIDevs/status/2135893530501685493",
+          "createdAt": "2026-12-24T00:24:54.054Z",
+          "url": "https://x.com/thsottiaux/status/2135894450614550969",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/OpenAIDevs/status/2135893530501685493\nOpenAI Developers: We’ve improved sound generation in ChatGPT and Codex.\n\nGenerate and layer realistic audio effects, ambience, instrumental music, and speech in high-fidelity stereo for your games, videos, and worlds.\n\nHeadphones on 🔊\n\n Link: https://x.com/OpenAIDevs/status/2135893530501685493"
+        },
+        {
+          "id": "https://twitter.com/thsottiaux/status/2135873593020199358",
+          "text": "My dot knows my kind of humor",
+          "createdAt": "2026-12-23T23:02:01.284Z",
+          "url": "https://x.com/thsottiaux/status/2135873593020199358",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        },
+        {
+          "id": "https://twitter.com/thsottiaux/status/2135837162646167813",
+          "text": "Code can do it all in the hands of a skilled operator\n---\n OpenAI: What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models.\n\nhttps://openai.com/index/animating-worlds/\n\nLink: https://x.com/OpenAI/status/2135793003688288338",
+          "createdAt": "2026-12-23T20:37:16.298Z",
+          "url": "https://x.com/thsottiaux/status/2135837162646167813",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/OpenAI/status/2135793003688288338\nOpenAI: What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models.\n\nhttps://openai.com/index/animating-worlds/\n\n Link: https://x.com/OpenAI/status/2135793003688288338"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Ethan Mollick",
+      "handle": "emollick",
+      "bio": "Professor @Wharton studying AI. New book, Co-Existence, is out now: https://t.co/hsDYf1xU9K My Substack: https://t.co/UIBhxu4bgq",
+      "tweets": [
+        {
+          "id": "https://twitter.com/emollick/status/2135827950323048848",
+          "text": "As AI becomes more ubiquitous & powerful we need to have a much wider view of potential risks and risk mitigation strategies that go beyond model alignment. A lot of focus on 1 & 4 (which makes sense to start), but much less on 2 & 3.\n---\n Daniel Rock: worth differentiating:\n\n1) Risk that bad people do bad things with AI on purpose\n2) Risk that people do bad things with AI by accident\n3) Risk that AI does bad things on its own by accident\n4) Risk that AI does bad things on its own on purpose\n\nLink: https://x.com/danielrock/status/2135821731470397518",
+          "createdAt": "2026-12-23T20:00:39.909Z",
+          "url": "https://x.com/emollick/status/2135827950323048848",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/danielrock/status/2135821731470397518\nDaniel Rock: worth differentiating:\n\n1) Risk that bad people do bad things with AI on purpose\n2) Risk that people do bad things with AI by accident\n3) Risk that AI does bad things on its own by accident\n4) Risk that AI does bad things on its own on purpose\n\n Link: https://x.com/danielrock/status/2135821731470397518"
+        },
+        {
+          "id": "https://twitter.com/emollick/status/2135770883444863037",
+          "text": "There are a lot of exponentials in AI, but there are major area where there seems to be no clear progress over time, let alone exponential progress. Writing is one area and humor is another (some models are funnier than others, but there is no trend towards the Humor Singularity)\n\n---\n Aurash Vatan: SITUATION DETECTED: AI isn't funny (yet).\n\nWe tracked down winners of the New Yorker Cartoon Caption Contest to judge ChatGPT Astra’s best attempts at New Yorker-style humor. Astra lost to the best humans 75% of the time. 🧵\n\nLink: https://x.com/logorrhythmic/status/2135502918698910177",
+          "createdAt": "2026-12-23T16:13:53.160Z",
+          "url": "https://x.com/emollick/status/2135770883444863037",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/logorrhythmic/status/2135502918698910177\nAurash Vatan: SITUATION DETECTED: AI isn't funny (yet).\n\nWe tracked down winners of the New Yorker Cartoon Caption Contest to judge ChatGPT Astra’s best attempts at New Yorker-style humor. Astra lost to the best humans 75% of the time. 🧵\n\n Link: https://x.com/logorrhythmic/status/2135502918698910177"
+        },
+        {
+          "id": "https://twitter.com/emollick/status/2135750159606698404",
+          "text": "I showed OpenAI’s SkyDive my Steam library & asked it to pick a game & it chose a random arena auto battler with a low user count & played it against a live opponent & had a narrow loss while narrating its strategy for me.\n\nEvery part of that would have been impossible months ago",
+          "createdAt": "2026-12-23T14:51:33.413Z",
+          "url": "https://x.com/emollick/status/2135750159606698404",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Boris Cherny",
+      "handle": "bcherny",
+      "bio": "Claude @anthropicai",
+      "tweets": [
+        {
+          "id": "https://twitter.com/bcherny/status/2135821781680509089",
+          "text": "I created Claude Code in 2024. Since then, the team has shipped so many new features, and the model has become way more capable.\n\nA lot has changed since the last time I shared how I use Claude Code. The way I use it now is different than how I used it a year ago.\n\nSo here goes. This is how I use Claude Code today.",
+          "createdAt": "2026-12-23T19:36:09.372Z",
+          "url": "https://x.com/bcherny/status/2135821781680509089",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Greg Brockman",
+      "handle": "gdb",
+      "bio": "President & Co-Founder @OpenAI",
+      "tweets": [
+        {
+          "id": "https://twitter.com/gdb/status/2135806633389523194",
+          "text": "beautiful results from humans working with GPT-Ada:\n---\n OpenAI: What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models.\n\nhttps://openai.com/index/animating-worlds/\n\nLink: https://x.com/OpenAI/status/2135793003688288338",
+          "createdAt": "2026-12-23T18:35:57.008Z",
+          "url": "https://x.com/gdb/status/2135806633389523194",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/OpenAI/status/2135793003688288338\nOpenAI: What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models.\n\nhttps://openai.com/index/animating-worlds/\n\n Link: https://x.com/OpenAI/status/2135793003688288338"
+        },
+        {
+          "id": "https://twitter.com/gdb/status/2135636807824126178",
+          "text": "how we've been building out our safety case process for every workload in our research environment:\n---\n OpenAI: Every research job involving inference at OpenAI must now be covered by an approved safety case, an evidence-based argument for how we control risk for new workloads and capabilities.\n\nThis update describes how our process has evolved, along with a redacted safety case from our most recent frontier RL training run.\n\nWe’re sharing this to invite discussion and contribute to an iterative process of developing shared best practices and technical safeguards.\n\nhttps://openai.com/index/openai-safety-cases-update\n\nLink: https://x.com/OpenAI/status/2135455971493441626",
+          "createdAt": "2026-12-23T07:21:07.320Z",
+          "url": "https://x.com/gdb/status/2135636807824126178",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/OpenAI/status/2135455971493441626\nOpenAI: Every research job involving inference at OpenAI must now be covered by an approved safety case, an evidence-based argument for how we control risk for new workloads and capabilities.\n\nThis update describes how our process has evolved, along with a redacted safety case from our most recent frontier RL training run.\n\nWe’re sharing this to invite discussion and contribute to an iterative process of developing shared best practices and technical safeguards.\n\nhttps://openai.com/index/openai-safety-cases-update\n\n Link: https://x.com/OpenAI/status/2135455971493441626"
+        },
+        {
+          "id": "https://twitter.com/gdb/status/2135635288143909067",
+          "text": "have dot join your meetings:\n---\n Financial Index: JUST IN: OpenAI’s dot can now transcribe meetings and track action items for eligible Mac business users.\n\nLink: https://x.com/financial_index/status/2135535806877966625",
+          "createdAt": "2026-12-23T07:15:05.146Z",
+          "url": "https://x.com/gdb/status/2135635288143909067",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/financial_index/status/2135535806877966625\nFinancial Index: JUST IN: OpenAI’s dot can now transcribe meetings and track action items for eligible Mac business users.\n\n Link: https://x.com/financial_index/status/2135535806877966625"
+        }
+      ]
+    }
+  ],
+  "blogs": [
+    {
+      "source": "blog",
+      "name": "Simon Willison's Weblog",
+      "title": "Datasette Edit (Datasette Advent Day 23)",
+      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+      "publishedAt": "2026-12-23T23:55:15.687Z",
+      "author": "",
+      "description": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io) provides a new way to use Datasette that's designed to help…",
+      "content": "Datasette Edit (Datasette Advent Day 23)\n\nDatasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files.\n\n Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser.\n\n Datasette Edit can optionally provide AI-powered exploration and cleaning operations, using a Datasette Agent backend that runs against your existing OpenRouter account.\n\n Tags: projects , youtube , datasette , webassembly , pyodide , datasette-lite , openrouter , datasette-agent"
+    },
+    {
+      "source": "blog",
+      "name": "Simon Willison's Weblog",
+      "title": "Quoting Boris Cherny",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "publishedAt": "2026-12-23T10:29:47.387Z",
+      "author": "",
+      "description": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later…",
+      "content": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...]\n\n When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadmapping, and instead focus on improving our process for iterating and figuring out what to build next.\n\n — Boris Cherny , We are entering the software singularity\n\n Tags: coding-agents , anthropic , claude , generative-ai , boris-cherny , ai , llms , ai-assisted-programming"
+    },
+    {
+      "source": "blog",
+      "name": "Simon Willison's Weblog",
+      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+      "publishedAt": "2026-12-22T23:58:27.378Z",
+      "author": "",
+      "description": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earli…",
+      "content": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)\n\nAlex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes.\n\n The video features these plugins, all created by Alex:\n\n datasette-otel-viewer for debugging traces locally\n\n datasette-otel-otlp-exporter for sending them to OTLP endpoints\n\n datasette-otel-file-exporter for exporting traces to JSON or Parquet, locally or in S3\n\n Tags: youtube , datasette , alex-garcia , opentelemetry"
+    }
+  ],
+  "podcasts": [],
+  "stats": {
+    "xBuilders": 4,
+    "totalTweets": 10,
+    "blogPosts": 3,
+    "podcastEpisodes": 0
+  }
+}
