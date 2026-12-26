@@ -1,16 +1,5 @@
 {
   "seenTweets": {
-    "https://twitter.com/thsottiaux/status/2131157105940038072": 1796988934911,
-    "https://twitter.com/thsottiaux/status/2131156698006159392": 1796988934911,
-    "https://twitter.com/demishassabis/status/2131152413277266196": 1796988934911,
-    "https://twitter.com/demishassabis/status/2131145670371270857": 1796988934911,
-    "https://twitter.com/demishassabis/status/2131052223035810213": 1796988934911,
-    "https://twitter.com/emollick/status/2131131371724959961": 1796988934912,
-    "https://twitter.com/emollick/status/2131128927016133094": 1796988934912,
-    "https://twitter.com/emollick/status/2131116446688153966": 1796988934912,
-    "https://twitter.com/gdb/status/2131110500176113741": 1796988934912,
-    "https://twitter.com/gdb/status/2131098252389085307": 1796988934912,
-    "https://twitter.com/bcherny/status/2131105499487887415": 1796988934912,
     "https://twitter.com/gdb/status/2131686169880809662": 1797076335774,
     "https://twitter.com/gdb/status/2131577438459383833": 1797076335774,
     "https://twitter.com/gdb/status/2131545961357005059": 1797076335774,
@@ -149,18 +138,19 @@
     "https://twitter.com/emollick/status/2135959094016262246": 1798166265524,
     "https://twitter.com/trq212/status/2136201139758444925": 1798166265524,
     "https://twitter.com/YiTayML/status/2136134324626001982": 1798166265524,
-    "https://twitter.com/YiTayML/status/2135985155626131921": 1798166265524
+    "https://twitter.com/YiTayML/status/2135985155626131921": 1798166265524,
+    "https://twitter.com/thsottiaux/status/2136595292728484104": 1798251775384,
+    "https://twitter.com/thsottiaux/status/2136546208084885541": 1798251775384,
+    "https://twitter.com/gdb/status/2136547262516117781": 1798251775384,
+    "https://twitter.com/gdb/status/2136546222362317286": 1798251775385,
+    "https://twitter.com/gdb/status/2136366195767226543": 1798251775385,
+    "https://twitter.com/_sholtodouglas/status/2136543791209455758": 1798251775385,
+    "https://twitter.com/emollick/status/2136522121220120739": 1798251775385,
+    "https://twitter.com/emollick/status/2136426492355813382": 1798251775385,
+    "https://twitter.com/bcherny/status/2136513920458514691": 1798251775385
   },
   "seenVideos": {},
   "seenArticles": {
-    "https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns": 1796988934912,
-    "https://stratechery.com/2026/an-interview-with-mark-gurman-about-covering-apples-past-and-future": 1796988934912,
-    "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson": 1796988934912,
-    "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations": 1796988934912,
-    "https://simonwillison.net/2026/Dec/10/sqlite-utils": 1796988934912,
-    "https://www.dbreunig.com/2026/12/10/the-revenge-of-the-slow-pace-layers-ai-progress.html": 1796988934913,
-    "https://therundownai.beehiiv.com/p/openai-tries-to-settle-the-ai-water-debate": 1796988934913,
-    "https://tomtunguz.com/seeing-the-world-through-ai": 1796988934913,
     "https://stratechery.com/2026/apple-apps-and-ai": 1797242413779,
     "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette": 1797076335775,
     "https://simonwillison.net/2026/Dec/11/gpt-63-astra": 1797076335775,
@@ -237,8 +227,10 @@
     "https://simonwillison.net/2026/Dec/23/boris-cherny": 1798080150380,
     "https://simonwillison.net/2026/Dec/22/opentelemetry-traces": 1798080150380,
     "https://simonwillison.net/2026/Dec/24/dbshare-town": 1798166265524,
-    "https://sebastianraschka.com/blog/2026/three-great-local-llms-nemotron-cascade-qwen4-muse-glimmer.html": 1798166265525
+    "https://sebastianraschka.com/blog/2026/three-great-local-llms-nemotron-cascade-qwen4-muse-glimmer.html": 1798166265525,
+    "https://simonwillison.net/2026/Dec/25/pelican-brass-band": 1798251775385,
+    "https://simonwillison.net/2026/Dec/25/building-datasette-plugins": 1798251775385
   },
-  "lastRunKey": "2026-12-25",
-  "lastRunAt": "2026-12-25T02:37:45.529Z"
+  "lastRunKey": "2026-12-26",
+  "lastRunAt": "2026-12-26T02:22:55.391Z"
 }

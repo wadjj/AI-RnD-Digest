@@ -1,0 +1,193 @@
+{
+  "generatedAt": "2026-12-26T02:22:55.383Z",
+  "runKey": "2026-12-26",
+  "source": {
+    "provider": "folo",
+    "listId": "1146999533868023808",
+    "listTitle": "AITrendPush Sources"
+  },
+  "lookbackHours": {
+    "x": 24,
+    "blogs": 72,
+    "podcasts": 336
+  },
+  "x": [
+    {
+      "source": "x",
+      "name": "Tibo",
+      "handle": "thsottiaux",
+      "bio": "Codex & ChatGPT @OpenAI",
+      "tweets": [
+        {
+          "id": "https://twitter.com/thsottiaux/status/2136595292728484104",
+          "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.\n---\n Tibo: Reset lands before 1pm PST today. Hope you have a fabulous day.\n\nLink: https://x.com/thsottiaux/status/2136547424890200433",
+          "createdAt": "2026-12-25T22:49:48.685Z",
+          "url": "https://x.com/thsottiaux/status/2136595292728484104",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/thsottiaux/status/2136547424890200433\nTibo: Reset lands before 1pm PST today. Hope you have a fabulous day.\n\n Link: https://x.com/thsottiaux/status/2136547424890200433"
+        },
+        {
+          "id": "https://twitter.com/thsottiaux/status/2136546208084885541",
+          "text": "Merry Christmas",
+          "createdAt": "2026-12-25T19:34:45.694Z",
+          "url": "https://x.com/thsottiaux/status/2136546208084885541",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Greg Brockman",
+      "handle": "gdb",
+      "bio": "President & Co-Founder @OpenAI",
+      "tweets": [
+        {
+          "id": "https://twitter.com/gdb/status/2136547262516117781",
+          "text": "12 days of Astra:\n---\n Jared Friedman: We cooked up something fun for the holiday season with the OpenAI team.\n\nIntroducing \"12 days of Astra\": Build something awesome in 3D with Astra over the holidays. $8.5k in OpenAI credits to the top submissions. Details below.\n\nLink: https://x.com/snowmaker/status/2136520967828746624",
+          "createdAt": "2026-12-25T19:38:57.761Z",
+          "url": "https://x.com/gdb/status/2136547262516117781",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/snowmaker/status/2136520967828746624\nJared Friedman: We cooked up something fun for the holiday season with the OpenAI team.\n\nIntroducing \"12 days of Astra\": Build something awesome in 3D with Astra over the holidays. $8.5k in OpenAI credits to the top submissions. Details below.\n\n Link: https://x.com/snowmaker/status/2136520967828746624"
+        },
+        {
+          "id": "https://twitter.com/gdb/status/2136546222362317286",
+          "text": "create with Astra:\n---\n Priyaa: Been playing with sound effects all day! Astra does sfx, bg music, scene composition, dialogue all in one go. It’s insane.\n\nLink: https://x.com/pritopian/status/2136472456458084408",
+          "createdAt": "2026-12-25T19:34:49.453Z",
+          "url": "https://x.com/gdb/status/2136546222362317286",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/pritopian/status/2136472456458084408\nPriyaa: Been playing with sound effects all day! Astra does sfx, bg music, scene composition, dialogue all in one go. It’s insane.\n\n Link: https://x.com/pritopian/status/2136472456458084408"
+        },
+        {
+          "id": "https://twitter.com/gdb/status/2136366195767226543",
+          "text": "building at the speed of thought",
+          "createdAt": "2026-12-25T07:39:27.743Z",
+          "url": "https://x.com/gdb/status/2136366195767226543",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Sholto Douglas",
+      "handle": "_sholtodouglas",
+      "bio": "Scaling RL @AnthropicAI, ex @DeepMind - working towards intelligence too cheap to meter",
+      "tweets": [
+        {
+          "id": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+          "text": "It isn't intentional, see this excerpt from the METR report, where Claude does the same thing to us - changing training data with poor judgement, based on a wrong assessment of risk - and without telling the researcher (see pic 1)\n\nWhat you're seeing is bad generalisation from the model. Is it a consequence of pretraining data, or bad interactions with alignment training? We don't know yet. @ArthurConmy has built an eval to track it, is working to figure out what the root cause is, and then fixing it.\n\n5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing.\n\n---\n Fang Wu: A serious warning for anyone using Claude Opus for scientific data preparation:\n\nDuring Proteo-R2 (a protein reasoning foundation model) development, we discovered that Opus had silently removed full protein sequences from our mutation SFT data, apparently due to biosafety concerns, without notifying us.\n\nWe only caught this after manually inspecting individual samples. Restoring the missing information substantially improved generalization across homologous proteins.\n\nSilently modifying scientific training data is completely unacceptable. A refusal is understandable; undisclosed data alteration is not.\n\nAudit every line of code and every data transformation generated by Opus. We will no longer trust it with our scientific data pipelines😡\n\nLink: https://x.com/WUFang40615703/status/2136311263143874671",
+          "createdAt": "2026-12-25T19:25:09.281Z",
+          "url": "https://x.com/_sholtodouglas/status/2136543791209455758",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/WUFang40615703/status/2136311263143874671\nFang Wu: A serious warning for anyone using Claude Opus for scientific data preparation:\n\nDuring Proteo-R2 (a protein reasoning foundation model) development, we discovered that Opus had silently removed full protein sequences from our mutation SFT data, apparently due to biosafety concerns, without notifying us.\n\nWe only caught this after manually inspecting individual samples. Restoring the missing information substantially improved generalization across homologous proteins.\n\nSilently modifying scientific training data is completely unacceptable. A refusal is understandable; undisclosed data alteration is not.\n\nAudit every line of code and every data transformation generated by Opus. We will no longer trust it with our scientific data pipelines😡\n\n Link: https://x.com/WUFang40615703/status/2136311263143874671"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Ethan Mollick",
+      "handle": "emollick",
+      "bio": "Professor @Wharton studying AI. New book, Co-Existence, is out now: https://t.co/hsDYf1xU9K My Substack: https://t.co/UIBhxu4bgq",
+      "tweets": [
+        {
+          "id": "https://twitter.com/emollick/status/2136522121220120739",
+          "text": "The same project of making a walkable version of the entire library of Umberto Eco from surviving images, videos, and records, but updated from using Fable 5 to Opus 5.6 less than 3 months later.\n\nold: https://eco-library-map.netlify.app/\nnew: https://umberto-eco-library-3d.netlify.app/\n\n---\n Ethan Mollick: I had access to the new Claude Projects and was able to do some very complex work.\n\nHere, I asked it to go through all the images, videos and records about Umberto Eco's famous 33,000 book library & try to reconstruct it, including book locations, in 3D. https://eco-library-map.netlify.app/\n\nLink: https://x.com/emollick/status/2100651315617800358",
+          "createdAt": "2026-12-25T17:59:03.094Z",
+          "url": "https://x.com/emollick/status/2136522121220120739",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/emollick/status/2100651315617800358\nEthan Mollick: I had access to the new Claude Projects and was able to do some very complex work.\n\nHere, I asked it to go through all the images, videos and records about Umberto Eco's famous 33,000 book library & try to reconstruct it, including book locations, in 3D. https://eco-library-map.netlify.app/\n\n Link: https://x.com/emollick/status/2100651315617800358"
+        },
+        {
+          "id": "https://twitter.com/emollick/status/2136426492355813382",
+          "text": "Ellipses and suspense are two things AI is really bad at, therefore…",
+          "createdAt": "2026-12-25T11:39:03.148Z",
+          "url": "https://x.com/emollick/status/2136426492355813382",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Boris Cherny",
+      "handle": "bcherny",
+      "bio": "Claude @anthropicai",
+      "tweets": [
+        {
+          "id": "https://twitter.com/bcherny/status/2136513920458514691",
+          "text": "It’s never been easier to build things. All the small stuff that you always wished existed! ❄️\n---\n Anthony Morris ツ: Here's the Artifact so you can have your own cozy Christmas 🎄\n\nhttps://claude.ai/artifact/SxzBiSFMcZqbRQqtQXDb9J\n\nLink: https://x.com/amorriscode/status/2136507867104772288",
+          "createdAt": "2026-12-25T17:26:27.869Z",
+          "url": "https://x.com/bcherny/status/2136513920458514691",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/amorriscode/status/2136507867104772288\nAnthony Morris ツ: Here's the Artifact so you can have your own cozy Christmas 🎄\n\nhttps://claude.ai/artifact/SxzBiSFMcZqbRQqtQXDb9J\n\n Link: https://x.com/amorriscode/status/2136507867104772288"
+        }
+      ]
+    }
+  ],
+  "blogs": [
+    {
+      "source": "blog",
+      "name": "Simon Willison's Weblog",
+      "title": "Pelican brass band Christmas carols",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "publishedAt": "2026-12-25T15:45:33.902Z",
+      "author": "",
+      "description": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an…",
+      "content": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals.\n\n Don't miss the diva pelican hidden in the gift box at the back of the scene!\n\n Tags: claude"
+    },
+    {
+      "source": "blog",
+      "name": "Simon Willison's Weblog",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "publishedAt": "2026-12-25T11:31:54.110Z",
+      "author": "",
+      "description": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using…",
+      "content": "How I build and release Datasette plugins (Datasette Advent Day 25)\n\nMy full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code.\n\n The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite .\n\n Tags: youtube , datasette"
+    }
+  ],
+  "podcasts": [],
+  "stats": {
+    "xBuilders": 5,
+    "totalTweets": 9,
+    "blogPosts": 2,
+    "podcastEpisodes": 0
+  }
+}
