@@ -1,23 +1,5 @@
 {
   "seenTweets": {
-    "https://twitter.com/gdb/status/2131686169880809662": 1797076335774,
-    "https://twitter.com/gdb/status/2131577438459383833": 1797076335774,
-    "https://twitter.com/gdb/status/2131545961357005059": 1797076335774,
-    "https://twitter.com/emollick/status/2131653110409900220": 1797076335774,
-    "https://twitter.com/emollick/status/2131652297524658570": 1797076335774,
-    "https://twitter.com/emollick/status/2131606595498893821": 1797076335774,
-    "https://twitter.com/thsottiaux/status/2131634402371518654": 1797076335774,
-    "https://twitter.com/thsottiaux/status/2131602423676641488": 1797076335774,
-    "https://twitter.com/thsottiaux/status/2131494304573215049": 1797076335774,
-    "https://twitter.com/trq212/status/2131588023511032238": 1797076335774,
-    "https://twitter.com/trq212/status/2131522625906282682": 1797076335774,
-    "https://twitter.com/trq212/status/2131482656366121032": 1797076335774,
-    "https://twitter.com/demishassabis/status/2131527487356285028": 1797076335774,
-    "https://twitter.com/markchen90/status/2131479469106004006": 1797076335774,
-    "https://twitter.com/polynoamial/status/2131477171898335355": 1797076335774,
-    "https://twitter.com/polynoamial/status/2131471583139238358": 1797076335775,
-    "https://twitter.com/polynoamial/status/2131469127340744881": 1797076335775,
-    "https://twitter.com/karpathy/status/2131430554851811792": 1797076335775,
     "https://twitter.com/thsottiaux/status/2131982894872789205": 1797154850502,
     "https://twitter.com/thsottiaux/status/2131944016975696273": 1797154850503,
     "https://twitter.com/thsottiaux/status/2131869234397696476": 1797154850503,
@@ -147,17 +129,20 @@
     "https://twitter.com/_sholtodouglas/status/2136543791209455758": 1798251775385,
     "https://twitter.com/emollick/status/2136522121220120739": 1798251775385,
     "https://twitter.com/emollick/status/2136426492355813382": 1798251775385,
-    "https://twitter.com/bcherny/status/2136513920458514691": 1798251775385
+    "https://twitter.com/bcherny/status/2136513920458514691": 1798251775385,
+    "https://twitter.com/emollick/status/2136975538455531859": 1798335480245,
+    "https://twitter.com/emollick/status/2136843641737859467": 1798335480245,
+    "https://twitter.com/emollick/status/2136702976282567041": 1798335480245,
+    "https://twitter.com/trq212/status/2136965333894443166": 1798335480245,
+    "https://twitter.com/trq212/status/2136923689232855137": 1798335480245,
+    "https://twitter.com/gdb/status/2136964118783672681": 1798335480245,
+    "https://twitter.com/thsottiaux/status/2136950463580999714": 1798335480245,
+    "https://twitter.com/thsottiaux/status/2136700390423064813": 1798335480245,
+    "https://twitter.com/YiTayML/status/2136830890546487796": 1798335480245
   },
   "seenVideos": {},
   "seenArticles": {
     "https://stratechery.com/2026/apple-apps-and-ai": 1797242413779,
-    "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette": 1797076335775,
-    "https://simonwillison.net/2026/Dec/11/gpt-63-astra": 1797076335775,
-    "https://simonwillison.net/2026/Dec/11/datasette-graphql": 1797076335775,
-    "https://sebastianraschka.com/blog/2026/gpt-competition-math-without-chain-of-thought.html": 1797076335775,
-    "https://therundownai.beehiiv.com/p/anthropic-s-dario-amodei-is-time-s-person-of-the-year": 1797076335775,
-    "https://tomtunguz.com/state-of-the-art-on-your-laptop": 1797076335775,
     "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky": 1797154850503,
     "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto": 1797154850503,
     "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on": 1797154850503,
@@ -229,8 +214,10 @@
     "https://simonwillison.net/2026/Dec/24/dbshare-town": 1798166265524,
     "https://sebastianraschka.com/blog/2026/three-great-local-llms-nemotron-cascade-qwen4-muse-glimmer.html": 1798166265525,
     "https://simonwillison.net/2026/Dec/25/pelican-brass-band": 1798251775385,
-    "https://simonwillison.net/2026/Dec/25/building-datasette-plugins": 1798251775385
+    "https://simonwillison.net/2026/Dec/25/building-datasette-plugins": 1798251775385,
+    "https://simonwillison.net/2026/Dec/26/sholto-douglas": 1798335480245,
+    "https://simonwillison.net/2026/Dec/25/datasette-sparklines": 1798335480245
   },
-  "lastRunKey": "2026-12-26",
-  "lastRunAt": "2026-12-26T02:22:55.391Z"
+  "lastRunKey": "2026-12-27",
+  "lastRunAt": "2026-12-27T01:38:00.250Z"
 }

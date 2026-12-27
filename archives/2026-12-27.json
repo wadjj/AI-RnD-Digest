@@ -1,0 +1,193 @@
+{
+  "generatedAt": "2026-12-27T01:38:00.244Z",
+  "runKey": "2026-12-27",
+  "source": {
+    "provider": "folo",
+    "listId": "1146999533868023808",
+    "listTitle": "AITrendPush Sources"
+  },
+  "lookbackHours": {
+    "x": 24,
+    "blogs": 72,
+    "podcasts": 336
+  },
+  "x": [
+    {
+      "source": "x",
+      "name": "Ethan Mollick",
+      "handle": "emollick",
+      "bio": "Professor @Wharton studying AI. New book, Co-Existence, is out now: https://t.co/hsDYf1xU9K My Substack: https://t.co/UIBhxu4bgq",
+      "tweets": [
+        {
+          "id": "https://twitter.com/emollick/status/2136975538455531859",
+          "text": "Solving small historical mysteries with AI: did Napoleon see the Prussians coming before they defeated him at Waterloo? Historians disagree.\n\nI had Astra rebuild his view. Napoleon couldn’t see them before the attack, but might have spotted them earlier. https://waterloo-sightlines.netlify.app/",
+          "createdAt": "2026-12-27T00:00:46.514Z",
+          "url": "https://x.com/emollick/status/2136975538455531859",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        },
+        {
+          "id": "https://twitter.com/emollick/status/2136843641737859467",
+          "text": "I hate the unthinking assumption that the humanities and social sciences are doomed due to AI. Like many other fields (journalism comes to mind), they were already in trouble before AI came around! And yet there are many ways in which AI could make the humanities more relevant than ever. Hard research problems in many humanities and social science fields are now addressable with AI help. The lack of verifiable domains for training in the humanities and the jaggedness of AI in writing and taste make the fields require more human judgement for longer. And there is going to be ever greater interest in what creates meaning for humans, the heart of the humanities. Further, you could even argue that, as a form of wide knowledge, they are a necessary part of pre-professional education.\n\nI first wrote about this two months after ChatGPT came out and it has only gotten more true since. I wish more scholars would see the opportunity as well as the (real) threat. https://www.oneusefulthing.org/p/magic-for-english-majors?utm_campaign=post&utm_medium=web\n---\n CNN International: As artificial intelligence forces its way into every area of human life, many teachers and students of the humanities in the United States shudder to imagine a future when universities give up on things like art, literature or politics. Across the Pacific, Professor Chu doesn't have to imagine. https://cnn.it/4AMt4iX\n\nLink: https://x.com/cnni/status/2136748880276369891",
+          "createdAt": "2026-12-26T15:16:39.702Z",
+          "url": "https://x.com/emollick/status/2136843641737859467",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/cnni/status/2136748880276369891\nCNN International: As artificial intelligence forces its way into every area of human life, many teachers and students of the humanities in the United States shudder to imagine a future when universities give up on things like art, literature or politics. Across the Pacific, Professor Chu doesn't have to imagine. https://cnn.it/4AMt4iX\n\n Link: https://x.com/cnni/status/2136748880276369891"
+        },
+        {
+          "id": "https://twitter.com/emollick/status/2136702976282567041",
+          "text": "Thoughts from economist Josh Gans on writing many papers using AI, including the incompatibility between how AI writes up results & what human reviewers want to read\n\nThe Frankenpaper where AI tries to address every possible concern is one such mismatch. https://joshuagans.substack.com/p/my-ongoing-experiment-in-accelerating?r=i5f7&utm_medium=ios",
+          "createdAt": "2026-12-26T05:57:42.590Z",
+          "url": "https://x.com/emollick/status/2136702976282567041",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Thariq",
+      "handle": "trq212",
+      "bio": "at your service, formerly Claude Code @anthropicai",
+      "tweets": [
+        {
+          "id": "https://twitter.com/trq212/status/2136965333894443166",
+          "text": "this is an example of how models get smarter in non-linear ways, they can now easily do multiple things at once\n\nI remember trying to prompt the model to do this with a tool call maybe 6-8 months ago, and it just wouldn't. It could only think about the task in front of it.\n---\n Thariq: a prompt I've been liking to avoid slop:\n\nwhile implementing this, keep a running list of the taste and design decisions you run into that weren't in my prompt. Output them for me at the end, along with the other options you considered for each one.\n\nLink: https://x.com/trq212/status/2136923689232855137",
+          "createdAt": "2026-12-26T23:20:13.586Z",
+          "url": "https://x.com/trq212/status/2136965333894443166",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/trq212/status/2136923689232855137\nThariq: a prompt I've been liking to avoid slop:\n\nwhile implementing this, keep a running list of the taste and design decisions you run into that weren't in my prompt. Output them for me at the end, along with the other options you considered for each one.\n\n Link: https://x.com/trq212/status/2136923689232855137"
+        },
+        {
+          "id": "https://twitter.com/trq212/status/2136923689232855137",
+          "text": "a prompt I've been liking to avoid slop:\n\nwhile implementing this, keep a running list of the taste and design decisions you run into that weren't in my prompt. Output them for me at the end, along with the other options you considered for each one.",
+          "createdAt": "2026-12-26T20:34:44.847Z",
+          "url": "https://x.com/trq212/status/2136923689232855137",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Greg Brockman",
+      "handle": "gdb",
+      "bio": "President & Co-Founder @OpenAI",
+      "tweets": [
+        {
+          "id": "https://twitter.com/gdb/status/2136964118783672681",
+          "text": "there is a joy in translating a vision in your head into a working system in the real world",
+          "createdAt": "2026-12-26T23:15:23.444Z",
+          "url": "https://x.com/gdb/status/2136964118783672681",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Tibo",
+      "handle": "thsottiaux",
+      "bio": "Codex & ChatGPT @OpenAI",
+      "tweets": [
+        {
+          "id": "https://twitter.com/thsottiaux/status/2136950463580999714",
+          "text": "It is time",
+          "createdAt": "2026-12-26T22:21:07.121Z",
+          "url": "https://x.com/thsottiaux/status/2136950463580999714",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        },
+        {
+          "id": "https://twitter.com/thsottiaux/status/2136700390423064813",
+          "text": "Megacooked a christmas dinner",
+          "createdAt": "2026-12-26T05:47:25.619Z",
+          "url": "https://x.com/thsottiaux/status/2136700390423064813",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Yi Tay",
+      "handle": "YiTayML",
+      "bio": "research scientist @googledeepmind ✨♊",
+      "tweets": [
+        {
+          "id": "https://twitter.com/YiTayML/status/2136830890546487796",
+          "text": "Cool EOY swag from @GoogleDeepMind 🙌\n\nWhile this swag was making it's way to my house, four new Gemini models launched. Lol 🤯",
+          "createdAt": "2026-12-26T14:25:59.455Z",
+          "url": "https://x.com/YiTayML/status/2136830890546487796",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        }
+      ]
+    }
+  ],
+  "blogs": [
+    {
+      "source": "blog",
+      "name": "Simon Willison's Weblog",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "publishedAt": "2026-12-26T05:10:47.542Z",
+      "author": "",
+      "description": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the…",
+      "content": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing.\n\n — Sholto Douglas, Anthropic , in response to Fang Wu's complaint that Opus 5.6 had \"silently removed full protein sequences from our mutation SFT data\"\n\n Tags: ai-ethics , anthropic , claude , generative-ai , ai , llms"
+    },
+    {
+      "source": "blog",
+      "name": "Simon Willison's Weblog",
+      "title": "datasette-sparklines 0.1",
+      "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+      "publishedAt": "2026-12-25T08:57:27.250Z",
+      "author": "",
+      "description": "Release: datasette-sparklines 0.1 The plugin I built while recording this video.\n\nTags: datasette",
+      "content": "Release: datasette-sparklines 0.1\n\n The plugin I built while recording this video .\n\n Tags: datasette"
+    }
+  ],
+  "podcasts": [],
+  "stats": {
+    "xBuilders": 5,
+    "totalTweets": 9,
+    "blogPosts": 2,
+    "podcastEpisodes": 0
+  }
+}
