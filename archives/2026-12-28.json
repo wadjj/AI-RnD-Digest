@@ -1,0 +1,159 @@
+{
+  "generatedAt": "2026-12-28T02:12:14.327Z",
+  "runKey": "2026-12-28",
+  "source": {
+    "provider": "folo",
+    "listId": "1146999533868023808",
+    "listTitle": "AITrendPush Sources"
+  },
+  "lookbackHours": {
+    "x": 24,
+    "blogs": 72,
+    "podcasts": 336
+  },
+  "x": [
+    {
+      "source": "x",
+      "name": "Tibo",
+      "handle": "thsottiaux",
+      "bio": "Codex & ChatGPT @OpenAI",
+      "tweets": [
+        {
+          "id": "https://twitter.com/thsottiaux/status/2137338978378641753",
+          "text": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
+          "createdAt": "2026-12-28T00:04:56.057Z",
+          "url": "https://x.com/thsottiaux/status/2137338978378641753",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        },
+        {
+          "id": "https://twitter.com/thsottiaux/status/2137032230476333092",
+          "text": "The holidays is putting our GPU fleet to the test. Didn't expect you all to have so much to do",
+          "createdAt": "2026-12-27T03:46:02.546Z",
+          "url": "https://x.com/thsottiaux/status/2137032230476333092",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Sholto Douglas",
+      "handle": "_sholtodouglas",
+      "bio": "Scaling RL @AnthropicAI, ex @DeepMind - working towards intelligence too cheap to meter",
+      "tweets": [
+        {
+          "id": "https://twitter.com/_sholtodouglas/status/2137305067136946647",
+          "text": "+1\n---\n Sar Haribhakti: Humans should remain in control\n\nPeople are entitled to their opinions but Anthropic's view on the topic is very clear as Dario has said recently\n\n(I won't be working here if I thought this wasn't our institutional view)\n\nLink: https://x.com/sarthakgh/status/2137296491249304020",
+          "createdAt": "2026-12-27T21:50:11.123Z",
+          "url": "https://x.com/_sholtodouglas/status/2137305067136946647",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/sarthakgh/status/2137296491249304020\nSar Haribhakti: Humans should remain in control\n\nPeople are entitled to their opinions but Anthropic's view on the topic is very clear as Dario has said recently\n\n(I won't be working here if I thought this wasn't our institutional view)\n\n Link: https://x.com/sarthakgh/status/2137296491249304020"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Yi Tay",
+      "handle": "YiTayML",
+      "bio": "research scientist @googledeepmind ✨♊",
+      "tweets": [
+        {
+          "id": "https://twitter.com/YiTayML/status/2137162625117307372",
+          "text": "Commute time is really boring for me. These days I tell my agent to make a full fledged 25 min motivational podcast fully customised to my context & life to hype myself up. It's been great so far lol. Recursive self motivation is what we need sometimes. 😂",
+          "createdAt": "2026-12-27T12:24:11.114Z",
+          "url": "https://x.com/YiTayML/status/2137162625117307372",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Greg Brockman",
+      "handle": "gdb",
+      "bio": "President & Co-Founder @OpenAI",
+      "tweets": [
+        {
+          "id": "https://twitter.com/gdb/status/2137109245749575957",
+          "text": "proof of the full Birch and Swinnerton-Dyer conjecture, including some related theory development:\n---\n Dan Roberts: We made a (belated) merry update to our math repo.\n\nhttps://github.com/openai/math/blob/main/history.md#december-25-2026\n\nLink: https://x.com/danintheory/status/2137083755848438014",
+          "createdAt": "2026-12-27T08:52:04.637Z",
+          "url": "https://x.com/gdb/status/2137109245749575957",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/danintheory/status/2137083755848438014\nDan Roberts: We made a (belated) merry update to our math repo.\n\nhttps://github.com/openai/math/blob/main/history.md#december-25-2026\n\n Link: https://x.com/danintheory/status/2137083755848438014"
+        },
+        {
+          "id": "https://twitter.com/gdb/status/2137015359102402842",
+          "text": "code is surprisingly often all you need",
+          "createdAt": "2026-12-27T02:39:00.437Z",
+          "url": "https://x.com/gdb/status/2137015359102402842",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        }
+      ]
+    }
+  ],
+  "blogs": [
+    {
+      "source": "blog",
+      "name": "Simon Willison's Weblog",
+      "title": "Publishing Git repos with a static site generator",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+      "publishedAt": "2026-12-27T12:25:25.819Z",
+      "author": "",
+      "description": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their…",
+      "content": "Publishing Git repos with a static site generator\n\nLovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP.\n\n Via Lobste.rs\n\n Tags: git , open-source"
+    },
+    {
+      "source": "blog",
+      "name": "Simon Willison's Weblog",
+      "title": "Endings and Beginnings",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "publishedAt": "2026-12-27T11:54:04.383Z",
+      "author": "",
+      "description": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's…",
+      "content": "Endings and Beginnings\n\nArmin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one.\n\n I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction:\n\n Many of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost the plot, and some of what I’m writing will look silly to them. I’m writing it anyway, because this technology is about to have a painful impact on the communities I call my home. It does not matter if it’s Python, Rust or JavaScript, all of them will be affected. [...]\n\n The fight of the Open Source and Free Software communities for freely available software under liberal licenses was an important one. And we won it. Now our view has to shift to a dramatically different environment where large language models are trained on information in the open, but the doors are being closed behind the companies that came first.\n\n Many of our communities see this change as a threat to their existence, and they are not wrong about the risks. But much of what is happening is also aligned with the values we fought for in the first place.\n\n And precisely because there are moral challenges and because we might see a complete reconfiguration of labor I wish many of the people who are currently opting out of that conversation were part of it.\n\n Tags: armin-ronacher , open-source , ai , generative-ai , llms , coding-agents"
+    },
+    {
+      "source": "blog",
+      "name": "Simon Willison's Weblog",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "publishedAt": "2026-12-27T10:05:56.464Z",
+      "author": "",
+      "description": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding…",
+      "content": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News.\n Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down.\n\n It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on.\n\n Now, telling an agent to \"restructure that method into a new class, then update the tests and docs and all points that use it\" is a prompt, it can run as a side quest and I can review the resulting work a few minutes later.\n\n Tags: technical-debt , hacker-news , coding-agents"
+    }
+  ],
+  "podcasts": [],
+  "stats": {
+    "xBuilders": 4,
+    "totalTweets": 6,
+    "blogPosts": 3,
+    "podcastEpisodes": 0
+  }
+}

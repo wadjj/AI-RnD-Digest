@@ -1,16 +1,5 @@
 {
   "seenTweets": {
-    "https://twitter.com/thsottiaux/status/2131982894872789205": 1797154850502,
-    "https://twitter.com/thsottiaux/status/2131944016975696273": 1797154850503,
-    "https://twitter.com/thsottiaux/status/2131869234397696476": 1797154850503,
-    "https://twitter.com/trq212/status/2131839966821163019": 1797154850503,
-    "https://twitter.com/emollick/status/2131837838727467199": 1797154850503,
-    "https://twitter.com/emollick/status/2131831937904071090": 1797154850503,
-    "https://twitter.com/emollick/status/2131811425643594113": 1797154850503,
-    "https://twitter.com/gdb/status/2131833816721612879": 1797154850503,
-    "https://twitter.com/gdb/status/2131807422507581786": 1797154850503,
-    "https://twitter.com/gdb/status/2131801986035232839": 1797154850503,
-    "https://twitter.com/YiTayML/status/2131742342365471150": 1797154850503,
     "https://twitter.com/thsottiaux/status/2132375249044042232": 1797242418675,
     "https://twitter.com/thsottiaux/status/2132339476580172101": 1797242418675,
     "https://twitter.com/thsottiaux/status/2132327938427425201": 1797242418675,
@@ -138,15 +127,17 @@
     "https://twitter.com/gdb/status/2136964118783672681": 1798335480245,
     "https://twitter.com/thsottiaux/status/2136950463580999714": 1798335480245,
     "https://twitter.com/thsottiaux/status/2136700390423064813": 1798335480245,
-    "https://twitter.com/YiTayML/status/2136830890546487796": 1798335480245
+    "https://twitter.com/YiTayML/status/2136830890546487796": 1798335480245,
+    "https://twitter.com/thsottiaux/status/2137338978378641753": 1798423934328,
+    "https://twitter.com/thsottiaux/status/2137032230476333092": 1798423934328,
+    "https://twitter.com/_sholtodouglas/status/2137305067136946647": 1798423934328,
+    "https://twitter.com/YiTayML/status/2137162625117307372": 1798423934328,
+    "https://twitter.com/gdb/status/2137109245749575957": 1798423934328,
+    "https://twitter.com/gdb/status/2137015359102402842": 1798423934329
   },
   "seenVideos": {},
   "seenArticles": {
     "https://stratechery.com/2026/apple-apps-and-ai": 1797242413779,
-    "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky": 1797154850503,
-    "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto": 1797154850503,
-    "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on": 1797154850503,
-    "https://sebastianraschka.com/blog/2026/inkling-2-mini-base-looped-transformer.html": 1797154850503,
     "https://simonwillison.net/2026/Dec/13/shot-scraper-video": 1797242418675,
     "https://simonwillison.net/2026/Dec/13/astra-is-a-beast": 1797242418676,
     "https://sebastianraschka.com/blog/2026/open-weight-llms-mistral-llama-qwen.html": 1797242418676,
@@ -216,8 +207,11 @@
     "https://simonwillison.net/2026/Dec/25/pelican-brass-band": 1798251775385,
     "https://simonwillison.net/2026/Dec/25/building-datasette-plugins": 1798251775385,
     "https://simonwillison.net/2026/Dec/26/sholto-douglas": 1798335480245,
-    "https://simonwillison.net/2026/Dec/25/datasette-sparklines": 1798335480245
+    "https://simonwillison.net/2026/Dec/25/datasette-sparklines": 1798335480245,
+    "https://simonwillison.net/2026/Dec/27/git-repos-static": 1798423934329,
+    "https://simonwillison.net/2026/Dec/27/endings-and-beginnings": 1798423934329,
+    "https://simonwillison.net/2026/Dec/27/hn-51072289": 1798423934329
   },
-  "lastRunKey": "2026-12-27",
-  "lastRunAt": "2026-12-27T01:38:00.250Z"
+  "lastRunKey": "2026-12-28",
+  "lastRunAt": "2026-12-28T02:12:14.334Z"
 }
