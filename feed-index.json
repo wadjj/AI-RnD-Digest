@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T02:12:14.327Z",
+  "generatedAt": "2026-12-29T04:14:21.781Z",
   "retentionDays": 7,
   "source": {
     "provider": "folo",
@@ -7,6 +7,18 @@
     "listTitle": "AITrendPush Sources"
   },
   "archives": [
+    {
+      "runKey": "2026-12-29",
+      "generatedAt": "2026-12-29T04:14:21.781Z",
+      "path": "archives/2026-12-29.json",
+      "url": "https://raw.githubusercontent.com/wadjj/AI-RnD-Digest/main/archives/2026-12-29.json",
+      "stats": {
+        "xBuilders": 6,
+        "totalTweets": 9,
+        "blogPosts": 4,
+        "podcastEpisodes": 0
+      }
+    },
     {
       "runKey": "2026-12-28",
       "generatedAt": "2026-12-28T02:12:14.327Z",
@@ -76,18 +88,6 @@
         "xBuilders": 6,
         "totalTweets": 10,
         "blogPosts": 6,
-        "podcastEpisodes": 0
-      }
-    },
-    {
-      "runKey": "2026-12-22",
-      "generatedAt": "2026-12-22T03:21:32.706Z",
-      "path": "archives/2026-12-22.json",
-      "url": "https://raw.githubusercontent.com/wadjj/AI-RnD-Digest/main/archives/2026-12-22.json",
-      "stats": {
-        "xBuilders": 9,
-        "totalTweets": 16,
-        "blogPosts": 8,
         "podcastEpisodes": 0
       }
     }

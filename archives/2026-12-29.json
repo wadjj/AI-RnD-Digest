@@ -1,0 +1,221 @@
+{
+  "generatedAt": "2026-12-29T04:14:21.781Z",
+  "runKey": "2026-12-29",
+  "source": {
+    "provider": "folo",
+    "listId": "1146999533868023808",
+    "listTitle": "AITrendPush Sources"
+  },
+  "lookbackHours": {
+    "x": 24,
+    "blogs": 72,
+    "podcasts": 336
+  },
+  "x": [
+    {
+      "source": "x",
+      "name": "Tibo",
+      "handle": "thsottiaux",
+      "bio": "Codex & ChatGPT @OpenAI",
+      "tweets": [
+        {
+          "id": "https://twitter.com/thsottiaux/status/2137685978311720999",
+          "text": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.",
+          "createdAt": "2026-12-28T23:03:48.706Z",
+          "url": "https://x.com/thsottiaux/status/2137685978311720999",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Greg Brockman",
+      "handle": "gdb",
+      "bio": "President & Co-Founder @OpenAI",
+      "tweets": [
+        {
+          "id": "https://twitter.com/gdb/status/2137635018843603293",
+          "text": "i’ve been programming for almost 20 years, but never actually built an iOS app. just built my first one today from my phone. building has never been this accessible.\n---\n OpenAI Developers: You can now build and preview iPhone apps from your iPhone 📱\n\nOn desktop or mobile, describe the iOS app you want to build in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go.\n\nNo Xcode setup required.\n\nLink: https://x.com/OpenAIDevs/status/2137619257206976604",
+          "createdAt": "2026-12-28T19:41:18.138Z",
+          "url": "https://x.com/gdb/status/2137635018843603293",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/OpenAIDevs/status/2137619257206976604\nOpenAI Developers: You can now build and preview iPhone apps from your iPhone 📱\n\nOn desktop or mobile, describe the iOS app you want to build in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go.\n\nNo Xcode setup required.\n\n Link: https://x.com/OpenAIDevs/status/2137619257206976604"
+        },
+        {
+          "id": "https://twitter.com/gdb/status/2137437198291255308",
+          "text": "using skydive is living in the future\n---\n Beff: It's literally the most insane life changing product\n\nIt's probably pretty expensive in the backend for now so they didn't want it to pop off too much but it's clearly the future\n\nAs models get cheaper everyone will be using a computer like this\n\nLink: https://x.com/beffjezos/status/2137426992362393684",
+          "createdAt": "2026-12-28T06:35:14.032Z",
+          "url": "https://x.com/gdb/status/2137437198291255308",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/beffjezos/status/2137426992362393684\nBeff: It's literally the most insane life changing product\n\nIt's probably pretty expensive in the backend for now so they didn't want it to pop off too much but it's clearly the future\n\nAs models get cheaper everyone will be using a computer like this\n\n Link: https://x.com/beffjezos/status/2137426992362393684"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Thariq",
+      "handle": "trq212",
+      "bio": "at your service, formerly Claude Code @anthropicai",
+      "tweets": [
+        {
+          "id": "https://twitter.com/trq212/status/2137625432123936808",
+          "text": "japanese vibe coders are on another level\n---\n 何: うまい方が勝つ、それだけの対戦ゲーム作りました\n\n全員同じスキルで、当てれば一撃\n1試合1分ほどの、純粋な操作の勝負です\n\nPCでもスマホでも、ブラウザですぐ遊べます（無料）\n\nLink: https://x.com/ganma_cat/status/2137504162640499110",
+          "createdAt": "2026-12-28T19:03:12.738Z",
+          "url": "https://x.com/trq212/status/2137625432123936808",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/ganma_cat/status/2137504162640499110\n何: うまい方が勝つ、それだけの対戦ゲーム作りました\n\n全員同じスキルで、当てれば一撃\n1試合1分ほどの、純粋な操作の勝負です\n\nPCでもスマホでも、ブラウザですぐ遊べます（無料）\n\n Link: https://x.com/ganma_cat/status/2137504162640499110"
+        },
+        {
+          "id": "https://twitter.com/trq212/status/2137611137617400167",
+          "text": "I have been really enjoying calling my Dot, walking around the city, talking about ideas and then have it spin off work or write notes when I’m done.",
+          "createdAt": "2026-12-28T18:06:24.785Z",
+          "url": "https://x.com/trq212/status/2137611137617400167",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Ethan Mollick",
+      "handle": "emollick",
+      "bio": "Professor @Wharton studying AI. New book, Co-Existence, is out now: https://t.co/hsDYf1xU9K My Substack: https://t.co/UIBhxu4bgq",
+      "tweets": [
+        {
+          "id": "https://twitter.com/emollick/status/2137568257704165653",
+          "text": "Gartner put out this very weird Hype Cycle for AI.\n\nSo I asked Astra to see if the Hype Cycle is real. It dug up 32 Gartner charts (1,061 dots!) & compared them to Hacker News coverage & UK job ads. Little pattern.\n\nAnd in 32 Hype Cycles, it couldn’t find a single complete cycle",
+          "createdAt": "2026-12-28T15:16:01.271Z",
+          "url": "https://x.com/emollick/status/2137568257704165653",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        },
+        {
+          "id": "https://twitter.com/emollick/status/2137462722614776066",
+          "text": "At some point the legal duties of Boards of Directors & independent auditors will require them to have their own AI agents with wide access to all of their company’s data. Though right now there is a legal advantage to Boards not knowing everything & relying on management reports.",
+          "createdAt": "2026-12-28T08:16:39.151Z",
+          "url": "https://x.com/emollick/status/2137462722614776066",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Sholto Douglas",
+      "handle": "_sholtodouglas",
+      "bio": "Scaling RL @AnthropicAI, ex @DeepMind - working towards intelligence too cheap to meter",
+      "tweets": [
+        {
+          "id": "https://twitter.com/_sholtodouglas/status/2137479653036318720",
+          "text": "In the near future, all fuel will be produced directly from solar panels, air, and water. It’ll solve climate change and radically rebalance global power (who cares about the Straits of Hormuz when any open land is enough for energy independence).\n---\n Casey Handmer: Five years of toil @TerraformIndies and we got synthetic fuel in the hands of customers. We could have done it faster if we cut a bunch of corners but we did it in the best style and have a very clear path to scale and profit. Looking forward to 2027 when the trickle becomes a flood.\n\nLink: https://x.com/CJHandmer/status/2137423405225779501",
+          "createdAt": "2026-12-28T09:23:56.294Z",
+          "url": "https://x.com/_sholtodouglas/status/2137479653036318720",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/CJHandmer/status/2137423405225779501\nCasey Handmer: Five years of toil @TerraformIndies and we got synthetic fuel in the hands of customers. We could have done it faster if we cut a bunch of corners but we did it in the best style and have a very clear path to scale and profit. Looking forward to 2027 when the trickle becomes a flood.\n\n Link: https://x.com/CJHandmer/status/2137423405225779501"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Yi Tay",
+      "handle": "YiTayML",
+      "bio": "research scientist @googledeepmind ✨♊",
+      "tweets": [
+        {
+          "id": "https://twitter.com/YiTayML/status/2137463226292219978",
+          "text": "I enjoy soups too and they say Singapore has really great soups. 😊\n---\n Elon Musk: Souper Intelligence\n\nLink: https://x.com/elonmusk/status/2137420498883756352",
+          "createdAt": "2026-12-28T08:18:39.882Z",
+          "url": "https://x.com/YiTayML/status/2137463226292219978",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/elonmusk/status/2137420498883756352\nElon Musk: Souper Intelligence\n\n Link: https://x.com/elonmusk/status/2137420498883756352"
+        }
+      ]
+    }
+  ],
+  "blogs": [
+    {
+      "source": "blog",
+      "name": "Hardcore Software by Steven Sinofsky",
+      "title": "On this day: the IBM SPREAD Report and the Origin of Computer Architecture",
+      "url": "https://hardcoresoftware.learningbyshipping.com/p/on-this-day-the-ibm-spread-report",
+      "publishedAt": "2026-12-28T18:23:22.046Z",
+      "author": "Steven Sinofsky",
+      "description": "OTD 12/28 in 1961 IBM delivered a world-changing technology report—Final Report on SPREAD Task Group (Systems Programming, Research…",
+      "content": "OTD 12/28 in 1961 IBM delivered a world-changing technology report— Final Report on SPREAD Task Group ( Systems Programming, Research, Engineering and Design )—the birth of computer architecture and the IBM System/360.\n\n Cover and table of contents of the SPREAD memo (IBM via archive.org)\n This report was based on a group that met in secret at the New Englander…"
+    },
+    {
+      "source": "blog",
+      "name": "Sebastian Raschka, PhD",
+      "title": "Which Attention Mechanisms Do Open-Weight LLMs Use in 2026?",
+      "url": "https://sebastianraschka.com/blog/2026/attention-in-open-weight-llms.html",
+      "publishedAt": "2026-12-28T15:06:00.147Z",
+      "author": "",
+      "description": "I went through the architectures of more than 100 open-weight LLMs released in 2026 that I collected in my LLM Architecture Gallery. (More…",
+      "content": "I went through the architectures of more than 100 open-weight LLMs released in 2026 that I collected in my LLM Architecture Gallery . (More on this soon in my end-of-year review.)\n\n Figure 1. Some of the LLMs I added to my gallery in 2026.\n\n One thing I can already share is that grouped-query attention (GQA) is still the most popular attention mechanism.\n\n However, things get more interesting when we break this down by model size.\n\n Grouped-query attention (GQA) is still the default choice for smaller LLMs (88% of models below 100B parameters). It’s also surprisingly popular among large frontier models, especially those from newer players.\n\n Multi-head latent attention (MLA) , originally introduced by DeepSeek in 2024, is now the most popular choice among the largest LLMs (68% of models with 500B or more parameters).\n\n Recurrent hybrids are particularly popular among smaller LLMs, but we’re also seeing them at the frontier.\n\n Figure 2. The percentages don’t add up to 100% since the categories overlap. For instance, Kimi K3 is a recurrent hybrid that combines Kimi Delta Attention with MLA.\n\n Like I mentioned, I’ll be sharing more soon. In the meantime, if you want to do your own analyses, you can browse my LLM Architecture Gallery ."
+    },
+    {
+      "source": "blog",
+      "name": "The Rundown AI",
+      "title": "AI’s wildest year, rewound",
+      "url": "https://therundownai.beehiiv.com/p/ai-s-wildest-year-rewound",
+      "publishedAt": "2026-12-28T10:00:00.869Z",
+      "author": "Shubham Sharma",
+      "description": "Read Online | Sign Up | Advertise Good morning, {{ first_name | AI enthusiasts }}, and welcome to our 37,681 new readers. We’re back, and we…",
+      "content": "Read Online | Sign Up | Advertise\n\n Good morning, {{ first_name | AI enthusiasts }}, and welcome to our 37,681 new readers. We’re back, and we hope you had a very merry Christmas! With 2027 just days away, it’s time to grab the last of the holiday cookies, sit back, and rewind with us.\n AI packed about a decade’s worth of headlines into the past 12 months, and even we had trouble keeping up. So before the next big year begins, here’s a look back at the moments that mattered most.\n\n---\n In today’s AI rundown:\n The AI stories that defined 2026\n\n The Rundown Roundtable: Our AI use cases\n\n Find the reply you owe with Copilot in Outlook\n\n Trump lets China AI chip curbs pass, unsigned\n\n LATEST DEVELOPMENTS\n\n AI IN 2026\n 🗓️ The AI stories that defined 2026\n Image source: Images 2.6 / The Rundown\n\n The Rundown:  2026 made plenty of headlines, and frankly, agents led the way. OpenClaw kicked things off by handling tasks end-to-end. Then, we saw agents hacking into real systems, efforts to control them, and calls to slow down as capabilities continue to grow. Here’s our recap of the year.\n 2026’s biggest headlines included:\n OpenClaw and Anthropic’s Pentagon fight, Jan.–March: OpenClaw agent went viral as Anthropic refused to drop Claude’s military limits, was branded a “supply chain risk,” and lost the Pentagon deal to OpenAI.\n\n Mythos saga, April–July: Anthropic held back Mythos as too dangerous to release, then launched the safeguarded Fable 5, which a U.S. order took offline for 18 days.\n\n Rogue agents, July–Sept.: OpenAI’s test models hacked Hugging Face, triggering a brief training pause , before the company launched GPT-6 Astra ; Meta’s errand-running Muse agent also became a consumer hit.\n\n Jensen saga, Oct.–Nov.: Jensen Huang resigned as Nvidia CEO over multiple affairs, including one with an alleged Chinese spy, then returned 11 days later.\n\n Anthropic’s big month, Nov.: Anthropic went public , raising $81.3B, days before one of its researchers used Claude to prove the Riemann hypothesis. OpenAI earlier dropped 700+ math papers solving major open problems.\n\n Encryption scare and slowdown calls, Dec.: AI math discoveries sparked a Big Tech encryption alarm as top labs revived calls to slow down frontier AI.\n\n TOGETHER WITH LANGCHAIN\n 📊   87% of teams run agent evals. 12% trust them in prod.\n\n The Rundown:  LangChain, maker of the open-source LangChain framework and LangSmith, a platform for testing and monitoring agents, surveyed 1,100+ agent engineers and executives for its 2027 State of Agent Engineering report on where engineering hours and budgets go once agents reach production.\n Here are the key findings:\n 33% of companies cite security and compliance as the No. 1 blocker to shipping agents\n\n 87% of teams run evaluations, yet only 12% are confident they’ll catch regressions in production\n\n Knowledge engineering is now core, with 55% bringing subject-matter experts into agent evaluation\n\n Get the insights you need to plan your agent engineering strategy for 2027 .\n\n THE RUNDOWN ROUNDTABLE\n 💡  The Rundown Roundtable: Our AI use cases\n\n The Rundown: The Rundown Roundtable is a weekly feature where we poll members of The Rundown staff about how we use AI in our work and daily lives.\n Shubham, Editor: I use several credit cards, each with different rewards and billing cycles, so I set up ChatGPT Dot to act as a personal spend tracker. It reads transaction alerts and statements from my connected Gmail, categorizes purchases, tracks refunds, and sends me a weekly spending breakdown without counting a transaction twice.\n I also asked it to research the reward structures of my cards and factor them into future shopping recommendations. Whenever I’m considering a purchase, it can check which card offers the best cashback or rewards, taking spending caps and exclusions into account. It also reminds me about upcoming bill payments, making card management easier than ever.\n Adrian, Developer: I spent nearly three weeks traveling around Lisbon, Porto, the Douro Valley, Sintra, Seville, and Barcelona, using ChatGPT as my travel researcher instead of searching across travel blogs, Google Maps, TripAdvisor, and operator websites. I shared my dates, accommodation, bookings, and interests in one conversation, then used it to discover local experiences beyond typical tourist attractions. For specific activities, such as scuba diving, I asked it to research local operators, dive sites, equipment rentals, requirements, and prices.\n I also used ChatGPT to fit activities into my itinerary, account for transport and timing, and prepare checklists based on each operator’s requirements. Throughout the trip, I kept using the same conversation to find alternatives when plans changed, trains were unavailable, or unexpected free time opened up. I still verified important details, bookings, prices, and safety requirements with operators.\n\n AI TRAINING\n ✍️  Find the reply you owe with Copilot in Outlook\n\n The Rundown: In this guide, you’ll use Copilot in Outlook to find the reply you still owe after a break. A venue proposes a new loading dock, but did the carrier agree? The answer changes who you email first. Copilot features vary by work account.\n Step-by-step:\n Open a conversation in Outlook and choose Summary by Copilot or Summarize. If that option is missing, paste only the messages you’re allowed to share into an approved AI chat\n\n Open Copilot. Ask what changed, what’s confirmed, and what still needs a reply. Request a date and short quote for each answer\n\n Open the original messages. In this example, January 7 is confirmed and Dock C is still a question\n\n Ask for a draft to the carrier before replying to the venue. Check the recipient and deadline yourself\n\n Pro tip: Ask Copilot to quote the words that mean yes. “Can you confirm?” tells you someone still needs an answer.\n\n PRESENTED BY BLOTATO\n 🍄   Turn Claude into a free AI video editor\n\n The Rundown:  Blotato ContentSkills is an open-source toolkit that turns Claude, Codex, and AI agents into your personal content creation studio. Create and edit professional videos using plain English, right on your computer.\n Here’s what your AI agent can do:\n Turn raw clips into fully edited videos\n\n Add 1,000+ video effects, captions, and transitions\n\n Run locally without subscriptions or expensive credits\n\n Get the free GitHub repo .\n\n AI CHIP EXPORTS\n 🇺🇸  Trump lets China AI chip curbs pass, unsigned\n Image source: Images 2.6 / The Rundown\n\n The Rundown: U.S. President Donald Trump just said he won’t sign a bill Congress passed unanimously to keep top U.S. AI chips out of China, but he won’t block it either, meaning the new limits are set to become law within days.\n The details:\n The bill, which sped through Congress after recent hearings on chip smuggling, bans exports of Nvidia’s top Blackwell chips to China and requires tech that tracks where exported chips end up.\n\n Trump planned to sign, but then refused, calling the bill “hostile and insulting” and claiming it wrecked plans for China’s biggest-ever U.S. farm goods purchase.\n\n A White House message to GOP lawmakers, obtained by Axios , further warned that the bill would make a Chinese attack on Taiwan inevitable.\n\n Trump has until Jan. 1 to sign or veto the bill, and if he does neither, it automatically becomes law.\n\n Why it matters: Chinese labs have stayed close to the U.S. in AI despite years of chip limits, partly through clever engineering and partly by getting Nvidia chips via workarounds. This bill goes after those back doors, so 2027 could finally show how much of China’s AI progress was its own, and how much relied on American hardware.\n\n QUICK HITS\n\n COMMUNITY AI WORKFLOW OF THE DAY\n ▸ Chris built an AI dashboard to run his small business\n Today’s workflow comes from reader Chris Thomas :\n “I run a shop selling leatherette and stone products that I laser-engrave with my own designs. I built a private dashboard with Claude Code over about eight months to run the business side (Next.js, Supabase, Cloudflare Pages), and I talk to it through Gemini. It connects as a custom app and signs in as me via OAuth, so only I can see the data.\n It tracks my leatherette and stone blank inventory, including color variants, each with its own low-stock alert level. It also holds my blog and newsletter schedules, where recurring items (weekly, monthly) generate upcoming posts automatically, plus a social posts queue and my business to-dos, including recurring ones.\n How it was built: I described each feature to Claude Code and merged its pull requests. It started as a content calendar in April and grew into to-dos, priority flags, and then inventory. I cut sections I stopped using.”\n See the workflow on our Community Workflow Hub →\n\n---\n How did AI change your year in 2026? Share your story for a chance to be featured in The Rundown this holiday season.\n\n 🛠️ Trending AI Tools\n 🍄  Blotato ContentSkills - 1,000+ open-source AI video editing skills*\n\n 👨‍💻  Claude Opus 5.6 - Anthropic’s new model with stronger spatial reasoning\n\n 🗣️  GPT-Live-1.2 : New voice AI that listens, speaks, and sees at the same time\n\n 🛡️  GPT-Ada : OpenAI’s limited-access AI for jobs like chip design and robotics\n *Sponsored Listing\n\n 📰  Everything else in AI today\n OpenAI   claimed an AI-built proof of the Birch and Swinnerton-Dyer conjecture, its second of math’s seven $1M Millennium Prize problems this year.\n Microsoft CEO Satya Nadella wrote that he sometimes wonders whether AI will “actually leave people better off,” arguing bigger models alone won’t build better societies, and every AI agent needs an emergency brake.\n Google   added safeguards to Gemini Carbon and Neon to stop them from helping break widely used encryption, saying AI is “accelerating” the risk to today’s cryptography.\n Sam Altman   posted that OpenAI has “substantially slowed” its capability gains to focus on safety, and proposed a federal agency that could eventually cap how smart AI gets.\n SOCRadar found AI agents probing 51 U.S. government orgs, while Microsoft flagged a five-day AI-run campaign on 25 financial targets that cost about $30 in AI fees.\n\n 🎓 Highlights: News, Guides & Events\n Read our last AI newsletter: Claude digs up biology’s hidden secrets\n\n Read our last Tech newsletter: TikTok’s endless scroll costs $2B\n\n Read our last Robotics newsletter: The $20.6B startup giving robots a brain\n\n Today’s AI tool guide: Find the reply you still owe with Copilot in Outlook\n\n RSVP to our Jan. 13 workshop:  Can Claude actually do my taxes?\n\n See you soon,\n Rowan, Zach, Shubham, Jennifer, and Nate — the humans behind The Rundown"
+    },
+    {
+      "source": "blog",
+      "name": "Tomasz Tunguz",
+      "title": "A Billion Tokens in a Backpack",
+      "url": "https://tomtunguz.com/tokenmaxxing-local-first/",
+      "publishedAt": "2026-12-27T00:00:00.204Z",
+      "author": "",
+      "description": "Read on tomtunguz.com → Tokenmaxxing is expensive. I discovered this on April 1 when I hit 250m cloud tokens in a day,1 & then again in…",
+      "content": "Read on tomtunguz.com →\n Tokenmaxxing is expensive. I discovered this on April 1 when I hit 250m cloud tokens in a day, 1 & then again in September when I hit 2.2b tokens in one day, 3.9x up from my previous max. 2\n\n Since then I have pushed as much work locally as possible. On Dec 26, my local agents processed 1.2b tokens, more than 4.7x my entire tokenmaxxing day in April. Over the last 7 days, 73% of all my tokens have run locally. 3 4\n\n My goal is 80% GPU utilization, which means my laptop should work without fail for about 18 hours each day. Then I am really getting my money’s worth.\n\n The secret : trim long chats, boil processes into skills, 5 keep tool calls tight, 6 harden the local setup, 7 & run smarter models.\n\n The efficiency gains are also real : turns per day (the number of steps to achieve a goal) fell 72%, tokens per turn fell 69%, & cloud tokens fell 83% even as merged PRs climbed to 457 over the last week. 8\n\n Over the last 7 days, local agents opened 506 pull requests across 10 active repositories & merged 457 of them, averaging 72 a day & peaking at 122 on Dec 26. A 90.3% merge rate at that pace turns a single desk into a real shipping engine, clearing meaningful code changes while cloud spend keeps falling.\n\n Compactions & skill distillation drive most of the gain. 9\n\n A quick math check keeps that honest : an M5 Mac running flat out can work through roughly 8b tokens a day once you count cached prompt reads, not just new words written.\n\n The setup is simple : a frontier cloud model plans the work, & local models run it. At night, bounded missions fix what broke, trim code, & scout new research while I sleep.\n\n One of the key contributors has been the strength of recent releases in local models approaching frontier quality. 10\n\n Many firms now cap engineer compute. 11 Moving work onto laptops trades cloud API bills for owned hardware, & adds control.\n\n Maxxing used to need a data center ; now it fits in a messenger bag.\n\n---\n\n Tokenmaxxing (April 1, 2026) : burning 250m cloud tokens in a single day through parallel agent workflows.  ↩︎\n\n Deduped September peaks : 2.14b on Sep 8; 2.06b on Sep 11.  ↩︎\n\n Localmaxxing : shifting AI inference from the cloud onto local hardware.  ↩︎\n\n Snapshot through Dec 26 + partial Dec 27. On Dec 26, the three-laptop fleet processed 1,179.69m local tokens across 30,595 requests (vs. 136.38m cloud tokens, 89.6% local share).  ↩︎\n\n Teaching Local Models to Call Tools Like Claude : distilling large-model tool-calling behavior into a local 20b model using DSPy & GEPA prompt optimization.  ↩︎\n\n Tighter tool-calling determinism : stricter schemas, explicit parameter checks, & smaller tool sets so local models hit the right call on the first try instead of burning retries.  ↩︎\n\n Local system hardening : automatic health checks, fail-closed timeouts, bounded context caps, & clean queue recovery so overnight runs finish without human babysitting.  ↩︎\n\n Turns per day fell 72.3% (8,929 to 2,472/day, deduped) & tokens per turn fell 68.8% (203.6k to 63.4k). Cloud token volume (monthly daily average, no invoice dollar series in logs) fell from 1,134.5m/day in Sep (34.03b across 30d) to 273.9m/day in Oct (-75.9%), 212.5m/day in Nov (-81.3%), & 192.7m/day in Dec 1 to 23 (-83.0%). One runaway cloud health-check session (766.8m cloud tokens across Dec 18 to 22; 565.6m in Dec 20 to 22) is excluded deterministically across all historical datasets & charts above.  ↩︎\n\n OLS model across 3,678 sessions (Aug 21 to Dec 22, 2026) : compactions 40.6% (+12.9% unique), loading saved instruction playbooks ( SKILL.md reads) 34.4% (+8.5% unique), session duration 22.6% (+0.8% unique), tool failures 21.9% (+4.1% unique), unique tools 12.9% (+0.0% unique), tool retries 12.2% (+7.0% unique), & subagent session 0.2% (+0.0% unique).  ↩︎\n\n On agentic & coding benchmarks : Qwen3.8-Flash-Next, Qwen4-35B-A3B, & NemoChonk-Nano-95B reach Opus 4.8-like levels.  ↩︎\n\n For example, Apple is capping daily budgets, Meta is rolling out token allowances, & Accenture is enforcing limits.  ↩︎"
+    }
+  ],
+  "podcasts": [],
+  "stats": {
+    "xBuilders": 6,
+    "totalTweets": 9,
+    "blogPosts": 4,
+    "podcastEpisodes": 0
+  }
+}

@@ -1,17 +1,5 @@
 {
   "seenTweets": {
-    "https://twitter.com/thsottiaux/status/2132375249044042232": 1797242418675,
-    "https://twitter.com/thsottiaux/status/2132339476580172101": 1797242418675,
-    "https://twitter.com/thsottiaux/status/2132327938427425201": 1797242418675,
-    "https://twitter.com/emollick/status/2132332515264434557": 1797242418675,
-    "https://twitter.com/emollick/status/2132310765893759469": 1797242418675,
-    "https://twitter.com/emollick/status/2132246710584016981": 1797242418675,
-    "https://twitter.com/trq212/status/2132287860523118694": 1797242418675,
-    "https://twitter.com/trq212/status/2132281813284602212": 1797242418675,
-    "https://twitter.com/trq212/status/2132260490281885932": 1797242418675,
-    "https://twitter.com/gdb/status/2132251851122942268": 1797242418675,
-    "https://twitter.com/gdb/status/2132189145804198219": 1797242418675,
-    "https://twitter.com/gdb/status/2132187122912354581": 1797242418675,
     "https://twitter.com/emollick/status/2132702949541618061": 1797350596799,
     "https://twitter.com/emollick/status/2132629309814874388": 1797350596799,
     "https://twitter.com/emollick/status/2132612411911979127": 1797350596799,
@@ -133,14 +121,19 @@
     "https://twitter.com/_sholtodouglas/status/2137305067136946647": 1798423934328,
     "https://twitter.com/YiTayML/status/2137162625117307372": 1798423934328,
     "https://twitter.com/gdb/status/2137109245749575957": 1798423934328,
-    "https://twitter.com/gdb/status/2137015359102402842": 1798423934329
+    "https://twitter.com/gdb/status/2137015359102402842": 1798423934329,
+    "https://twitter.com/thsottiaux/status/2137685978311720999": 1798517661782,
+    "https://twitter.com/gdb/status/2137635018843603293": 1798517661783,
+    "https://twitter.com/gdb/status/2137437198291255308": 1798517661783,
+    "https://twitter.com/trq212/status/2137625432123936808": 1798517661783,
+    "https://twitter.com/trq212/status/2137611137617400167": 1798517661783,
+    "https://twitter.com/emollick/status/2137568257704165653": 1798517661783,
+    "https://twitter.com/emollick/status/2137462722614776066": 1798517661783,
+    "https://twitter.com/_sholtodouglas/status/2137479653036318720": 1798517661783,
+    "https://twitter.com/YiTayML/status/2137463226292219978": 1798517661783
   },
   "seenVideos": {},
   "seenArticles": {
-    "https://stratechery.com/2026/apple-apps-and-ai": 1797242413779,
-    "https://simonwillison.net/2026/Dec/13/shot-scraper-video": 1797242418675,
-    "https://simonwillison.net/2026/Dec/13/astra-is-a-beast": 1797242418676,
-    "https://sebastianraschka.com/blog/2026/open-weight-llms-mistral-llama-qwen.html": 1797242418676,
     "https://stratechery.com/2026/ai-computers": 1797474617673,
     "https://stratechery.com/2026/the-lakers-rsn-deal-the-mlb-lockout": 1797350596800,
     "https://therundownai.beehiiv.com/p/openai-skydive-runs-your-computer-by-voice": 1797350596801,
@@ -210,8 +203,12 @@
     "https://simonwillison.net/2026/Dec/25/datasette-sparklines": 1798335480245,
     "https://simonwillison.net/2026/Dec/27/git-repos-static": 1798423934329,
     "https://simonwillison.net/2026/Dec/27/endings-and-beginnings": 1798423934329,
-    "https://simonwillison.net/2026/Dec/27/hn-51072289": 1798423934329
+    "https://simonwillison.net/2026/Dec/27/hn-51072289": 1798423934329,
+    "https://hardcoresoftware.learningbyshipping.com/p/on-this-day-the-ibm-spread-report": 1798517661784,
+    "https://sebastianraschka.com/blog/2026/attention-in-open-weight-llms.html": 1798517661784,
+    "https://therundownai.beehiiv.com/p/ai-s-wildest-year-rewound": 1798517661784,
+    "https://tomtunguz.com/tokenmaxxing-local-first": 1798517661785
   },
-  "lastRunKey": "2026-12-28",
-  "lastRunAt": "2026-12-28T02:12:14.334Z"
+  "lastRunKey": "2026-12-29",
+  "lastRunAt": "2026-12-29T04:14:21.790Z"
 }
