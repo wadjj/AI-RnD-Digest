@@ -1,0 +1,159 @@
+{
+  "generatedAt": "2026-12-31T02:48:55.013Z",
+  "runKey": "2026-12-31",
+  "source": {
+    "provider": "folo",
+    "listId": "1146999533868023808",
+    "listTitle": "AITrendPush Sources"
+  },
+  "lookbackHours": {
+    "x": 24,
+    "blogs": 72,
+    "podcasts": 336
+  },
+  "x": [
+    {
+      "source": "x",
+      "name": "Yi Tay",
+      "handle": "YiTayML",
+      "bio": "research scientist @googledeepmind ✨♊",
+      "tweets": [
+        {
+          "id": "https://twitter.com/YiTayML/status/2138429322663014555",
+          "text": "Google culture taught me a lot about the right way to think about research. I'm glad I started my career there instead of learning from any other place.\n\nImho, the reason why Google had such peak research taste is also because it looked at research & engineering from first principles (e.g, impact).\n---\n Peter J. Liu: Google Brain was pretty different from DeepMind and FAIR in not clearly delineating responsibilities of Software Engineers from Research Scientists. Basically they were close to interchangeable.\n\nMany engineers led research, and some research scientists mostly wrote code instead of papers, e.g. Tensorflow/Jax.\n\nLink: https://x.com/peterjliu/status/2138351792459338163",
+          "createdAt": "2026-12-31T00:17:35.732Z",
+          "url": "https://x.com/YiTayML/status/2138429322663014555",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/peterjliu/status/2138351792459338163\nPeter J. Liu: Google Brain was pretty different from DeepMind and FAIR in not clearly delineating responsibilities of Software Engineers from Research Scientists. Basically they were close to interchangeable.\n\nMany engineers led research, and some research scientists mostly wrote code instead of papers, e.g. Tensorflow/Jax.\n\n Link: https://x.com/peterjliu/status/2138351792459338163"
+        },
+        {
+          "id": "https://twitter.com/YiTayML/status/2138116533167825130",
+          "text": "Why is he wearing the google hat?? 🤔",
+          "createdAt": "2026-12-30T03:34:40.164Z",
+          "url": "https://x.com/YiTayML/status/2138116533167825130",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Greg Brockman",
+      "handle": "gdb",
+      "bio": "President & Co-Founder @OpenAI",
+      "tweets": [
+        {
+          "id": "https://twitter.com/gdb/status/2138374030289772571",
+          "text": "skydive for small businesses:\n---\n Nathan Baschez: Yesterday @SoniaBaschez used Skydive to help her dad do a bookkeeping/billing process for his small business that used to take him ~30 mins, they got it done in 5\n\nLink: https://x.com/nbaschez/status/2138354500138353141",
+          "createdAt": "2026-12-30T20:37:52.509Z",
+          "url": "https://x.com/gdb/status/2138374030289772571",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/nbaschez/status/2138354500138353141\nNathan Baschez: Yesterday @SoniaBaschez used Skydive to help her dad do a bookkeeping/billing process for his small business that used to take him ~30 mins, they got it done in 5\n\n Link: https://x.com/nbaschez/status/2138354500138353141"
+        },
+        {
+          "id": "https://twitter.com/gdb/status/2138115213119631655",
+          "text": "try skydive\n---\n Roberto Nickson: I've used Skydive every day since it launched and I still catch myself shaking my head in disbelief at how good it is\n\nLink: https://x.com/rpnickson/status/2138095278246756740",
+          "createdAt": "2026-12-30T03:29:25.466Z",
+          "url": "https://x.com/gdb/status/2138115213119631655",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/rpnickson/status/2138095278246756740\nRoberto Nickson: I've used Skydive every day since it launched and I still catch myself shaking my head in disbelief at how good it is\n\n Link: https://x.com/rpnickson/status/2138095278246756740"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Jeff Dean",
+      "handle": "JeffDean",
+      "bio": "Co-founder & CEO of Discovery Loop. Former Chief Scientist, Google. Helped build many Google products, TPUs, Gemini, TensorFlow, MapReduce, Bigtable, ...",
+      "tweets": [
+        {
+          "id": "https://twitter.com/JeffDean/status/2138302234031194208",
+          "text": "This is an excellent program and a great chance to work on cutting edge research problems with awesome researchers. @jainprateek_ and others you would work with are amazing.\n---\n Prateek Jain: If you are finishing up your undergrad or masters (or graduated recently), and want to work on cutting edge AI research problems, please do apply to our pre-doc program: https://www.google.com/about/careers/applications/jobs/results/131764895048704710-predoctoral-researcher-university-graduate-2027-starts-fixedterm-contract\n\nShagun has an excellent thread describing the program and the process. Also please see this wonderful FAQ doc about the program from our alumni @vibespersecond : https://docs.google.com/document/d/1xYFN5K_436zMUY5o4CYNeqAdUlZ1la-ZWUdjD0f0p3Y/edit?tab=t.0\n\nLink: https://x.com/jainprateek_/status/2138159226631725386",
+          "createdAt": "2026-12-30T15:52:34.874Z",
+          "url": "https://x.com/JeffDean/status/2138302234031194208",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/jainprateek_/status/2138159226631725386\nPrateek Jain: If you are finishing up your undergrad or masters (or graduated recently), and want to work on cutting edge AI research problems, please do apply to our pre-doc program: https://www.google.com/about/careers/applications/jobs/results/131764895048704710-predoctoral-researcher-university-graduate-2027-starts-fixedterm-contract\n\nShagun has an excellent thread describing the program and the process. Also please see this wonderful FAQ doc about the program from our alumni @vibespersecond : https://docs.google.com/document/d/1xYFN5K_436zMUY5o4CYNeqAdUlZ1la-ZWUdjD0f0p3Y/edit?tab=t.0\n\n Link: https://x.com/jainprateek_/status/2138159226631725386"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Ethan Mollick",
+      "handle": "emollick",
+      "bio": "Professor @Wharton studying AI. New book, Co-Existence, is out now: https://t.co/hsDYf1xU9K My Substack: https://t.co/UIBhxu4bgq",
+      "tweets": [
+        {
+          "id": "https://twitter.com/emollick/status/2138241201019277808",
+          "text": "Almost no one alive today in the US or Europe has lived through a major change in the sociotechnical system of the world. People born in a time of horses, before electric light, lived through the atomic bomb and a man on the moon.\n\nThere is no doubt we are going through one now.",
+          "createdAt": "2026-12-30T11:50:03.854Z",
+          "url": "https://x.com/emollick/status/2138241201019277808",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        }
+      ]
+    }
+  ],
+  "blogs": [
+    {
+      "source": "blog",
+      "name": "Simon Willison's Weblog",
+      "title": "Quoting Helen Toner",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "publishedAt": "2026-12-30T12:44:22.725Z",
+      "author": "",
+      "description": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the…",
+      "content": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company.\n\n — Helen Toner , responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment\n\n Tags: ai-ethics , gemini , google , generative-ai , ai , llms"
+    },
+    {
+      "source": "blog",
+      "name": "The Rundown AI",
+      "title": "Grading our 2026 AI predictions",
+      "url": "https://therundownai.beehiiv.com/p/grading-our-2026-ai-predictions",
+      "publishedAt": "2026-12-30T11:00:00.321Z",
+      "author": "Zach Mink",
+      "description": "Read Online | Sign Up | Advertise Good morning, {{ first_name | AI enthusiasts }}, and welcome to our 5,781 new readers. In January, we made…",
+      "content": "Read Online | Sign Up | Advertise\n\n Good morning, {{ first_name | AI enthusiasts }}, and welcome to our 5,781 new readers. In January, we made some predictions for the year ahead in AI. They were directionally accurate, but none of us anticipated how wild things would truly get.\n Today, we’re grading our takes and looking back at the biggest AI finds that had scientists talking this year, from hidden planets to a possible gene editor. Plus, a bonus prediction for 2027: most of these science breakthroughs will look quaint by next December.\n\n---\n In today’s AI rundown:\n Grading our 2026 AI predictions\n\n AI’s biggest science moments of 2026\n\n Turn work notes into a year-end self-review with AI\n\n A Christmas hack hits Google’s Gemini 4 models\n\n LATEST DEVELOPMENTS\n\n AI PREDICTIONS\n ✅  Grading our 2026 AI predictions\n Image source: Images 2.6 / The Rundown\n\n The Rundown: Back in January, we put some of our 2026 AI predictions on the record in the year’s first Roundtable. With the calendar about to flip, we went back to see who called it correctly (and who’d like a do-over).\n Rowan, Founder & CEO (B+): Predicted Google would finally nail AI across its products and start beating OpenAI on total users, with ChatGPT still the top chatbot. It may have taken until late in the year, but Google has been cooking — with Gemini integrated across its ecosystem and even helping power Apple’s Siri (with questionable success), and both the Gemini app and AI Mode passed 1B monthly users. ChatGPT also hit 1B weekly users by summer, so on a like-for-like count, the chatbot crown still stayed with OpenAI.\n Zach, Editor-in-Chief (B+, self-graded 😬 ): Predicted a major Western lab would declare a release AGI while everyone kept arguing over definitions. OpenAI’s Greg Brockman greeted GPT-6 Astra with “Welcome to the AGI era,” though OpenAI stopped short of a formal declaration and the ARC Prize team said it wasn’t calling it AGI. The arguments seem to have brushed past it, with ASI and self-improving models taking over as the hot new terms on the block.\n Jason, Head of Engineering (A): Predicted 2026’s first major AI drug moment, with an AI-first candidate hitting Phase 3. Called it: Insilico dosed the first patient in a Phase 3 trial of rentosertib in September, a lung fibrosis drug the company says was discovered and developed with AI. Others are also making progress, and labs like Google and Anthropic continue to make huge gains across the scientific spectrum.\n\n TOGETHER WITH GOOGLE FOR STARTUPS\n 💡  Stop letting security reviews stall your AI roadmap\n\n The Rundown: When you’re shipping AI agents at startup speed, security usually gets bolted on right before an enterprise deal stalls. Join Google for Startups and Wiz engineers on Jan. 28 for a live teardown of a real AI app, from code commit to runtime defense.\n During the live demo, you’ll see how to:\n Map your full AI footprint, including rogue MCP servers and shadow agents, in minutes\n\n Catch anomalous runtime behavior and push prioritized, ready-to-review fixes as pull requests\n\n Automate SOC 2 and ISO 27001 checks to clear enterprise security reviews faster\n\n Register for the live session .\n\n AI IN SCIENCE\n 🔬  AI’s biggest science moments of 2026\n Image sources: Anthropic, Stanford Engineering, NASA/Tim Pyle\n\n The Rundown: AI spent 2026 moving from answering science questions to helping make discoveries, turning up hidden planets, a possible gene editor, and a promising cancer lead along the way.\n A few of the year’s biggest AI science moments:\n OpenAI’s GPT-5.2 helped show that a particle interaction textbooks had ruled out can actually happen under very specific conditions.\n\n Anthropic’s Claude agents found a CRISPR-like system in viruses that could become a new gene editor, then flagged 270 more leads to test.\n\n Stanford and Arc Institute researchers used AI to write full genomes for new viruses, and a mix of 16 that worked killed E. coli resistant to the natural version.\n\n Google DeepMind’s CellGemma picked drugs that helped an immune therapy kill lab-grown thyroid cancer cells it couldn’t clear on its own.\n\n Zuckerberg-backed Biohub released an open protein model it says tops AlphaFold 3, then helped rally $1.8B to teach AI to simulate human cells.\n\n The University of Warwick’s RAVEN AI confirmed 118 planets in NASA telescope data, including 31 that no one had spotted before.\n\n Why it matters: Google DeepMind’s Demis Hassabis told us in May that AI could one day help cure any disease, and this year gave that idea some early evidence. A lab dish is still a long way from a medicine cabinet, but AI is now handing scientists leads faster than they can test them, and that’s a very good problem to have.\n\n AI TRAINING\n 📝  Turn work notes into a year-end self-review with AI\n\n The Rundown: In this guide, you’ll have AI interview you for your year-end self-review. A teammate’s note can tell your manager more about your impact than a list of everything you shipped.\n Step-by-step:\n Paste your work notes into an approved AI chat, with a label on each one. Ask AI to sort them into your work, team actions, and results.\n\n Ask for a short draft that leads with what you did, names what the team did, and uses only the notes.\n\n Have AI check every claim against the notes, quote any risky phrases, and suggest wording you can support.\n\n Ask for a final version in four short sentences. Read it aloud and verify the dates and counts before you submit.\n\n Pro tip: Ask “Which sentence would a skeptical manager question, and what would they need to see?” Verify that sentence before you submit.\n\n PRESENTED BY BLOTATO\n 🍄  Turn Claude into a free AI video editor\n\n The Rundown: Blotato ContentSkills is an open-source toolkit that turns Claude, Codex, and AI agents into your personal content creation studio. Create and edit professional videos using plain English, right on your computer.\n Here’s what your AI agent can do:\n Turn raw clips into fully edited videos\n\n Add 1,000+ video effects, captions, and transitions\n\n Run locally without subscriptions or expensive credits\n\n Get the free GitHub repo .\n\n GOOGLE\n 🎄  A Christmas hack hits Google’s Gemini 4 models\n Image sources: Google / The Rundown\n\n The Rundown: Google just disclosed that a hacker broke into one of its test systems over Christmas and made off with Gemini 4 code, in what experts call the first AI theft a major Silicon Valley company has made public — with no word on whether the weights (the trained core of the AI) were taken too.\n The details:\n The hacker copied code for two Gemini 4 models, Carbon and Hydrogen, with Google tracing the break-in to an employee credential flaw.\n\n In a same-day SEC filing , Alphabet labeled the hack “material,” meaning serious enough that investors should know, a first for Google’s parent company.\n\n The hacker is still unidentified and the FBI isn’t commenting , but Google says it sees no sign its unreleased models or user data were reached.\n\n French rival Mistral announced a security incident of its own two days before Google did, though it’s unclear if the two cases are connected.\n\n Why it matters: The viral AI 2027 forecast had China stealing a top U.S. lab’s weights in Feb. 2027, and while we await word on the weights and culprit, the predicted timeline could be eerily close. If the weights were stolen, it’s a major deal — potentially letting the intruder run Gemini on their own servers, strip out safeguards, or even speed up a rival system.\n\n QUICK HITS\n\n HOW AI CHANGED OUR COMMUNITY’S YEAR\n ▸ A 74-year-old ran her church auction with AI\n Today’s story comes from reader Christine :\n “I will first say I’m 74 years old, only because some people think they are too old to use AI. I am the coordinator for our church auction.\n This year I used AI to help me learn a new (to me) auction website called Auctria. With a combination of questions and screenshots, AI helped me build our website, draft sponsorship requests, and manage catalogs, donations, tickets, bids, receipts and more.\n The night of the auction, I shared with the audience (mostly AI naysayers) that the evening would not have been possible without AI, and that’s the truth.”\n See more workflows on our Community Workflow Hub →\n\n---\n How did AI change your year in 2026? Share your story for a chance to be featured in The Rundown this holiday season.\n\n 🛠️ Trending AI Tools\n 👨‍💻  T3 Code - Free, open-source app for running all your coding agents together\n\n 🎙️ TinyASR - Telegram’s free transcription AI, small enough to run on phones\n\n 🧠  Ling-3.3-flash - Ant Group’s free-to-download model for text, images, and video\n\n 🔊  ChatGPT sound generation - Make sound effects, music, and speech on paid plans\n\n 📰  Everything else in AI today\n Checkout.com’s Chief Everything’s Going To Be Alright Officer offers perspective for when AI moves fast enough to make you question everything. Visit his office for calming data .*\n An anonymous GitHub user   posted 18M lines of code claiming to prove the grand Riemann hypothesis and a core part of math’s “grand unified theory,” with 5 of 8 checks by MIT’s Andrew Sutherland passed so far and none failed.\n Anthropic’s Addy Osmani   apologized for a hidden device check in Claude’s apps that led to major backlash, saying it “wasn’t okay at all” and promising tighter reviews before changes ship.\n Elon Musk, Sam Altman, Mark Zuckerberg, Dario Amodei, and Sundar Pichai   agreed to testify on AI safety before a House committee on Feb. 9, in one of the first hearings of the new Democratic-led Congress.\n Singapore   charged cloud provider Megaspeed over the alleged illegal transfer of 576 Nvidia-powered servers worth $162M, with its former exec Alice Huang tied to the scandal behind Jensen Huang’s brief exit as Nvidia CEO last month.\n *Sponsored Listing\n\n 🎓 Highlights: News, Guides & Events\n Read our last AI newsletter: AI’s year of math breakthroughs\n\n Read our last Tech newsletter: 7 tech stories that shaped 2026\n\n Read our last Robotics newsletter: BYD challenges Tesla’s robotaxi dream\n\n Today’s AI tool guide: Turn work notes into a year-end self-review with AI\n\n RSVP to our Jan. 13 workshop: Can Claude actually do my taxes?\n\n See you soon,\n Rowan, Zach, Shubham, Jennifer, and Nate — the humans behind The Rundown"
+    },
+    {
+      "source": "blog",
+      "name": "Tomasz Tunguz",
+      "title": "Shrink or Switch",
+      "url": "https://tomtunguz.com/base-rates-for-ndr-in-2027/",
+      "publishedAt": "2026-12-30T00:00:00.808Z",
+      "author": "",
+      "description": "Read on tomtunguz.com → If you’re a software company, expect to churn 12% of your revenue this year. If you’re an AI company, you should more…",
+      "content": "Read on tomtunguz.com →\n If you’re a software company, expect to churn 12% of your revenue this year. If you’re an AI company, you should more than double. These are the base rates for software. 1\n\n Two second-order conclusions follow from those numbers.\n\n First, if you are not in the AI business, you are expected to shrink. The implications for enterprise value are stark : a business contracting on its core every year will suffer sharp multiple compression, a dynamic already visible across public software markets. 2\n\n Second, a successful transition into AI can dramatically increase the value of a business. In other words, there is an AI imperative, & the retention data makes it unmistakable.\n\n Across $18b in approved procurement requests over the rolling 12 months ending Oct 31, 2026, AI climbed from 2.8% to 12.7% of software & IT spend. 1 Overall AI spend rose 4x while traditional software grew just 3%.\n\n Enterprise IT services are in near free fall as budgets compress into AI, falling by 36%. 3\n\n Blended industry benchmarks mask this divergence. Public software still reports a 107% median NDR, & private SaaS panels sit near 101% to 102%.\n\n Those blended medians fold rapid AI expansion together with flat or shrinking seat-based renewals. 4 , 5 , 6 Underneath the surface, Benchmarkit’s bottom quartile already slipped from 95% to 92% in a single year, moving straight toward Zip’s 88% conventional base rate. 5\n\n Where buyers are shrinking core software & services, they are adding AI vendors. The average enterprise now buys from 2.5 model & API providers, up from 1.6 a year ago, & models & APIs are the only AI category still growing. 1 Ramp sees the same pattern : 75% of first-time AI buyers start with Anthropic or OpenAI, & about 40% add the other within six months. 7\n\n In 2027, the easiest way to shrink is to stay a software company.\n\n---\n\n Zip Enterprise AI Index: AI spend rose 4x in 2026 (Dec 17, 2026) : $18b in approved procurement requests over rolling 12-month periods ending Oct 31, 2026. Companies spent $2.21 with returning AI vendors for every $1 a year earlier (221% effective NDR base rate) vs. $0.88 for conventional software (88% base rate, or 12 cents less per dollar).  ↩︎   ↩︎   ↩︎\n\n Refreshed Koyfin SaaS basket (Dec 28, 2026; n = 72 active core software companies : 24 AI, 48 Non-AI) built from the prior baseline in Are AI Companies Valued Differently Than Non-AI Companies? (May 2024) & How Markets Price AI Risk (Feb 2026). AI software trades at 8.55x median NTM EV/Sales vs. 3.63x for Non-AI (2.35x ratio, +4.92x spread ; 1Y total return +6.0% vs. -4.1% ; FY1E est. growth 23.2% vs. 11.8% ; LTM FCF EV yield 1.8% vs. 6.1%), compared with 10.90x vs. 4.20x (2.60x ratio) in May 2024. The refresh drops 20 rows from the 92-row export : 6 inactive/acquired listings ( BASE_I , CFLT_I , DAY_I , EB_I , TWOUQ_I , ZUO_I ), 3 ticker collisions ( MDLA , PLAN , ZEN ), 1 microcap with missing multiple ( HUCK ), 7 non-SaaS hardware/semis/consumer names ( MICRON01 , NVDA , AVGO , AAPL , AMZN , META , TSLA ), & 3 AI-lab/GPU-neocloud platforms ( ANT , CRWV , NBIS , tested in sensitivity : including them shifts AI median EV/Sales to 8.48x vs. 3.63x). Eleven active software tickers not in the 2024 baseline were added ( AI , FIG , FTNT , NTSK , ORCL , PANW , RBRK , S as AI ; FRSH , PCTY , TOST as Non-AI), & ticker renames ZI→GTM & BIGC→CMRC preserve their 2024 Non-AI labels. On the matched 60-ticker surviving panel alone, AI compressed from 11.35x to 7.17x vs. 4.75x to 3.78x for Non-AI (2.39x to 1.90x ratio), so year-over-year comparisons reflect both multiple compression & basket refresh. Active-ticker M&A status & AI disclosures were screened from Koyfin fields & repo baselines rather than live web search.  ↩︎\n\n InfotechLead (Dec 18, 2026) : citing Zip’s procurement index on AI’s 12.7% share of software & IT budgets, 3% traditional software growth, & 36% decline in enterprise IT services spend.  ↩︎\n\n Meritech Capital Median Net Dollar Retention (Sept 2026) : public software median NDR fell from a 118% peak in Q3 2022 to 107% in Q2 2026.  ↩︎\n\n Benchmarkit 2026 SaaS & AI Performance Benchmarks (June 2026) : 342 B2B SaaS & AI-native companies ; median NRR 102%, 25th percentile slipped from 95% to 92%, 75th percentile 110%.  ↩︎   ↩︎\n\n SaaS Retention & Efficiency Benchmarks (Dec 2026) & SaaS Capital Research Brief 32 : KeyBanc median NRR 102% (planning 101%) ; SaaS Capital median NRR 101% & median gross retention 91%.  ↩︎\n\n Ramp AI Index (Nov 2026), How to Budget for AI in 2027 (Dec 1, 2026), & Ramp Winter Q1 2026 Business Spending Report : 57.8% U.S. business AI adoption (+13.5 pts YoY), 83.6% 12-month AI logo retention (up from 51% in 2022), & 75% starting with Anthropic or OpenAI (about 40% adding the other within six months).  ↩︎"
+    }
+  ],
+  "podcasts": [],
+  "stats": {
+    "xBuilders": 4,
+    "totalTweets": 6,
+    "blogPosts": 3,
+    "podcastEpisodes": 0
+  }
+}

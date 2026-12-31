@@ -1,12 +1,5 @@
 {
   "seenTweets": {
-    "https://twitter.com/emollick/status/2133356225966248144": 1797474622773,
-    "https://twitter.com/emollick/status/2133244264406823139": 1797474622773,
-    "https://twitter.com/emollick/status/2133067577039741004": 1797474622773,
-    "https://twitter.com/YiTayML/status/2133341168184512675": 1797474622773,
-    "https://twitter.com/gdb/status/2133327061813186900": 1797474622773,
-    "https://twitter.com/demishassabis/status/2133243450736730354": 1797474622773,
-    "https://twitter.com/JeffDean/status/2133181605690683397": 1797474622773,
     "https://twitter.com/thsottiaux/status/2133642033437065443": 1797557484222,
     "https://twitter.com/emollick/status/2133641926641668201": 1797557484223,
     "https://twitter.com/emollick/status/2133607559999229958": 1797557484223,
@@ -124,20 +117,16 @@
     "https://twitter.com/emollick/status/2137840686011502977": 1798598728583,
     "https://twitter.com/_sholtodouglas/status/2138032335022850214": 1798598728583,
     "https://twitter.com/thsottiaux/status/2137980066672112019": 1798598728583,
-    "https://twitter.com/trq212/status/2137766204886409402": 1798598728583
+    "https://twitter.com/trq212/status/2137766204886409402": 1798598728583,
+    "https://twitter.com/YiTayML/status/2138429322663014555": 1798685335014,
+    "https://twitter.com/YiTayML/status/2138116533167825130": 1798685335015,
+    "https://twitter.com/gdb/status/2138374030289772571": 1798685335015,
+    "https://twitter.com/gdb/status/2138115213119631655": 1798685335015,
+    "https://twitter.com/JeffDean/status/2138302234031194208": 1798685335015,
+    "https://twitter.com/emollick/status/2138241201019277808": 1798685335015
   },
   "seenVideos": {},
   "seenArticles": {
-    "https://stratechery.com/2026/ai-computers": 1797474617673,
-    "https://simonwillison.net/2026/Dec/16/datasette-enrichments": 1797474622773,
-    "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends": 1797474622773,
-    "https://simonwillison.net/2026/Dec/16/sighting-420517649": 1797474622774,
-    "https://sebastianraschka.com/blog/2026/kimi-k3-1-pro-vs-deepseek-v4-1-flash.html": 1797474622774,
-    "https://sebastianraschka.com/blog/2026/cybersecurity-and-open-weight-llms.html": 1797474622774,
-    "https://therundownai.beehiiv.com/p/google-gives-music-its-own-nano-banana": 1797474622774,
-    "https://stratechery.com/2026/skydive-the-transition-period-claude-widgets": 1797474622774,
-    "https://tomtunguz.com/how-would-i-redesign-my-organization-today": 1797474622774,
-    "https://tomtunguz.com/state-of-ai-2026-office-hours": 1797474622774,
     "https://simonwillison.net/2026/Dec/18/gilad-edelman": 1797557484223,
     "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon": 1797557484224,
     "https://simonwillison.net/2026/Dec/17/datasette-paper": 1797557484224,
@@ -199,8 +188,11 @@
     "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective": 1798598728584,
     "https://www.dbreunig.com/2026/12/29/can-you-master-a-tool-you-can-t-understand.html": 1798598728584,
     "https://therundownai.beehiiv.com/p/ai-s-year-of-math-breakthroughs": 1798598728584,
-    "https://tomtunguz.com/top-10-posts-2026": 1798598728585
+    "https://tomtunguz.com/top-10-posts-2026": 1798598728585,
+    "https://simonwillison.net/2026/Dec/30/helen-toner": 1798685335015,
+    "https://therundownai.beehiiv.com/p/grading-our-2026-ai-predictions": 1798685335016,
+    "https://tomtunguz.com/base-rates-for-ndr-in-2027": 1798685335016
   },
-  "lastRunKey": "2026-12-30",
-  "lastRunAt": "2026-12-30T02:45:28.590Z"
+  "lastRunKey": "2026-12-31",
+  "lastRunAt": "2026-12-31T02:48:55.025Z"
 }
