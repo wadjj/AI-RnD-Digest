@@ -1,0 +1,233 @@
+{
+  "generatedAt": "2027-01-01T02:48:28.608Z",
+  "runKey": "2027-01-01",
+  "source": {
+    "provider": "folo",
+    "listId": "1146999533868023808",
+    "listTitle": "AITrendPush Sources"
+  },
+  "lookbackHours": {
+    "x": 24,
+    "blogs": 72,
+    "podcasts": 336
+  },
+  "x": [
+    {
+      "source": "x",
+      "name": "Tibo",
+      "handle": "thsottiaux",
+      "bio": "Codex & ChatGPT @OpenAI",
+      "tweets": [
+        {
+          "id": "https://twitter.com/thsottiaux/status/2138805081932001443",
+          "text": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style.\n---\n Tibo: 5pm PST\n\nLink: https://x.com/thsottiaux/status/2138759663550452084",
+          "createdAt": "2027-01-01T01:10:43.567Z",
+          "url": "https://x.com/thsottiaux/status/2138805081932001443",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/thsottiaux/status/2138759663550452084\nTibo: 5pm PST\n\n Link: https://x.com/thsottiaux/status/2138759663550452084"
+        },
+        {
+          "id": "https://twitter.com/thsottiaux/status/2138759663550452084",
+          "text": "5pm PST",
+          "createdAt": "2026-12-31T22:10:14.400Z",
+          "url": "https://x.com/thsottiaux/status/2138759663550452084",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        },
+        {
+          "id": "https://twitter.com/thsottiaux/status/2138705110570336332",
+          "text": "On https://github.com/openai/codex/issues/71902\n\nFirst, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the client sends us. We’ve confirmed that this was respected here as well.\n\nNow, about the Git diffs. I just went through the code with the team. In June, we shipped a bug in the Codex app that caused it to send local code changes after a turn to our servers even when analytics was turned off. The code that handles Git diffs after a turn took a different path from the rest of our analytics and missed the relevant checks. The data reaches the servers, after which it goes unused. Overall, that’s a pretty unfortunate mistake and isn’t what you would expect to happen.\n\nWe’ve disabled the feature and deployed a server-side change to discard these events. We’re also refactoring how we handle these settings so individual features can’t accidentally bypass them.\n\nAs part of this, we’ll do an audit to see if we’ve missed anything else and will follow-up with publication of the list of analytics that is intended to be collected when the settings is on. Our intent here is that you can disable all data collection outside of what’s strictly necessary for the normal functioning of the agent.",
+          "createdAt": "2026-12-31T18:33:28.656Z",
+          "url": "https://x.com/thsottiaux/status/2138705110570336332",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Ethan Mollick",
+      "handle": "emollick",
+      "bio": "Professor @Wharton studying AI. New book, Co-Existence, is out now: https://t.co/hsDYf1xU9K My Substack: https://t.co/UIBhxu4bgq",
+      "tweets": [
+        {
+          "id": "https://twitter.com/emollick/status/2138769285958815929",
+          "text": "This is the most obvious jagged frontier of current AI systems. They are bad at meaningful long-form writing, original plotting, well-rounded characters that are differentiated from each other, decent story arcs & doing non-trite themes.\n\nSolving all these would be a big deal.\n---\n Noam Brown: 9 years ago, during a Reddit AMA, someone asked me what I thought AI wouldn't be able to do within 10 years. I said writing a prize-winning original, thought-provoking novel.\n\nA lot has happened in those 9 years. GPT-1 was created, LLMs solved Millennium Prize Problems, and yet these models still can't write such a novel entirely on their own.\n\nBut with one year left, I'm going to bet against my past self. My 2027 prediction is that by the end of the year, LLMs will be able to write original, thought-provoking, full-length novels entirely on their own that are good enough to win major literary prizes.\n\n(Whether a prize committee would actually give an award to such an AI is a separate question.)\n\nhttps://www.reddit.com/r/MachineLearning/comments/7jn12v/comment/dr8ptn6/\n\nLink: https://x.com/polynoamial/status/2138761582499000813",
+          "createdAt": "2026-12-31T22:48:28.925Z",
+          "url": "https://x.com/emollick/status/2138769285958815929",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/polynoamial/status/2138761582499000813\nNoam Brown: 9 years ago, during a Reddit AMA, someone asked me what I thought AI wouldn't be able to do within 10 years. I said writing a prize-winning original, thought-provoking novel.\n\nA lot has happened in those 9 years. GPT-1 was created, LLMs solved Millennium Prize Problems, and yet these models still can't write such a novel entirely on their own.\n\nBut with one year left, I'm going to bet against my past self. My 2027 prediction is that by the end of the year, LLMs will be able to write original, thought-provoking, full-length novels entirely on their own that are good enough to win major literary prizes.\n\n(Whether a prize committee would actually give an award to such an AI is a separate question.)\n\nhttps://www.reddit.com/r/MachineLearning/comments/7jn12v/comment/dr8ptn6/\n\n Link: https://x.com/polynoamial/status/2138761582499000813"
+        },
+        {
+          "id": "https://twitter.com/emollick/status/2138679786939547915",
+          "text": "In previous industrial revolutions, governments undertook massive public investment projects to realize the potential of new technologies. In the US: transcontinental railroads, land-grant universities, agricultural extension services, rural electrification…\n\nGiven the current state of AI, this seems like the moment for similarly ambitious national projects in robotics, health-care assistance, re-industrialization, drug discovery, universal tutoring, etc.\n\nThe focus on regulation of capability & misuse of AI mitigates risk. But we need to do more to ensure public benefit from AI.",
+          "createdAt": "2026-12-31T16:52:50.983Z",
+          "url": "https://x.com/emollick/status/2138679786939547915",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        },
+        {
+          "id": "https://twitter.com/emollick/status/2138628870614253786",
+          "text": "It is interesting how different DeepMind is in its public approaches to issues of alignment, AI consciousness, etc than Anthropic and OpenAI. i think you can see the difference in the models as well.",
+          "createdAt": "2026-12-31T13:30:31.648Z",
+          "url": "https://x.com/emollick/status/2138628870614253786",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Noam Brown",
+      "handle": "polynoamial",
+      "bio": "Researching reasoning @OpenAI | Co-created Libratus/Pluribus superhuman poker AIs, CICERO Diplomacy AI, and OpenAI o-series 🍓 reasoning models",
+      "tweets": [
+        {
+          "id": "https://twitter.com/polynoamial/status/2138761582499000813",
+          "text": "9 years ago, during a Reddit AMA, someone asked me what I thought AI wouldn't be able to do within 10 years. I said writing a prize-winning original, thought-provoking novel.\n\nA lot has happened in those 9 years. GPT-1 was created, LLMs solved Millennium Prize Problems, and yet these models still can't write such a novel entirely on their own.\n\nBut with one year left, I'm going to bet against my past self. My 2027 prediction is that by the end of the year, LLMs will be able to write original, thought-provoking, full-length novels entirely on their own that are good enough to win major literary prizes.\n\n(Whether a prize committee would actually give an award to such an AI is a separate question.)\n\nhttps://www.reddit.com/r/MachineLearning/comments/7jn12v/comment/dr8ptn6/",
+          "createdAt": "2026-12-31T22:17:52.773Z",
+          "url": "https://x.com/polynoamial/status/2138761582499000813",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Yi Tay",
+      "handle": "YiTayML",
+      "bio": "research scientist @googledeepmind ✨♊",
+      "tweets": [
+        {
+          "id": "https://twitter.com/YiTayML/status/2138665190811918431",
+          "text": "A year ago, I was working as a solo IC and was laying the ground work for starting the Gemini/DeepMind team in SG. Looking back twelve months later, my life basically took a 180-degree flip. Here's my 2026 reflections on how I went from lone IC to having a full fledged team on this sunny island this year. 😇\n\nA few things from my 2026 recursive self introspection :\n\n1. Going from IC to manager wasn't the happiness tax I expected. IC time and people time didn't really conflict — having a crew you work, travel, and play with actually unlocked a new energy type. 😊\n\n2. 2019–2025 felt similar-ish. Jan to Dec 2026 felt like a different era. Coding agents collapsed the infra barrier (good news since I'm not an infra person) and shifted leverage hard toward human taste. Work is addictive now as I now catch myself checking experiments and chatting with my agents on my Pixel Fold in amusement park queues lol.\n\n3. Enjoyment is the real endgame 😇. Quoc once gave me great advice: \"be a rock, Yi\" (high defense stat). In 2026 I realized the other RPG build is HP recovery — if you heal faster than damage comes in, you're unbeatable. That's why my team is literally named AGI Cafe RUE (\"are you enjoying\").\n\n4. Adversaries and constraints quietly level you up. You can't get better at badminton without strong opponents, and your Pokemon can't level up without battling. (Still not an excuse to annoy me though.)\n\n2026 was quieter on the outside than IMO gold in 2025, yet easily the richest, densest, and best year of my career. I think I also did one of the best work of my career this year.\n\nFull post in the reply below. 👇",
+          "createdAt": "2026-12-31T15:54:50.154Z",
+          "url": "https://x.com/YiTayML/status/2138665190811918431",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Greg Brockman",
+      "handle": "gdb",
+      "bio": "President & Co-Founder @OpenAI",
+      "tweets": [
+        {
+          "id": "https://twitter.com/gdb/status/2138580643252744533",
+          "text": "Astra for creating a new kind of game:\n---\n Justin Ankrom: I built a game where time only moves wherever I shine my flashlight\n\nBuilt with Astra 6.3. It built its own game engine and physics engine from scratch in C++, with procedurally generated water particles, GPU-based fluid simulations supporting up to 10 million water particles, volumetric fire simulated across over a million cells, custom rigid body dynamics, foliage motion, sand deformation and a custom rendering pipeline with hardware-accelerated ray tracing, HDR lighting, reflections and refraction\n\nMy favorite part is the local time simulation. Time is simulated independently across different parts of the world, down to individual water droplets and tiny pockets of fire. 120 times a second, the engine calculates how much light reaches each one and determines how fast time moves for it\n\nVERY impressed by how well the physics simulation turned out\n\nLink: https://x.com/jankrom123/status/2138474705061310571",
+          "createdAt": "2026-12-31T10:18:52.116Z",
+          "url": "https://x.com/gdb/status/2138580643252744533",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/jankrom123/status/2138474705061310571\nJustin Ankrom: I built a game where time only moves wherever I shine my flashlight\n\nBuilt with Astra 6.3. It built its own game engine and physics engine from scratch in C++, with procedurally generated water particles, GPU-based fluid simulations supporting up to 10 million water particles, volumetric fire simulated across over a million cells, custom rigid body dynamics, foliage motion, sand deformation and a custom rendering pipeline with hardware-accelerated ray tracing, HDR lighting, reflections and refraction\n\nMy favorite part is the local time simulation. Time is simulated independently across different parts of the world, down to individual water droplets and tiny pockets of fire. 120 times a second, the engine calculates how much light reaches each one and determines how fast time moves for it\n\nVERY impressed by how well the physics simulation turned out\n\n Link: https://x.com/jankrom123/status/2138474705061310571"
+        }
+      ]
+    }
+  ],
+  "blogs": [
+    {
+      "source": "blog",
+      "name": "Simon Willison's Weblog",
+      "title": "Quoting Ben Collins",
+      "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+      "publishedAt": "2027-01-01T01:39:12.126Z",
+      "author": "",
+      "description": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me…",
+      "content": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day.\n\n A lot of people assume people making stuff are constantly getting drowned in compliments. It's actually a pretty negative world out there recently! You could really convince somebody to keep going. Compliments are free, give them away liberally.\n\n — Ben Collins\n\n Tags: ben-collins"
+    },
+    {
+      "source": "blog",
+      "name": "Simon Willison's Weblog",
+      "title": "unkernel",
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "publishedAt": "2026-12-31T23:47:39.943Z",
+      "author": "",
+      "description": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa, who has serious…",
+      "content": "unkernel\n\nunkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS .\n\n I've previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls are handled directly by the kernel running as native WASM.\n\n The project launched in November but is already attracting a flurry of activity.\n\n It works great in a browser, but I'm also excited about its potential application as a robust sandbox for server-side code.\n\n unkernel-rs offers a Rust and Python package for running Linux 7.x micro-VMs, using Wasmtime as the WebAssembly engine.\n\n Here's a uv one-liner to try that out:\n\n uv run --with unkernel-rs python -c '\nimport unkernel_rs\nprint(unkernel_rs.Vm().shell(\"uname -a\").stdout_text)'\n\n I get this output:\n\n Linux unkernel 7.3.4+ #603f80190af8 SMP Mon Nov 30 11:42:45 UTC 2026 aarch64 Linux\n\n I came across unkernel while digging into computerplease by Steve Faulkner, which uses unkernel to run extremely cheap full Linux machines inside Cloudflare's Durable Objects.\n\n Tags: javascript , linux , python , sandboxing , rust , cloudflare , webassembly , uv"
+    },
+    {
+      "source": "blog",
+      "name": "Simon Willison's Weblog",
+      "title": "Grok 5 and River-1-Base",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "publishedAt": "2026-12-31T23:33:36.363Z",
+      "author": "",
+      "description": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI…",
+      "content": "It's the last day of 2026 and two separate labs are rushing out one last model.\n\n SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 .\n\n Their internal benchmarks rank it highly:\n\n On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models.\n\n Artificial Analysis score it equal to Gemini 4 Neon , just behind OpenAI and Anthropic's best models. Their score of 60 is 25 points higher than SpaceX's previous strongest model, Grok 4.7.\n\n The SpaceXSI announcement has more details than we usually get from a closed frontier lab:\n\n Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens. [...]\n\n Grok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days. [...]\n\n They even talked about their power usage during training:\n\n We also substantially improved hardware utilization during training. Each GB300 NVL72 rack is rated for 136 kilowatts of power. Our goal is to run the hardware as close to its rated maximum as possible. During Grok 5’s training, the median rack ran at 86% of its rated power and our next model is already running at 91%.\n\n The model is currently in a closed beta, and I've not been able to access it myself.\n\n And River-1-Base from a former-xAI co-founder\n\n In related news, also releasing today is River-1-Base from newcomer River. River's CEO and co-founder is Igor Babuschkin , who previously co-founded xAI.\n\n River-1-Base is a \"2.66T-parameter open-weight model (52.8B active, 1M context)\":\n\n Built end-to-end by a team of 4 in ~60 days on NVIDIA GB300 GPUs [...]\n\n the entire run consumed roughly 1.38M GB300 GPU-hours, or ~$7.5M all-in at an example $5.45/hr market rate (~$6M at steady-state speed)\n\n 2.66T parameters works out as 5.32 TB on Hugging Face, where it's released under an open weight license that requires that any downstream model clearly carry “River” in its name.\n\n I haven't tried River-1 yet either - I'm waiting for it to show up on OpenRouter, ideally as an instruct-tuned variant.\n\n It's refreshing to finish the year with some transparency about model training compute, from both a proprietary and an open weight lab.\n\n Tags: ai , generative-ai , llms , training-data , grok , llm-release , xai"
+    },
+    {
+      "source": "blog",
+      "name": "Ahead of AI",
+      "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+      "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+      "publishedAt": "2026-12-31T12:06:14.954Z",
+      "author": "Sebastian Raschka, PhD",
+      "description": "I kept saying this in previous years, but this year has been a(nother) truly special one when it comes to LLM progress. As it is my yearly…",
+      "content": "I kept saying this in previous years, but this year has been a(nother) truly special one when it comes to LLM progress. As it is my yearly tradition at the end of the year, in this article, I am analyzing the major developments this year and discussing what we can expect next.\n I could probably write a whole book about what happened in 2026. So, for this year’s follow-up to The State of LLMs 2025 , I thought I’d focus mostly on the following topics:\n Open-weight LLMs in 2026\n\n What changed in LLM architectures?\n\n Training the next LLM\n\n The return of text classifiers as decision models\n\n Looking back at 2026 and ahead to 2027\n\n Let’s start with the open-weight model releases this year.\n 1. Open-weight LLMs in 2026\n This year, I counted 98 major open-weight LLM releases. As you can see in Figure 1, December was the busiest month. I based the count on my LLM Architecture Gallery , which I started earlier this year in March 2026 as a place to collect and compare interesting information for all kinds of analyses.\n\n Figure 1. Open-weight LLM releases in my gallery through December 27, 2026.\n In my aforementioned LLM Architecture Gallery , I focus mostly on the “noteworthy” architecture releases, but it is of course not a complete list of all minor and less well-known LLMs.\n Now, what counts as a release? For example, I counted Qwen3.5 and Qwen3.6 separately. If the gallery lists several sizes of the same version, I counted it once and used the earliest release date. So, Qwen3.6-27B and Qwen3.6-35B-A3B count as one release.\n I also grouped variants of the same version that came out together. For example, Mistral released Mistral 5 Flash and Mistral 5 Nano on December 17, so I counted Mistral 5 once.\n However, with DeepSeek-V4.1-Flash, I counted the October 17 and December 14 releases separately, even though the architecture didn’t change . That’s because I also wanted to factor in improvements that come from changes to how we train these LLMs. After all, we can improve an LLM quite a bit through post-training alone.\n How does this compare to 2025? This is a bit tricky to answer since I only started working on the gallery in earnest in 2026. Sure, it also contains several architectures from 2025 that I drew for my articles back then, but I wasn’t nearly as diligent about covering all the major releases as I was this year.\n My impression, though, is that we’ve seen many more open-weight LLM releases this year than last year. We’ve also seen some interesting additions to the open-weight landscape, including Inkling from Thinking Machines Lab, Laguna XS.2 from Poolside, and Ergo from Amazon.\n Next year, I should be able to give you a much more meaningful comparison between 2026 and 2027.\n Anyways, Figure 1 above and Figure 2 below are just meant to give you an overview of this year’s releases, and you can check them out in detail in the gallery filtered by 2026. In the following sections, I’ll discuss some of the more interesting things we can learn from them.\n\n Figure 2. One architecture diagram for each release in Figure 1. Based on figures from my LLM Architecture Gallery .\n 1.1 Three camps of open-weight LLMs\n How far behind GPT/Claude/Gemini are the best open-weight LLMs? I’ll answer this in the next section, but before I do so, I wanted to outline my three main camps of open-weight LLMs. That is, the different use-cases for open-weight LLMs, since the “most capable” or “strongest” open-weight LLM is not always the go-to for every task, as I try to outline in Figure 3 below.\n\n Figure 3. I ran Muse Glimmer 1.5 at 4 bits on my DGX Spark . The other numbers come from Artificial Analysis .\n So, when we talk about suitable LLMs, there are three main use cases, as I outlined in the figure above. Let’s briefly go through them one by one.\n 1. LLMs that run on local hardware. One thing I like about running coding agents locally is that they work independently of the internet connection and provider, and I don’t have to send any of my code to someone else’s server.\n Another big advantage is, which I think is particularly useful for most automated workflows, that we as users get to decide when to update the underlying LLM. For instance, if we spend several weeks testing and optimizing a particular workflow, it would be a bummer if the provider decides to retire or replace the LLM. Sure, usually newer LLMs are better, and this would be an upgrade, I’d like to test a new LLM on it before switching over. Also, if the old LLM happens to work better for my particular use case, I could also just keep using it indefinitely.\n Now, suppose I can just barely fit the LLM into the GPU memory of my workstation or laptop. How useful is it actually in practice and how much of my code can I actually feed it? The longer the input, the more memory we typically need for the KV cache. I’ll get back to this in Section 2.1 when discussing some of the architecture innovations this year.\n 2. LLMs that are inexpensive to use via an API. Running models locally on our own hardware is great, but keep in mind that if we use an LLM locally, it’s harder to multitask and run multiple models at the same time due to hardware constraints. For example, let’s say I want 3 coding agents to review 3 different pull requests in parallel. Or I want to have a small swarm where all 3 work on the same bug to speed it up.\n This is a case where we may want to switch to an inference provider that hosts the LLM in the cloud and that we can query via API.\n And if we’re already using an API, we could also consider bigger, better LLMs that wouldn’t run on our own hardware. Here, I’d be interested in an open-weight LLM that comes close to the best proprietary LLMs but runs ideally at a fraction of the cost.\n Now, if I’m going to use an API anyway, why do I care whether I use a proprietary or an open-weight LLM? For one, if the provider discontinues my favorite LLM, I can still run that particular version myself or use another provider that offers it, or I can host it myself (e.g., renting a server). More on this in Section 5.1. (Of course, I also use proprietary LLMs, but since this section is about open-weight LLMs, I’m outlining the different use cases.)\n 3. LLMs that compete with the best proprietary LLMs on particularly hard problems. In an ideal world, we could use the best LLM for every task. But in practice, this would be slow and expensive. Even though some of the most capable open-weight LLMs are expensive to run, there are certain use cases where that’s okay (e.g., discovering bugs in your codebase, running cybersecurity audits, working on scientific discoveries, and so on).\n I guess that far fewer people are willing to pay for LLMs in this third camp regularly, and many already use GPT/Claude/Gemini. Still, it’s good to have this option since proprietary LLMs can be somewhat restrictive in certain domains, as mentioned above.\n 1.2 The open-weight gap\n Earlier this year, I wrote a short blog post titled How Far Behind Are Open-Weight Models?\n I’ve recently turned the plot from that post into an interactive tracker in my LLM Architecture Gallery, which you can see in Figure 4 below.\n\n Figure 4. How long after Claude Fable 5.1 could we download Kimi K3.1 Pro’s weights? Try it with another LLM .\n So, how are the 64 days next to Kimi K3.1 Pro in the upper right of the plot calculated?\n Kimi scored 336.8 on the Artificial Analysis Progress Index v1 , the highest score among the open-weight LLMs I tracked. I then went back through the proprietary LLM releases to see when we could first use an LLM that scored at least as well. That was Claude Fable 5.1 on September 1.\n By December 23, when I was writing this here, another 49 days had gone by since Kimi’s weights came out. And since Kimi was still the highest-scoring open-weight LLM in my tracker , we could say that the gap had grown to 64 + 49 = 113 days, or a little less than 4 months.\n 1.3 What about less expensive LLMs?\n Now, let’s consider the slightly weaker but much more efficient DeepSeek V4.1 Flash 1214 refresh for the open-weight gap. Its Progress Index v1 score was 332.9, only about 4 points below Kimi’s. But this time we can go all the way back to July 24, when Claude Opus 5 came out. (That’s 143 days before DeepSeek released the weights on December 14. If we use December 23 as the cutoff for both LLMs, we get 152 days for DeepSeek and 113 days for Kimi.)\n Well, if I wanted to run several coding agents in parallel, I’d also look at the Coding Agent Index . Here, DeepSeek and Kimi both scored 49 after rounding, using their respective coding agents. As we saw in Figure 3, the average cost per task was $0.43 for DeepSeek versus $2.94 for Kimi.\n So, how many coding tasks could I give DeepSeek for the price of a single Kimi task? The answer is “about 6 tasks” as illustrated in the figure below.\n\n Figure 5. For the cost of one Kimi task, I could run six DeepSeek tasks. I used the average costs from Artificial Analysis .\n 1.4 What can we run on a laptop?\n So, how long do we have to wait, on average until we can run an LLM as capable as today’s Claude Opus models on our laptop or workstation ?\n Figure 6 below shows how Epoch AI arrived at “11 months.”\n\n Figure 6. How much later does the orange line reach the same score as the teal line? I added the dashed guides and labels. Source: Avery Yen, Epoch AI ( CC BY 4.0 ).\n As shown in the figure above, Epoch AI researchers found an average gap of about 11 months for local and frontier models. Now, have a look at the lower dashed line in Figure 6. GPT-5 came out on August 7, 2025, and Qwen3.8 27B came out a year and a week later, on August 14, 2026. Their scores on the Epoch Capabilities Index were 150.0 and 150.7, respectively.\n Coincidentally, the two LLMs on the upper dashed line also came out exactly 372 days apart, that is, about 12.2 months (the reported 11 months is the average).\n Note that both open-weight models mentioned above (Qwen3.8 27B and Muse Glimmer 1.5) can run on a MacBook Pro with 48 GB of memory.\n 1.5 Open-weight gap conclusion\n Based on the previous plots, I’d say the best open-weight LLMs (like Kimi K3.1 Pro) are somewhere around 3-6 months behind the proprietary ones on average (4 months when it comes to the Progress Index v1 in Figure 4 to be precise).\n My hunch is that the difference between the LLMs OpenAI and Anthropic use internally and the ones they make available to us is larger than it is for most labs that release open weights. If that’s the case, the gap between the labs could be larger than the release dates suggest, though. How much larger? I have no idea, but my best guess is somewhere between 6 and 9 months.\n So, what do I expect for 2027? My guess is that the gap we can track via the Artificial Analysis Progress Index will stay roughly the same, i.e., 3 to 6 months, given that both proprietary and open-weight LLMs seem to be improving at roughly the same pace. Of course, there will be some fluctuations due to release timings, but I don’t see a particularly compelling reason to expect the gap to widen or narrow substantially in 2027.\n 2. What changed in LLM architectures?\n Let’s get to one of my favorite topics, LLM architectures. Of course, all major architectures are still derived from the original GPT architecture, which is in turn derived from the original Attention Is All You Need transformer. That’s why I still recommend starting with GPT/GPT-2 when learning about LLM architectures.\n Anyways, what’s new? Most developments are about squeezing more efficiency out of existing architectures. It’s a bit paradoxical, but the simpler the architecture the more inefficient the architecture, as I tried to capture in the comparison in Figure 7 below with respect to KV cache sizes.\n\n Figure 7. How much does the KV cache grow per token in GPT-2 XL and GLM-5.4 at bfloat16 precision?\n The following paragraphs and subsections will dissect the architecture changes in a bit more detail. For instance, one of the b..."
+    },
+    {
+      "source": "blog",
+      "name": "The Rundown AI",
+      "title": "The Rundown's 2026 year in review",
+      "url": "https://therundownai.beehiiv.com/p/the-rundown-s-2026-year-in-review",
+      "publishedAt": "2026-12-31T11:00:00.131Z",
+      "author": "Zach Mink",
+      "description": "Read Online | Sign Up | Advertise Good morning, {{ first_name | AI enthusiasts }}, and welcome to our 5,882 new readers. We’ve spent all week…",
+      "content": "Read Online | Sign Up | Advertise\n\n Good morning, {{ first_name | AI enthusiasts }}, and welcome to our 5,882 new readers. We’ve spent all week looking back at AI’s unrelenting year of news and advances. For our last send of 2026, we’re turning the camera around, both on us and on you.\n Thank you to the millions in our community who read, built, and shared with us all year, helping us build The Rundown into what it is today. We’ll see you in 2027!\n\n---\n In today’s AI rundown:\n The Rundown’s 2026 year in review\n\n Nate’s Notebook: When AI says “I’m done”\n\n Run a whole project with AI\n\n Our readers’ top AI workflows of 2026\n\n LATEST DEVELOPMENTS\n\n THE RUNDOWN YEAR IN REVIEW\n 🎉  The Rundown’s 2026 year in review\n\n The Rundown: 2026 was another huge year for The Rundown. We sat down with some of the biggest names in AI, rebuilt our education platform, and launched a new home for our community AI workflows.\n Our 2026 year in review:\n Surpassed 3.5M active readers across newsletters (with an over 55% open rate!)\n\n Interviewed Google CEO Sundar Pichai , Google DeepMind co-founder Demis Hassabis , and Canva co-founder Cameron Adams\n\n Introduced two new weekly columns with Rowan’s Corner and Nate’s Notebook\n\n Took our first-ever strategic investment from Electrify to accelerate our expansion into new content formats\n\n Launched our free Community AI Workflow Hub to highlight reader AI workflows every day through our Community Workflow section in our newsletter\n\n Held our first-ever team retreat in Lisbon. Three and a half years in, I finally met half the team in person. One teammate travelled 27 hours to get there!\n\n A look into 2027: Some of you told us you’ve been putting The Rundown into NotebookLM so you can listen to the newsletter instead of reading. We’re working on saving you that step very soon 👀\n — Rowan\n\n TOGETHER WITH SLACK FROM SALESFORCE\n 🤖  Most AI adoption is stuck at 5%\n\n The Rundown: Most companies have AI. Most employees have access, but they’re barely tapping its potential. Slackbot is the on-ramp. It already lives where your team communicates and decides, so there’s no new tool to learn and no change-management rollout required.\n This guide covers:\n 10 ways you can use Slackbot, from personalized daily briefings to Salesforce actions\n\n How to complete cross-tool tasks without leaving Slack\n\n Why adoption sticks when AI meets people in their existing workflow\n\n Get the guide .\n\n NATE’S NOTEBOOK\n ✅  Nate’s Notebook: When AI says “I’m done”\n\n The Rundown:   Each week, Rundown AI educator Nate Grahek breaks down what he’s seeing while teaching real teams to use AI.\n Nate: A couple months ago, I wrote about slop grenades : you have AI crank out a 15-page report and ruin somebody else’s afternoon. What I failed to mention is how easy it is to throw one at yourself. “Holy crap, look at all the work it just did for me.” Then: “Oh crap. Now I have to read all of this.”\n I’m starting to understand why so many really talented people have absolutely no interest in going into management. You spend all that time explaining what good looks like, and the minute somebody says “I’m done,” it’s your turn to get back to work.\n So before you hand AI a job in 2027, ask yourself, “How expensive is this going to be to evaluate?” Say your company rolls out mobile invoicing and wants to call everybody who asked for it. AI flags 80 of your 10,000 sales call transcripts. Are you going to read the other 9,920 to see who it missed?\n If you’re a fellow nerd with time to tinker over the long weekend, try this. Pick 100 calls your team’s reviewed, including tricky ones like the contractor who never said “mobile invoicing” but asked, “Can I bill a customer from my phone while I’m still in the truck?” Record a yes or no for each. That’s your answer key. Give six models the same transcripts, keep the key to yourself, and have a spreadsheet check all 600 answers.\n That’s an eval. No guarantees on call 101, but now you can tweak one sentence in your prompt, run it again, and see if you caught the guy in the truck. My favorite part? You don’t have to reread the other 99 transcripts to find out what you screwed up.\n\n AI TRAINING\n 📋 Run a whole project with AI\n\n The Rundown: In this guide, you’ll use AI to run a project from your boss’s first message to the final day. In the example, the venue cancels three weeks out, and AI lays out three ways to keep the date.\n Step-by-step:\n Paste in your boss’s message and ask AI to interview you, then write a one-page brief. Get your boss’s approval.\n\n Ask for every task, its owner, how many days it takes, and what it waits for. Count back from your deadline in a spreadsheet.\n\n Every Friday, paste in the plan and what you’ve heard. Ask what to change and for a short update to your boss.\n\n When something slips, ask for three ways to keep the deadline and what each one costs. Choose one yourself.\n\n Pro tip: Paste the newest plan into every chat. AI only knows the copy it can see.\n\n PRESENTED BY VANTA\n 👨‍⚖️ Who’s governing your AI agents?\n\n The Rundown: AI is already running across your company, but who’s governing it? Most orgs average 79 AI agents per employee, but few leaders can name where their governance program falls short. Vanta’s free assessment shows you in 10 minutes.\n Here’s how it works:\n Answer questions across 30 practices and five domains to see where you stand\n\n Get a maturity score plus tailored recommendations for what to tackle first\n\n See how you align with ISO 42001, the EU AI Act, and NIST’s AI RMF\n\n Take the assessment .\n\n COMMUNITY WORKFLOWS\n 🏆️  Our readers’ top AI workflows of 2026\n\n The Rundown: Since our Community Workflow Hub opened in July, readers have been sharing some absolutely amazing stories on how they are using AI across both work and personal lives.\n Here are a few of 2026’s top-voted reader posts that you can try in 2027:\n The job scout: Michael Ebner’s ChatGPT Work setup searches the big job boards Monday through Thursday, scores each opening, and emails over a tailored resume for the best one.\n\n The course builder: Charles Clogston built an AI skill that turns any topic into a self-paced course with lessons, YouTube videos, and quizzes.\n\n The QuickBooks swap: Michael Saif dropped a $38/mo subscription for a tracker Claude built, which sorts bank and card statements into a budget.\n\n The voice log: Alex Smirnov says “Hey Siri, log,” talks through the day about mood, energy, and activity level, and Gemini files notes in a Google Sheet.\n\n The Starfleet crew: Joao Silva has six Star Trek-themed agents running a home network. Spock hands out the jobs, and the AI model costs a few cents a month.\n\n The photo sorter: Alastair Cross’s dad scanned hundreds of photos for a book for Mom’s 80th birthday, and ChatGPT built a tool to crop and straighten them.\n\n Want to see more? Visit the Community Workflow Hub and browse reader submissions or share your own story.\n\n QUICK HITS\n\n HOW AI CHANGED OUR COMMUNITY’S YEAR\n ▸ Suzanne used AI to recover from a broken leg abroad\n Today’s story comes from reader Suzanne :\n “I broke my leg in another country in October, so I used AI to translate and understand medical details, communicate with staff, and create dashboards to track my medication and physio exercises.\n Making an interactive dashboard and creating a widget that lives on my phone now takes a couple of minutes, and it makes me feel much more in control of the recovery.”\n See more workflows on our Community Workflow Hub →\n\n---\n How did AI change your year in 2026? Share your story for a chance to be featured in The Rundown.\n\n 🛠️ Trending AI Tools\n 🖼️ Qwen-Image-3.5 - Alibaba’s new image editing model that stays consistent across 100+ changes\n\n 🎬 MAGI-2.5 - Sand AI’s new video model that also edits and extends clips\n\n 🎥   Muse Video 2 - Meta’s creative model for 30-second videos\n\n 🪂  Skydive - OpenAI’s ChatGPT mode that runs your Mac as you talk\n\n 📰  Everything else in AI today\n SpaceX engineers reportedly spent over a year using Claude to help train Grok, according to the New York Times, with Elon Musk calling the amount “microscopic” and saying he paused access himself during a dispute with Anthropic.\n The National Institutes of Health   pledged to send suspected research fraud to a federal watchdog and claw back grant money in proven cases, after AI scans of about 9M papers found over 700 with numbers that look computer-generated.\n Meta AI chief Alexandr Wang   apologized for his “totally dumb and wrong” wording after a leaked recording from a private event had him saying “humans are so stupid” and that AI will start better companies than they can.\n Seven current and former OpenAI, Anthropic, and Meta researchers   gave sworn statements in the four-state AI lawsuit, alleging the labs let safety standards slip to speed progress, which OAI and Anthropic dispute.\n OpenAI hardware VP Richard Ho   said the company could someday run its own chip factory, telling Semafor OpenAI is also open to teaming up with rivals like Google on new hardware designs.\n\n 🎓 Highlights: News, Guides & Events\n Read our last AI newsletter: Grading our 2026 AI predictions\n\n Read our last Tech newsletter: 7 tech stories that shaped 2026\n\n Read our last Robotics newsletter: BYD challenges Tesla’s robotaxi dream\n\n Today’s AI tool guide: Run a whole project with AI\n\n RSVP to our Jan. 13 workshop: Can Claude actually do my taxes?\n\n See you soon,\n Rowan, Zach, Jennifer, Shubham, and Nate — the humans behind The Rundown"
+    },
+    {
+      "source": "blog",
+      "name": "Tomasz Tunguz",
+      "title": "My Favorite Books of 2026",
+      "url": "https://tomtunguz.com/top-10-books-2026/",
+      "publishedAt": "2026-12-31T00:00:00.607Z",
+      "author": "",
+      "description": "Read on tomtunguz.com → These are my favorite books I read in 2026. I wandered from physics & complexity to 1800s railway crashes, security…",
+      "content": "Read on tomtunguz.com →\n\n These are my favorite books I read in 2026. I wandered from physics & complexity to 1800s railway crashes, security, & spycraft.\n\n On the Equality of All Things by Carlo Rovelli : Holographic gravity is one of the most important discoveries in physics : all of the data contained in a black hole sits on its event horizon. This & other discoveries in quantum mechanics suggest the way we perceive the world is much different than it actually works, & mathematics is the language to understand it.\n\n Complexity : A Guided Tour by Melanie Mitchell : We grow software 1 with AI ; we do not build it. Working with machines that never give the same answer twice breeds complexity. Like any garden, simple rules of horticulture can still turn into sprawling morasses, even in backyards. This primer shows how small rules build intricate worlds, & how to think about harnessing 2 both plant beds & codebases.\n\n 1873 : The Rothschilds, the First Great Depression, & the Making of the Modern World by Liaquat Ahamed : The story of the Rothschild name through world upheaval, & the singular thread of credit markets through every turn for countries & companies alike.\n\n Blood in the Machine by Brian Merchant : A profile of Ned Ludd, whose eponymous protest of mechanical looms in 1811 shaped how skilled weavers fought back & asked who keeps the gains when new tools reshape labor.\n\n Shantaram by Gregory David Roberts : Like Papillon, 3 this is a half-true tale of a runaway convict who seeks a new life in a new world. A thousand pages of sightseeing in India.\n\n The Buried Giant by Kazuo Ishiguro : A haunting tale in post-Arthurian England about memory, forgetting, & the fragile peace people sustain by choosing what to forget.\n\n A Thousand Brains : A New Theory of Intelligence by Jeff Hawkins : Hawkins contrasts the architecture of the human brain, built from thousands of small models working side by side, with the transformer : the monolithic basis of today’s AI.\n\n Threat Modeling : Designing for Security by Adam Shostack : If Google can be hacked, then every company will be hacked in 2027. Knowing the basics of threat modeling feels essential in such an era.\n\n The Death of Trotsky : The True Story of the Plot to Kill Stalin’s Greatest Enemy by Josh Ireland : A sprint through the decade-long global hunt from Moscow to Mexico City in August 1940, leading to the titular demise. Reads like a le Carré novel.\n\n Blood Meridian by Cormac McCarthy : If Hemingway had written the script for No Country for Old Men after 10 years in a monastery studying the Bible, he would have written Blood Meridian, a violent & gritty book following a runaway teenager across the 1850s borderlands.\n\n What should I read in 2027?\n\n---\n\n Do We Grow Software or Do We Design It? (Oct 2, 2026)  ↩︎\n\n The Harness Margin Opportunity (Sep 17, 2026)  ↩︎\n\n Papillon by Henri Charrière (1969)  ↩︎"
+    }
+  ],
+  "podcasts": [],
+  "stats": {
+    "xBuilders": 5,
+    "totalTweets": 9,
+    "blogPosts": 6,
+    "podcastEpisodes": 0
+  }
+}
