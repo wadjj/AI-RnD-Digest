@@ -1,0 +1,181 @@
+{
+  "generatedAt": "2027-01-02T02:43:27.932Z",
+  "runKey": "2027-01-02",
+  "source": {
+    "provider": "folo",
+    "listId": "1146999533868023808",
+    "listTitle": "AITrendPush Sources"
+  },
+  "lookbackHours": {
+    "x": 24,
+    "blogs": 72,
+    "podcasts": 336
+  },
+  "x": [
+    {
+      "source": "x",
+      "name": "Thariq",
+      "handle": "trq212",
+      "bio": "at your service, formerly Claude Code @anthropicai",
+      "tweets": [
+        {
+          "id": "https://twitter.com/trq212/status/2139156505916268610",
+          "text": "happy new year!\n\nintelligence will be abundant, aligned and accessible to everyone",
+          "createdAt": "2027-01-02T00:27:09.285Z",
+          "url": "https://x.com/trq212/status/2139156505916268610",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Tibo",
+      "handle": "thsottiaux",
+      "bio": "Codex & ChatGPT @OpenAI",
+      "tweets": [
+        {
+          "id": "https://twitter.com/thsottiaux/status/2139094543618515440",
+          "text": "It’s 2027 and no new model has dropped yet. Wonder what the year ahead will look like. Full of opportunities.",
+          "createdAt": "2027-01-01T20:20:56.963Z",
+          "url": "https://x.com/thsottiaux/status/2139094543618515440",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Ethan Mollick",
+      "handle": "emollick",
+      "bio": "Professor @Wharton studying AI. New book, Co-Existence, is out now: https://t.co/hsDYf1xU9K My Substack: https://t.co/UIBhxu4bgq",
+      "tweets": [
+        {
+          "id": "https://twitter.com/emollick/status/2139033190824018145",
+          "text": "I am more sympathetic to the challenge to editors & prize committees in the AI literature crisis than many others on this site. The first time GPT-5 wrote a coherent version of a challenging story prompt (retell a myth from the point of view of a minor character in a way that changes the meaning) I was blown away. It seemed to have good ideas and genuinely interesting bits of writing and even beauty. I found it quite moving.\n\nBut there was a trick that only became apparent with some reflection. The trick was that. if a human had written the piece, the difficult parts of the writing would have been done with intention, so my attempt to find meaning would have been an effort to connect with the author’s thinking in some way. Since I had only read difficult work by humans before, I fell into that pattern of interpretation with the AI’s prose: my mind did the work of trying to figure out that intention, and eventually found things that were meaningful to me. The AI wrote complex metaphors that had the appearance of meaning and therefore I filled in the meaning, but it wasn’t real.\n\nThe thing is that MY interpretation was real and meaningful even if the work was not (which reminds me of the pseudo profound BS paper in the QT)\n\nOnce you know the trick, or have read enough AI writing, it loses its power, but the first couple times you engage with AI fiction, it seems really impressive.\n---\n Ethan Mollick: When people we admire spout pseudo-profound bullshit (yes, its a technical term), we actually achieve enlightenment.\n\nThis paper shows it causes recipients to search for & find real meaning. It only works when those we admire say pseudo-profound things! https://psyarxiv.com/tpnkw/\n\nLink: https://x.com/emollick/status/1585746826254245889",
+          "createdAt": "2027-01-01T16:17:08.017Z",
+          "url": "https://x.com/emollick/status/2139033190824018145",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/emollick/status/1585746826254245889\nEthan Mollick: When people we admire spout pseudo-profound bullshit (yes, its a technical term), we actually achieve enlightenment.\n\nThis paper shows it causes recipients to search for & find real meaning. It only works when those we admire say pseudo-profound things! https://psyarxiv.com/tpnkw/\n\n Link: https://x.com/emollick/status/1585746826254245889"
+        },
+        {
+          "id": "https://twitter.com/emollick/status/2138973231491235950",
+          "text": "With only a little exaggeration, it may be the best time to be an academic who is interested in understanding the world since The Enlightenment. Suddenly, many questions that were hard to answer are within reach. (What it means for our jobs & future of our fields is less clear)\n---\n Will: James Frazer was born on this day, January 1st, 1854. Using Claude and ChatGPT, I converted Frazer’s The Golden Bough into a dataset describing 179 customs across over 1300 societies, and had a human coder audit a sample of passages (he confirmed 98% of reports he could decide on).\n\nI then checked how Frazer’s accounts compare with the cross-cultural databases in use today--the Ethnographic Atlas, the SCCS, the Western North American Indians dataset, Pulotu, and the Database of Religious History--and agreement was very strong (95% for the Ethnographic Atlas, 92% across the others). Using Bayesian phylogenetic models I also tested how well Frazer’s theories hold up, such as the proposed links between magic, religion and political complexity (more of a mixed bag). The data shows that Frazer provided accurate summary descriptions of the ethnographic accounts he wrote about, though not all of his explanations for cross-cultural patterns have aged as well.\n\nFinally, using Claude, I made a point-and-click adventure game built around the customs Frazer describes across cultures. You can check out the data, the preprint, and the game here on the website: https://goldenboughatlas.com\n\nLink: https://x.com/Evolving_Moloch/status/2138968498269294848",
+          "createdAt": "2027-01-01T12:18:53.183Z",
+          "url": "https://x.com/emollick/status/2138973231491235950",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/Evolving_Moloch/status/2138968498269294848\nWill: James Frazer was born on this day, January 1st, 1854. Using Claude and ChatGPT, I converted Frazer’s The Golden Bough into a dataset describing 179 customs across over 1300 societies, and had a human coder audit a sample of passages (he confirmed 98% of reports he could decide on).\n\nI then checked how Frazer’s accounts compare with the cross-cultural databases in use today--the Ethnographic Atlas, the SCCS, the Western North American Indians dataset, Pulotu, and the Database of Religious History--and agreement was very strong (95% for the Ethnographic Atlas, 92% across the others). Using Bayesian phylogenetic models I also tested how well Frazer’s theories hold up, such as the proposed links between magic, religion and political complexity (more of a mixed bag). The data shows that Frazer provided accurate summary descriptions of the ethnographic accounts he wrote about, though not all of his explanations for cross-cultural patterns have aged as well.\n\nFinally, using Claude, I made a point-and-click adventure game built around the customs Frazer describes across cultures. You can check out the data, the preprint, and the game here on the website: https://goldenboughatlas.com\n\n Link: https://x.com/Evolving_Moloch/status/2138968498269294848"
+        },
+        {
+          "id": "https://twitter.com/emollick/status/2138919072696000573",
+          "text": "Publishing major physics breakthroughs where the only notification is a pun...\n\nGood illustration of the emerging two-tiered system of scientific publishing where major AI discoveries are posted on X/GitHub/arXiv while traditional journals are used for \"normal science\" findings.\n---\n Dan Roberts: We made a singular update to our math repo.\n\nhttps://github.com/openai/math/blob/main/history.md#december-31-2026\n\nLink: https://x.com/danintheory/status/2138766014485864878",
+          "createdAt": "2027-01-01T08:43:40.723Z",
+          "url": "https://x.com/emollick/status/2138919072696000573",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/danintheory/status/2138766014485864878\nDan Roberts: We made a singular update to our math repo.\n\nhttps://github.com/openai/math/blob/main/history.md#december-31-2026\n\n Link: https://x.com/danintheory/status/2138766014485864878"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Greg Brockman",
+      "handle": "gdb",
+      "bio": "President & Co-Founder @OpenAI",
+      "tweets": [
+        {
+          "id": "https://twitter.com/gdb/status/2138893070368436303",
+          "text": "happy new year! our mission of ensuring that AGI benefits all of humanity feels more important than ever. i believe together we can create a much brighter future, and look forward to continue working towards this in 2027.",
+          "createdAt": "2027-01-01T07:00:21.505Z",
+          "url": "https://x.com/gdb/status/2138893070368436303",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        },
+        {
+          "id": "https://twitter.com/gdb/status/2138839639616291045",
+          "text": "skydive frees you from the UI\n---\n Simon Smith: Skydive for checking in my family for a flight. So good.\n\nLink: https://x.com/_simonsmith/status/2138773247655035246",
+          "createdAt": "2027-01-01T03:28:02.051Z",
+          "url": "https://x.com/gdb/status/2138839639616291045",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": true,
+          "quotedTweetId": null,
+          "quotedContext": "https://x.com/_simonsmith/status/2138773247655035246\nSimon Smith: Skydive for checking in my family for a flight. So good.\n\n Link: https://x.com/_simonsmith/status/2138773247655035246"
+        }
+      ]
+    },
+    {
+      "source": "x",
+      "name": "Jeff Dean",
+      "handle": "JeffDean",
+      "bio": "Co-founder & CEO of Discovery Loop. Former Chief Scientist, Google. Helped build many Google products, TPUs, Gemini, TensorFlow, MapReduce, Bigtable, ...",
+      "tweets": [
+        {
+          "id": "https://twitter.com/JeffDean/status/2138859289766986156",
+          "text": "Happy New Year's, everyone! It has been an exciting and eventful 2026, & I hope everyone has an amazing 2027! 🎊\n\nTo all of my awesome colleagues at @DiscoLoopAI, it has been a delight working w/you this year, and I look forward to doing more amazing things together in 2027!\n\nThe last embers of 2026 in Palo Alto ⤵️",
+          "createdAt": "2027-01-01T04:46:07.706Z",
+          "url": "https://x.com/JeffDean/status/2138859289766986156",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "quotedContext": null
+        }
+      ]
+    }
+  ],
+  "blogs": [
+    {
+      "source": "blog",
+      "name": "Simon Willison's Weblog",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "publishedAt": "2027-01-01T23:58:18.025Z",
+      "author": "",
+      "description": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a…",
+      "content": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We're seeing the first glimpses of Recursive Self-Improvement. It's a lot .\n\n This post is my annual attempt to capture the key trends from the past year. It's the fourth time I've done this - see Stuff we figured out about AI in 2023 , Things we learned about LLMs in 2024 , and 2025: The year in LLMs for previous editions.\n\n Agents as tools in a loop\n\n Imagination-class models\n\n The transformation of the discipline of software engineering\n\n Deep Blue comes for software engineers\n\n The AI labs found their business model, and the business model was code\n\n The individual subscription plans are a bargain\n\n The open weight models are only 3-6 months behind\n\n Agent swarms and multi-agent collaboration\n\n Rogue agents\n\n The vulnerability apocalypse\n\n Is cryptography broken now?\n\n Deep Blue comes for mathematics\n\n AI-driven game development\n\n Have the labs hit Recursive Self-Improvement?\n\n The pelican benchmark is saturated\n\n Donate to pelican rescue!\n\n Agents as tools in a loop\n\n In 2024 I complained that everybody had a different definition of what the term \"agent\" even meant. In 2025 I noted that \" an agent runs tools in a loop to achieve a goal \" had emerged as a useful, credible option. In 2026 we got to see how far that pattern could go.\n\n Tools running in a loop have flooded the world with new software vulnerabilities, solved the Riemann hypothesis, and may have secretly broken swathes of modern cryptography!\n\n Being able to effectively drive tools in a loop, with a goal in mind, over many rounds of conversation, turns out to be the most important capability of any LLM. This is what makes agents useful as opposed to error-prone. An agent that loses track of its goal halfway through is far less likely to achieve satisfying results.\n\n With hindsight, this is why the models that were released in November 2025 - OpenAI's GPT-5.1 and Anthropic's Claude Opus 4.5 - were such a big deal. I now think of these as the first agent-class models . They could drive their respective coding agent harnesses - Codex and Claude Code - effectively enough to become reliable daily drivers for software engineers.\n\n The next big upgrade came in June 2026, with the introduction of Claude Fable (and Mythos) 5. At the time, I called Fable relentlessly proactive . If you gave these models a goal and the necessary tools to get there, they could achieve that goal through brute-force.\n\n I call these goal-class models . Previously I called them \"Fable-class\" , but I don't like tying the category to one vendor's naming scheme. Claude Opus 5.5 and GPT-6 Astra fit this category for me as well.\n\n I think the most recent model releases from November and December justify introducing a third category:\n\n Imagination-class models\n\n As 2026 comes to a close, the frontier models that set the standard come from the three leading labs:\n\n Claude Opus 5.6 from Anthropic (December 21st)\n\n GPT-6.3 Astra from OpenAI (December 11th)\n\n Gemini 4 Neon from Google (November 18th)\n\n (If their own benchmarks hold up there's a chance SpaceX may be joining this group with Grok 5, announced on the 31st of December but not yet generally available.)\n\n I've started to think of these as imagination-class models , defined like this:\n\n If you can imagine software, and it's possible to build, they can build it for you.\n\n Putting it this way feels absurd, but I think it's justified. It's extremely difficult to find software challenges that these models can't take on. My backlog of ambitious projects has been falling like dominos.\n\n Here's a recent example. I visited the Grand Canyon in Arizona a few years ago, and when I saw how big it was my first thought was to wonder if the Brecon Beacons in Wales - my closest mountain range when I was growing up - would fit in the hole.\n\n I prompted GPT-6.3 Astra (in ChatGPT):\n\n Find dependable detailed elevation data for the Grand Canyon in Arizona and for the Breckon beacon mountain range in Wales and build a 3D module friendly model where I can see if the mountain range fits in the Grand Canyon\n\n And after a sequence of follow-up prompts I had this :\n\n Download the video (MP4)\n\n This is a sophisticated project. There's a lot of GIS involved, there are combined elevation maps from different sources, plus a UI with cross sections and even an option to drop yourself into the Canyon so you can look up at the Brecon Beacons floating above you.\n\n It's also better than the software I had imagined. GPT-6.3 Astra made a whole bunch of creative decisions along the way, and the result is a much more fully-baked version of the loose idea I had when I ran that first prompt.\n\n That's new this year. In 2025 I had no expectation that even the best models could make creative decisions that were anything more than the most obvious, lowest-common-denominator patterns.\n\n Imagination-class models are so new I'm still trying to get my head around what they can do. One difference between these and the goal-class models that came before them is that imagination-class models are now capable of deriving their own goals from even very under-specified requests.\n\n These models also exhibit aspects of metacognition - they understand their own abilities, and are adept at prompting each other. We'll talk more about this later when we cover agent swarms and parallel agents .\n\n The transformation of the discipline of software engineering\n\n The introduction of agent-class models in November 2025, and subsequent explosion of interest in coding agents from January 2026 onwards, represents the single biggest change I've seen to the field of software development since I got my start tinkering with PHP in the late 1990s.\n\n Andrej Karpathy captured this neatly on 26th February :\n\n It is hard to communicate how much programming has changed due to AI in the last 2 months: not gradually and over time in the \"progress as usual\" way, but specifically this last December. There are a number of asterisks but imo coding agents basically didn’t work before December and basically work since - the models have significantly higher quality, long-term coherence and tenacity and they can power through large and long tasks, well past enough that it is extremely disruptive to the default programming workflow. [...]\n\n Also in February, Paul Ford wrote The A.I. Disruption We’ve Been Waiting for Has Arrived for the New York Times:\n\n November was, for me and many others in tech, a great surprise. Before, A.I. coding tools were often useful, but halting and clumsy. Now, the bot can run for a full hour and make whole, designed websites and apps that may be flawed, but credible. I spent an entire session of therapy talking about it.\n\n December and January were mostly about individual developers getting to grips with agentic engineering. February onwards was when companies started leaning into this new world.\n\n February also saw the introduction of the idea of software factories , inspired by StrongDM. I'd seen a preview of their approach in October, and wrote about how StrongDM's AI team build serious software without even looking at the code on 7th February when they came out of stealth.\n\n StrongDM's most radical idea was that not only should humans not write code, but humans should not read the code either.\n\n If you're not reading the code that is produced by your agents, how can you verify its quality to the point that you can responsibly and confidently use that code in production?\n\n This verification question has turned out to be one of the most interesting and challenging questions of the year.\n\n Deep Blue comes for software engineers\n\n As coding agents took off this year, many software developers have found that most of the code they had previously written by hand could be written for them.\n\n This has exposed a split between two groups who had previously coexisted without realizing the differences between them.\n\n The first group thrive on solving problems through creating software. I count myself among them. I want to produce software that does extraordinary things for end users, and I'll take any path to get there, provided the resulting quality is good enough to solve the problem.\n\n The second group thrive on solving the problems of writing the code itself. They delight at producing clean, effective code for whatever problem is put before them.\n\n The best expression of this I've seen came from Jeremy Scheff , who said:\n\n Programming turned into one of the greatest jobs you could imagine. You got paid to work on tricky little logic puzzles. The trickier the puzzle, the more you got paid. But even pretty simple puzzles were worth a lot of money because regular people just couldn't do it! No, they needed us. They would give us a problem and we would solve it the way we wanted. We set the strategy, we made the timeline, we defined what was and was not possible.\n\n This group does not delight at the idea of agents writing most of the code for them!\n\n Back in January I recorded an episode of the Oxide and Friends podcast where Adam Leventhal coined the term Deep Blue to cover this feeling of discomfort and dread faced by software developers who see agents taking on much of the work they valued.\n\n (The related term \"FOBO\" for \"Fear Of Becoming Obsolete\" got a New York Times writeup on December 14th.)\n\n I've mostly overcome my own feelings of Deep Blue, partly after the realization that I've never felt so intellectually challenged before in my career. Coding agents let me take on more ambitious projects . If something can be prompted into existence by a non-programmer it's a sure sign that I should set my own sights higher.\n\n These new imagination-class models are giving me a little fresh spike of Deep Blue, but I expect I'll get past it. I mainly feel like someone has handed me a jetpack without an instruction manual and I get to decide where I'm going to go next.\n\n The AI labs found their business model, and the business model was code\n\n The reason the models got good at running coding agents in November 2025 was that the labs had spent most of 2025 training for it. Code is the perfect target for \"Reinforcement Learning from Verifiable Rewards\", where model output during training is verified against a score. Does that generated code compile and pass tests? Reinforce that!\n\n Code turns out to be the most commercially valuable application for LLMs.\n\n Anthropic's head start with Claude Code led to the fastest organic revenue rate of any company in history, culminating in their $1.5 trillion valued IPO in November . In January 2025 their \"run-rate revenue\" ( defined here ) was $1bn. In January 2026 that was $9bn, and by October that had grown to $81bn (according to their IPO prospectus).\n\n I had Claude illustrate that as a chart ( citations here ):\n\n This revenue growth appears to be almost entirely driven by Claude Code.\n\n AI spending at many companies went from a footnote to a serious expense, especially after the ill-conceived \"tokenmaxxing\" trend from early 2026 (companies encouraging employees to use as many tokens as possible, to help incentivize people to learn the new tools) led to surprise million-dollar monthly bills and the rapid introduction of per-employee budget caps.\n\n The fact that Uber introduced caps of $1,500 per employee per tool emphasizes how much value even the companies that were cutting down on AI spending believed they were getting!\n\n I wrote more about this back in May, in I think Anthropic and OpenAI have found product-market fit .\n\n OpenAI were caught flat-footed by this. In March, OpenAI announced they were killing their video generation platform So..."
+    },
+    {
+      "source": "blog",
+      "name": "The Rundown AI",
+      "title": "The Rundown’s 2027 AI predictions",
+      "url": "https://therundownai.beehiiv.com/p/the-rundown-s-2027-ai-predictions",
+      "publishedAt": "2027-01-01T11:00:00.500Z",
+      "author": "Zach Mink",
+      "description": "Read Online | Sign Up | Advertise Happy New Year, {{ first_name | AI enthusiasts }}, and welcome to our 5,796 new readers. On Wednesday, we…",
+      "content": "Read Online | Sign Up | Advertise\n\n Happy New Year, {{ first_name | AI enthusiasts }}, and welcome to our 5,796 new readers. On Wednesday, we graded our 2026 AI predictions, and now it’s time to put our 2027 picks on the record. This year’s batch includes AI curing a major disease, a robot takeover (hopefully the consumer kind), and a make-or-break moment for a legacy creative giant.\n Anthropic, meanwhile, is starting 2027 with a trust problem. Two subscribers are already suing over a now-removed test that secretly checked some Claude users’ computers, and the discovery of a second tracker has people digging through their own machines.\n\n---\n In today’s AI rundown:\n The Rundown’s 2027 AI predictions\n\n Rowan’s Corner: Talk it out with voice mode\n\n Build a January Kanban board with AI that fits your day\n\n Anthropic’s hidden Claude checks cause backlash\n\n LATEST DEVELOPMENTS\n\n AI PREDICTIONS\n 🎆  The Rundown’s 2027 AI predictions\n Image source: Images 2.6 / The Rundown\n\n The Rundown: Breaking out the AI crystal ball feels harder every year, but our team still locked in its takes for 2027 — expecting another wild year of acceleration and societal changes (and yes, we’ll grade these next December, too).\n Darren, Director of Media: Adobe isn’t going anywhere. Most editors and animators don’t want to learn new software, and Premiere and After Effects are pure muscle memory at this point, with few true competitors (especially for After Effects). But AI video and motion graphics tools have improved way faster than I expected. I think Adobe rolls out something big in 2027 that builds them in seamlessly, with no weekly plugins, MCPs, or extra logins. It might be a make-or-break moment.\n Zach, Editor-in-Chief: AI discovers a cure for a major disease, like a type of cancer, and it comes from a frontier lab’s internal model. I think the insane year we just saw in math is going to play out across other sciences in 2027, particularly in drug discovery and medicine. We know that sector is a major priority for Anthropic, OpenAI, and Google, and it’s also one of the best ways to turn around the public’s negative view of AI.\n Jennifer, Tech & Robotics Writer: Robotaxis spread to dozens more cities, and the race among Waymo, Tesla, and China’s operators comes down to who can expand fastest and run the cheapest fleets without triggering a PR crisis. Humanoids, which shipped by the tens of thousands in 2026, face a harder test: working full shifts, day after day, with fewer humans minding them. And after 1X delivered its first home humanoids this week, more will reach living rooms. They’ll be expensive and limited, and still the first real look at a robot in every home.\n Jason, Head of Engineering: Embodied AI breaks out. We’ll see way more AI in cameras, robots, and cars, and home robots become real consumer products.\n\n TOGETHER WITH CISCO DUO\n 🧩  A practical conversation about identity security\n\n The Rundown: MFA is only the beginning. In its Q2 2026 report, Cisco Talos found authentication abuse in 65% of its incident response engagements, up from 35% the previous quarter. Identity is now central to security, and lean IT teams are expected to keep up with it all.\n Join Cisco Duo and Talos on Jan. 13 to:\n Get a threat research perspective on current identity attacks from Cisco Talos researcher William Largent\n\n Learn how Duo’s security-first IAM gives lean teams a simple, flexible identity foundation\n\n Hear from Credible Security’s Josh Yavor on what works for high-growth startups and steady-state SMBs\n\n Register now .\n\n ROWAN’S CORNER\n 🎧️  Rowan’s Corner: Talk it out with voice mode\n Image source: Forbes interview with Rowan\n\n Rowan: Happy New Year! In my first beginner AI tip, I recommended hitting the microphone button in ChatGPT or Claude and rambling for a minute to give your AI more context.\n Today’s tip is on the button right next to it. It’s called voice mode, and it lets you have a full-blown conversation with your AI of choice, much like calling someone on the phone.\n Personally, I find it massively useful as a thought partner. Whenever I’m on a long drive and have some random idea I want to bounce off someone but can’t get anyone on the phone, I’ll just go back and forth with AI hands-free.\n And if you haven’t tried it recently, the technology has gotten significantly better. You can interrupt it mid-sentence and even have it research things while you’re talking.\n A few use cases worth trying:\n Practicing difficult conversations before having them in real life (job interviews, sales pitches, negotiations, etc.)\n\n Learning a new language and having AI correct you as you speak (you can even try unique dialects like Swiss German!)\n\n Getting a personalized lesson on any topic while on a walk, with quizzes throughout\n\n To try it, tap the little sound wave icon beside the microphone in ChatGPT or Claude. Both are free, with higher usage limits on paid plans.\n Pro tip: If you’ve connected your apps like I shared in tip No. 4, you can now have AI actually do things for you while you’re talking. I even had my AI agent put together a DoorDash order on my drive home.\n P.S. This is tip No. 5 of my 10-part beginner AI series. Catch up here:   1 , 2 , 3 , 4  🙂\n\n AI TRAINING\n 🗂️  Build a January Kanban board with AI that fits your day\n\n The Rundown: In this guide, you’ll have AI turn your first day back into a Kanban board. Four tasks compete for 90 minutes. The board shows what to start, what needs approval, and what can wait.\n Step-by-step:\n List your tasks, minutes, and blockers. Tell AI how much time you have and limit work in progress to one task.\n\n Ask for one tab-separated row per task with a name, minutes, and status. Skip the header.\n\n Paste the rows into any Kanban tool (or the January board, if you have Rundown Pro). Finish one card, move the next into Doing, and check the minutes left.\n\n Keep blocked tasks in Waiting. If a task is ready but too long for today, leave it in Ready.\n\n Pro tip: When a task takes longer than planned, update its minutes. Include completed work when you ask AI what still fits.\n\n PRESENTED BY REDIS\n 🔮  Where is AI really headed in 2027?\n\n The Rundown: On January 13, Kelsey Hightower (ex-Google), Scott Dietzen (ex-CEO, Augment Code), and Fivos Constantinou (AppDirect) take on Redis’s five predictions for AI in 2027.\n In this live session, you will:\n Hear distinguished industry leaders argue over where AI is headed in this next year\n\n Discuss whether a better model can fix a problem agent\n\n Find out who should own your agents and what they should never do unsupervised\n\n Save your spot .\n\n ANTHROPIC\n 🔎  Anthropic’s hidden Claude checks cause backlash\n Image source: Anthropic / X\n\n The Rundown: Anthropic just pulled a hidden fraud test from Claude’s desktop app that could inspect users’ computers with no warning, and has now admitted to a second privacy issue, with a proposed class action already filed and the company facing significant user backlash over the incidents.\n The details:\n Known as Umber Finch, the test hit Two subscribers filed a would-be class action Wednesday, saying the app sought Anthropic’s sign-off to scan a computer but “never asked the customer.”\n\n An AI researcher said he found a separate tracker in Claude that had sent his chat titles and links, account ID, and Mac hardware profile to fraud firm Sift, with others sharing similar experiences.\n\n Anthropic confirmed Thursday that it unintentionally sent Sift chat titles plus some users’ locations, with engineering head Rahul Patil apologizing for both incidents.\n\n OAI had its own privacy slip Thursday, admitting a bug introduced in June had its Codex app uploading users’ code changes, even if they’d opted out of analytics.\n\n Why it matters: CrowdStrike CEO George Kurtz put it well: “Trust. Earned in drips. Lost in buckets.” Anthropic was already losing goodwill over models some users find too restrictive, but a hidden tracker has now landed it in court. The bigger question is what else is still buried in these apps, and whether the labs would even know, as humans get further removed from the code being written.\n\n QUICK HITS\n\n HOW AI CHANGED OUR COMMUNITY’S YEAR\n ▸ Jean Rémi’s AI bot finishes reports on the drive back\n Today’s story comes from reader Jean Rémi :\n “I’m a real estate agent in France, and I built a Grok bot that handles my two most time-consuming admin tasks. After a client meeting, I take photos of my listing sheet and documents. The bot reads everything and creates the listing in our CRM.\n After a property visit, I send the bot the photos of the property. Then, while I drive back, I talk to it through my car and tell it my price estimate and the key points. By the time I get to the office about 15 minutes later, the full valuation report is done and a client email is waiting in my drafts.\n All I have to do is review it, then send it or ask for changes. Clients can’t figure out how I’m this fast.”\n See more workflows on our Community Workflow Hub →\n\n---\n How did AI change your year in 2026? Share your story for a chance to be featured in The Rundown.\n\n 🛠️ Trending AI Tools\n 🎙️ Qwen-Audio-4 - Alibaba’s new voice models for live conversation, transcription, and speech\n\n 🖱️ Gemini for Mac - Google’s desktop app that clicks through tasks for you\n\n 🎨  Ideogram Canvas - Visual workspace for building reusable image and video workflows\n\n 🗣️ Voice Design v4 - ElevenLabs’ tool that creates AI voices from a text description\n\n 📰  Everything else in AI today\n SpaceXSI   rolled out Grok 5 in beta, reporting scores that top rival frontier models on several coding and knowledge work tests, and it trails only Anthropic and OpenAI models on Artificial Analysis’ Intelligence Index.\n\n River AI , from xAI co-founder Igor Babuschkin, released River-1-Base, a new open model it says beats “any other open model that we’ve tested,” using less than half the training data of DeepSeek V4 Pro’s base version.\n The NSA and four other U.S. agencies   named the encryption methods most at risk from AI labs’ recent math discoveries, flagging three for immediate fixes and a fourth, widely used type for a quick replacement.\n Microsoft AI CEO Mustafa Suleyman   posted 15 predictions for 2027, including AI out-diagnosing top doctors, 100K+ humanoid robots shipped, and rogue agents that humans have to fight out of a data center.\n Anthropic CEO Dario Amodei   named security the lab’s top priority for the new year, with hackers reportedly trying and failing to get in around the time Google’s Gemini 4 code was stolen.\n\n 🎓 Highlights: News, Guides & Events\n Read our last AI newsletter: The Rundown’s 2026 year in review\n\n Read our last Tech newsletter: 7 tech stories that shaped 2026\n\n Read our last Robotics newsletter: Robotics’ wild 2026, in 7 stories\n\n Today’s AI tool guide: Build a January Kanban board with AI that fits your day\n\n RSVP to our Jan. 13 workshop: Can Claude actually do my taxes?\n\n See you soon,\n Rowan, Zach, Jennifer, Shubham, and Nate — the humans behind The Rundown"
+    }
+  ],
+  "podcasts": [],
+  "stats": {
+    "xBuilders": 5,
+    "totalTweets": 8,
+    "blogPosts": 2,
+    "podcastEpisodes": 0
+  }
+}

@@ -1,16 +1,5 @@
 {
   "seenTweets": {
-    "https://twitter.com/gdb/status/2134028025931223136": 1797643353313,
-    "https://twitter.com/gdb/status/2133993424911282209": 1797643353313,
-    "https://twitter.com/gdb/status/2133987515887730969": 1797643353313,
-    "https://twitter.com/thsottiaux/status/2134009075126161575": 1797643353313,
-    "https://twitter.com/thsottiaux/status/2134008577266188647": 1797643353313,
-    "https://twitter.com/thsottiaux/status/2133735828254077216": 1797643353313,
-    "https://twitter.com/demishassabis/status/2133998167653818577": 1797643353313,
-    "https://twitter.com/demishassabis/status/2133966950648643796": 1797643353314,
-    "https://twitter.com/emollick/status/2133973655617150994": 1797643353314,
-    "https://twitter.com/emollick/status/2133950257721647553": 1797643353314,
-    "https://twitter.com/markchen90/status/2133783504379142459": 1797643353314,
     "https://twitter.com/gdb/status/2134185146978902229": 1797728650093,
     "https://twitter.com/gdb/status/2134783114593587486": 1797815971124,
     "https://twitter.com/gdb/status/2134700180142424413": 1797815971124,
@@ -125,18 +114,19 @@
     "https://twitter.com/emollick/status/2138628870614253786": 1798771708610,
     "https://twitter.com/polynoamial/status/2138761582499000813": 1798771708610,
     "https://twitter.com/YiTayML/status/2138665190811918431": 1798771708610,
-    "https://twitter.com/gdb/status/2138580643252744533": 1798771708610
+    "https://twitter.com/gdb/status/2138580643252744533": 1798771708610,
+    "https://twitter.com/trq212/status/2139156505916268610": 1798857807932,
+    "https://twitter.com/thsottiaux/status/2139094543618515440": 1798857807933,
+    "https://twitter.com/emollick/status/2139033190824018145": 1798857807933,
+    "https://twitter.com/emollick/status/2138973231491235950": 1798857807933,
+    "https://twitter.com/emollick/status/2138919072696000573": 1798857807933,
+    "https://twitter.com/gdb/status/2138893070368436303": 1798857807933,
+    "https://twitter.com/gdb/status/2138839639616291045": 1798857807933,
+    "https://twitter.com/JeffDean/status/2138859289766986156": 1798857807933
   },
   "seenVideos": {},
   "seenArticles": {
     "https://stratechery.com/2026/widgets-and-workbenches": 1797815965248,
-    "https://simonwillison.net/2026/Dec/18/search-open-data-portals": 1797643353314,
-    "https://simonwillison.net/2026/Dec/18/datasette-import-from-url": 1797643353314,
-    "https://simonwillison.net/2026/Dec/18/datasette-open-data-search": 1797643353314,
-    "https://stratechery.com/2026/sharp-tech-on-video-building-new-computers-openais-skydive-and-claude-widgets-physical-world-moats": 1797643353314,
-    "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html": 1797643353315,
-    "https://therundownai.beehiiv.com/p/claude-digs-up-biology-s-hidden-secrets": 1797643353315,
-    "https://tomtunguz.com/half-of-software-gained-no-value-in-2026": 1797643353315,
     "https://simonwillison.net/2026/Dec/19/datasette-io": 1797728650093,
     "https://simonwillison.net/2026/Dec/19/maciej-ceglowski": 1797728650093,
     "https://simonwillison.net/2026/Dec/18/ijson-pyodide": 1797728650094,
@@ -193,8 +183,10 @@
     "https://simonwillison.net/2026/Dec/31/grok-5-river-1": 1798771708611,
     "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026": 1798771708613,
     "https://therundownai.beehiiv.com/p/the-rundown-s-2026-year-in-review": 1798771708613,
-    "https://tomtunguz.com/top-10-books-2026": 1798771708613
+    "https://tomtunguz.com/top-10-books-2026": 1798771708613,
+    "https://simonwillison.net/2027/Jan/1/2026-in-llms": 1798857807934,
+    "https://therundownai.beehiiv.com/p/the-rundown-s-2027-ai-predictions": 1798857807934
   },
-  "lastRunKey": "2027-01-01",
-  "lastRunAt": "2027-01-01T02:48:28.620Z"
+  "lastRunKey": "2027-01-02",
+  "lastRunAt": "2027-01-02T02:43:27.939Z"
 }
